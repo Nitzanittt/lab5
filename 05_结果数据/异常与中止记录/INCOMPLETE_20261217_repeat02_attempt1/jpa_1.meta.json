@@ -1,0 +1,21 @@
+{
+  "run_id": "r20261217_repeat02",
+  "version": "jpa",
+  "threads": 1,
+  "total_duration_s": 130,
+  "ramp_up_s": 10,
+  "steady_duration_s": 120,
+  "warmup_s": 45,
+  "container_started_for_this_tier": 1,
+  "jmeter": "/opt/apache-jmeter-5.6.3/bin/jmeter",
+  "jmeter_java_version": "17.0.21.1",
+  "jmx_sha256": "ee889a1174508973e146b0574956fd10ec6bdc7e8b1825bd7069d1adef66fe77",
+  "csv_sha256": "e0b22edcbca229128fbeede3633551b61955f0d647ff364f5d59ce5196f1f1aa",
+  "jtl_sha256": "cad5e800b543b0e0dac97f5a44a1479945357bcab5d06aea84b8eeb41b638808",
+  "jmeter_log_sha256": "a77f06a8153947cc871b6475c2655c72406747cbd9471c0b5edcd0ed2f35846e",
+  "jmeter_exit_code": 0,
+  "only_target_running": "lab5-jpa",
+  "window_start_ms": 1797495135739,
+  "window_end_ms": 1797495255739,
+  "finished_at": "2026-12-17T16:14:17+08:00"
+}

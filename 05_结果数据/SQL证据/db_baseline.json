@@ -1,0 +1,111 @@
+{
+ "captured_at": "2026-12-14T16:21:18.871121+08:00",
+ "source": "C 机 lab5-mysql 只读查询（option file 认证），非人工填写",
+ "mysql_version": "8.0.46",
+ "rows": {
+  "goods_product": 3912,
+  "goods_onsale": 3914,
+  "goods_goods": 30660
+ },
+ "indexes": [
+  {
+   "table": "goods_goods",
+   "index": "goods_goods_goods_product_id_fk",
+   "column": "product_id"
+  },
+  {
+   "table": "goods_goods",
+   "index": "goods_goods_goods_product_id_fk_2",
+   "column": "relate_product_id"
+  },
+  {
+   "table": "goods_onsale",
+   "index": "goods_onsale_goods_product_id_fk",
+   "column": "product_id"
+  }
+ ],
+ "foreign_keys": [
+  {
+   "constraint": "goods_goods_goods_product_id_fk",
+   "table": "goods_goods",
+   "column": "product_id",
+   "referenced_table": "goods_product"
+  },
+  {
+   "constraint": "goods_goods_goods_product_id_fk_2",
+   "table": "goods_goods",
+   "column": "relate_product_id",
+   "referenced_table": "goods_product"
+  },
+  {
+   "constraint": "goods_onsale_goods_product_id_fk",
+   "table": "goods_onsale",
+   "column": "product_id",
+   "referenced_table": "goods_product"
+  }
+ ],
+ "columns": [
+  {
+   "table": "goods_goods",
+   "column": "id",
+   "type": "int unsigned"
+  },
+  {
+   "table": "goods_goods",
+   "column": "product_id",
+   "type": "int unsigned"
+  },
+  {
+   "table": "goods_goods",
+   "column": "relate_product_id",
+   "type": "int unsigned"
+  },
+  {
+   "table": "goods_onsale",
+   "column": "begin_time",
+   "type": "timestamp"
+  },
+  {
+   "table": "goods_onsale",
+   "column": "end_time",
+   "type": "timestamp"
+  },
+  {
+   "table": "goods_onsale",
+   "column": "id",
+   "type": "int unsigned"
+  },
+  {
+   "table": "goods_onsale",
+   "column": "product_id",
+   "type": "int unsigned"
+  },
+  {
+   "table": "goods_onsale",
+   "column": "shop_id",
+   "type": "int unsigned"
+  },
+  {
+   "table": "goods_product",
+   "column": "free_threshold",
+   "type": "int unsigned"
+  },
+  {
+   "table": "goods_product",
+   "column": "id",
+   "type": "int unsigned"
+  },
+  {
+   "table": "goods_product",
+   "column": "shop_id",
+   "type": "int unsigned"
+  }
+ ],
+ "product_1550": {
+  "id": 1550,
+  "shop_id": 10,
+  "free_threshold": 0
+ },
+ "dump_sha256": "d76f179019285a50afadb61e2b6eb01a38b672a1b9d970ccfb00b81064721150",
+ "product_sql_sha256": "3c88c178e7b1c4b78401be10dd02bc2cf31ec7e852a7fac904538c2861dbe438"
+}

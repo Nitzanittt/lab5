@@ -1,0 +1,67 @@
+{
+ "collected_at": "",
+ "hosts": [
+  {
+   "role": "A 压力机",
+   "hostname": "hcss-ecs-85ee",
+   "public_ip": "1.94.196.37",
+   "private_ip": "172.31.6.101",
+   "os": "Ubuntu 22.04.5 LTS",
+   "spec": "2 vCPU / 1771 MB",
+   "software": "openjdk version \"21.0.13.1\"；Maven 3.6.3；JMeter 5.6.3（/opt/apache-jmeter-5.6.3）"
+  },
+  {
+   "role": "B 应用机",
+   "hostname": "hcss-ecs-66db",
+   "public_ip": "119.3.225.24",
+   "private_ip": "172.31.9.91",
+   "os": "Ubuntu 22.04.5 LTS",
+   "spec": "2 vCPU / 1771 MB",
+   "software": "Docker 29.10.2；lab5-jpa / lab5-flux（eclipse-temurin:17-jre）"
+  },
+  {
+   "role": "C 数据库",
+   "hostname": "hcss-ecs-e373",
+   "public_ip": "120.46.69.12",
+   "private_ip": "172.31.6.225",
+   "os": "Ubuntu 22.04.5 LTS",
+   "spec": "2 vCPU / 1771 MB",
+   "software": "MySQL 8.0.46（容器）；Docker 29.10.2；node_exporter / mysqld_exporter"
+  },
+  {
+   "role": "D 监控",
+   "hostname": "hcss-ecs-21df",
+   "public_ip": "120.46.191.175",
+   "private_ip": "172.31.6.72",
+   "os": "Ubuntu 22.04.5 LTS",
+   "spec": "2 vCPU / 1771 MB",
+   "software": "Prometheus 2.54.1；node_exporter"
+  }
+ ],
+ "db": {
+  "version": "8.0.46",
+  "name": "oomall_demo",
+  "rows": {
+   "goods_product": 3912,
+   "goods_onsale": 3914,
+   "goods_goods": 30660
+  }
+ },
+ "limits": [
+  "内存规格：手册要求 4 GB，实测 1771 MB，未擅自变更云资源；绝对吞吐量限定在本环境内比较。",
+  "压测客户端 JVM：手册要求 A 机安装 JDK 17，JMeter 实际以 JDK 17 运行；应用侧以 JDK 17 编译运行（java.version=17，Spring Boot 4.1.2）。",
+  "身份头：Authorization 为受控实验身份（严格解析 + 归属校验，无签名），由内网使用，不等同生产认证。",
+  "执行计划：EXPLAIN 的 rows 为优化器估算值，未做 EXPLAIN ANALYZE，不能当作实际扫描行数。",
+  "统计窗口：只覆盖 120 s 稳态；Ramp-up 期间（10 s）数据按定义剔除。",
+  "监控指标：采集 Micrometer/Prometheus 暴露的 Gauge/Counter；WebFlux 的 R2DBC 连接池 pending/acquired 与 JPA 的 Tomcat busy 线程已覆盖；未采集 JPA/Druid 连接池等待队列与连接池获取等待时间、Netty EventLoop 队列与线程栈、GC 日志与停顿分布、C 机 mysqld 进程级 CPU、慢查询日志（slow_query_log=OFF，慢查询结论为未测量）。相关机理结论仅作为可能原因。",
+  "两个应用依次运行而非同时运行，因此本实验不反映二者共存时的资源竞争。",
+  "A、D 的 22 端口未对公网放行，本轮经 C 内网跳板操作；压力机与监控机的工作方式未受影响。"
+ ],
+ "prometheus_scrape_s": 1,
+ "jmeter": "5.6.3",
+ "jmeter_java_home": "/usr/lib/jvm/java-17-openjdk-amd64",
+ "jmeter_java": "17",
+ "prometheus": "2.54.1",
+ "stmt_per_request_hint": null,
+ "deviation": "手册要求 A/B/C/D 均为 2 vCPU / 4 GB；实测四台规格一致：2 vCPU / 1771 MB（约 1.7 GiB，无 swap）。系统（Ubuntu 22.04.5 LTS）与 MySQL 8.0.46 符合手册，内存未达手册要求。本报告全部数据均在该内存规格下采集，不可与 4 GB 环境的结果直接比较。"
+}

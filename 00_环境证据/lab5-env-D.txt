@@ -1,0 +1,33 @@
+hcss-ecs-21df
+OS=Ubuntu 22.04.5 LTS
+IP=172.31.6.72
+2
+Mem:            1771         482         197           2        1091        1108
+prometheus, version 2.54.1 (branch: HEAD, revision: e6cfa720fbe6280153fab13090a483dbd40bece3)
+  build user:       root@812ffd741951
+--- prometheus.yml ---
+global:
+  scrape_interval: 1s
+  evaluation_interval: 1s
+scrape_configs:
+  - job_name: node
+    static_configs:
+      - targets: ['172.31.6.101:9100']
+        labels: {host: A-compiler}
+      - targets: ['172.31.9.91:9100']
+        labels: {host: B-app}
+      - targets: ['172.31.6.225:9100']
+        labels: {host: C-db}
+      - targets: ['172.31.6.72:9100']
+        labels: {host: D-monitor}
+  - job_name: lab5-jpa
+    metrics_path: /actuator/prometheus
+    static_configs:
+      - targets: ['172.31.9.91:8081']
+  - job_name: lab5-flux
+    metrics_path: /actuator/prometheus
+    static_configs:
+      - targets: ['172.31.9.91:8082']
+  - job_name: lab5-mysql
+    static_configs:
+      - targets: ['172.31.6.225:9104']

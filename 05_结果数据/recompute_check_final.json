@@ -1,0 +1,3950 @@
+{
+ "generated_at": "2026-12-14T16:51:27+0800",
+ "current_run_id": "r20261213_2047",
+ "current_join_run_id": "r_join_2047",
+ "archive_run_id": "r20261213_1710",
+ "archive_join_run_id": "r_join_1719",
+ "archive_note": "05_结果数据/recompute_check_archive_1710_1719.json 与 recompute_check.json 为历史批次复算，仅作留档，不用于证明当前正式批次",
+ "jtl_archive": "05_结果数据/正式批原始JTL.tgz",
+ "jmeter_log_archive": "05_结果数据/jmeter_logs.tgz",
+ "jmeter_log_available": true,
+ "jmeter_log_note": "15 份正式 JMeter 日志已随包提供；逐份核对 SHA-256 与 meta 一致，并用 Running test (epoch_ms) 复核窗口起点与终点",
+ "protocol": "total=130 ramp=10 steady=120 warmup=45；window_start=Running test + 10000；window_end=Running test + 130000",
+ "window_rule": "window = [window_start_ms, window_end_ms)；throughput = samples_in_window / 120；JTL 的 timeStamp 按样本开始时间筛选",
+ "checks_policy": "meta 字段缺失即失败，不使用 meta.get(..., 默认值)；每档 checks 记录所有比较字段",
+ "percentile_method": "nearest-rank：ceil(p*n/100)-1",
+ "total": 15,
+ "inconsistent": 0,
+ "rows": [
+  {
+   "case": "r20261213_2047/jpa/1",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "jpa",
+   "threads": 1,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\jpa_1.jtl",
+   "meta_path": "05_结果数据/主实验/r20261213_2047/jpa_1.meta.json",
+   "stat_path": "05_结果数据/主实验/r20261213_2047/jpa_1.stat.json",
+   "mon_path": "05_结果数据/主实验/r20261213_2047/jpa_1.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\jpa_1_jmeter.log",
+   "jtl_sha256": "942fd53c5e6a79f315fcd64607fc8bccb61bc830396556efce45beb970ff0df8",
+   "meta_sha256": "1a9b097e258e5f8cf12a5caaaf74071ddc84b038ff6fa214257c1a495d69f3ef",
+   "jmeter_log_sha256": "b7ec47290af0f4015745beb34007b8aee3aa0b9cfb3eb5c68d60129b37f22cc9",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797165165358,
+   "window_end_ms": 1797165285358,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797165155358,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 49124,
+    "throughput": 409.37,
+    "avg_ms": 2.4,
+    "p50_ms": 2,
+    "p90_ms": 3,
+    "p95_ms": 3,
+    "p99_ms": 4,
+    "max_ms": 25,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 49124,
+     "stat_json": 49124,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 409.37,
+     "stat_json": 409.37,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 2.4,
+     "stat_json": 2.4,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 2,
+     "stat_json": 2,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 4,
+     "stat_json": 4,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 25,
+     "stat_json": 25,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 49124,
+     "summary": 49124,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 409.37,
+     "summary": 409.37,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 2.4,
+     "summary": 2.4,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 2,
+     "summary": 2,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 3,
+     "summary": 3,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 3,
+     "summary": 3,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 4,
+     "summary": 4,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 25,
+     "summary": 25,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r20261213_2047",
+     "expected": "r20261213_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "jpa",
+     "expected": "jpa",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 1,
+     "expected": 1,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "separate",
+     "expected": "separate",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "942fd53c5e6a79f315fcd64607fc8bccb61bc830396556efce45beb970ff0df8",
+     "expected": "942fd53c5e6a79f315fcd64607fc8bccb61bc830396556efce45beb970ff0df8",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "b7ec47290af0f4015745beb34007b8aee3aa0b9cfb3eb5c68d60129b37f22cc9",
+     "expected": "b7ec47290af0f4015745beb34007b8aee3aa0b9cfb3eb5c68d60129b37f22cc9",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797165165358,
+     "expected": 1797165165358,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797165285358,
+     "expected": 1797165285358,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "942fd53c5e6a79f315fcd64607fc8bccb61bc830396556efce45beb970ff0df8",
+     "expected": "942fd53c5e6a79f315fcd64607fc8bccb61bc830396556efce45beb970ff0df8",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "b7ec47290af0f4015745beb34007b8aee3aa0b9cfb3eb5c68d60129b37f22cc9",
+     "expected": "b7ec47290af0f4015745beb34007b8aee3aa0b9cfb3eb5c68d60129b37f22cc9",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r20261213_2047/jpa/10",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "jpa",
+   "threads": 10,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\jpa_10.jtl",
+   "meta_path": "05_结果数据/主实验/r20261213_2047/jpa_10.meta.json",
+   "stat_path": "05_结果数据/主实验/r20261213_2047/jpa_10.stat.json",
+   "mon_path": "05_结果数据/主实验/r20261213_2047/jpa_10.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\jpa_10_jmeter.log",
+   "jtl_sha256": "f03c044a4f60c614c19cb8f38158121c18f0e0076c12d798c343fe3a2cc0ab20",
+   "meta_sha256": "88fd22ddae3257c0f2ce6cf825bacd5a280de412d00f999ef7065d8b95aff815",
+   "jmeter_log_sha256": "390f45fdc272ec448836fd08ba9aa77cd41ce86f0c983cfcdcb070100abef588",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797165347087,
+   "window_end_ms": 1797165467087,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797165337087,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 181775,
+    "throughput": 1514.79,
+    "avg_ms": 6.56,
+    "p50_ms": 6,
+    "p90_ms": 9,
+    "p95_ms": 10,
+    "p99_ms": 15,
+    "max_ms": 37,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 181775,
+     "stat_json": 181775,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1514.79,
+     "stat_json": 1514.79,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 6.56,
+     "stat_json": 6.56,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 6,
+     "stat_json": 6,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 9,
+     "stat_json": 9,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 10,
+     "stat_json": 10,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 15,
+     "stat_json": 15,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 37,
+     "stat_json": 37,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 181775,
+     "summary": 181775,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1514.79,
+     "summary": 1514.79,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 6.56,
+     "summary": 6.56,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 6,
+     "summary": 6,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 9,
+     "summary": 9,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 10,
+     "summary": 10,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 15,
+     "summary": 15,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 37,
+     "summary": 37,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r20261213_2047",
+     "expected": "r20261213_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "jpa",
+     "expected": "jpa",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "separate",
+     "expected": "separate",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "f03c044a4f60c614c19cb8f38158121c18f0e0076c12d798c343fe3a2cc0ab20",
+     "expected": "f03c044a4f60c614c19cb8f38158121c18f0e0076c12d798c343fe3a2cc0ab20",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "390f45fdc272ec448836fd08ba9aa77cd41ce86f0c983cfcdcb070100abef588",
+     "expected": "390f45fdc272ec448836fd08ba9aa77cd41ce86f0c983cfcdcb070100abef588",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797165347087,
+     "expected": 1797165347087,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797165467087,
+     "expected": 1797165467087,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "f03c044a4f60c614c19cb8f38158121c18f0e0076c12d798c343fe3a2cc0ab20",
+     "expected": "f03c044a4f60c614c19cb8f38158121c18f0e0076c12d798c343fe3a2cc0ab20",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "390f45fdc272ec448836fd08ba9aa77cd41ce86f0c983cfcdcb070100abef588",
+     "expected": "390f45fdc272ec448836fd08ba9aa77cd41ce86f0c983cfcdcb070100abef588",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r20261213_2047/jpa/50",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "jpa",
+   "threads": 50,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\jpa_50.jtl",
+   "meta_path": "05_结果数据/主实验/r20261213_2047/jpa_50.meta.json",
+   "stat_path": "05_结果数据/主实验/r20261213_2047/jpa_50.stat.json",
+   "mon_path": "05_结果数据/主实验/r20261213_2047/jpa_50.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\jpa_50_jmeter.log",
+   "jtl_sha256": "110eec373ea7604574e22def44eb361890457d62b99d274bae70066145798de3",
+   "meta_sha256": "dfafff8e42a832a6b61d5da1a7557632f7f9869e6e2357131af342c01405cb3b",
+   "jmeter_log_sha256": "66ea3b8af9c0b5dc0104ef1f166efbddf4b322d899f7acaff42479ef61ae403c",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797165529403,
+   "window_end_ms": 1797165649403,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797165519403,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 197549,
+    "throughput": 1646.24,
+    "avg_ms": 30.33,
+    "p50_ms": 29,
+    "p90_ms": 50,
+    "p95_ms": 59,
+    "p99_ms": 82,
+    "max_ms": 182,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 197549,
+     "stat_json": 197549,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1646.24,
+     "stat_json": 1646.24,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 30.33,
+     "stat_json": 30.33,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 29,
+     "stat_json": 29,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 50,
+     "stat_json": 50,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 59,
+     "stat_json": 59,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 82,
+     "stat_json": 82,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 182,
+     "stat_json": 182,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 197549,
+     "summary": 197549,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1646.24,
+     "summary": 1646.24,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 30.33,
+     "summary": 30.33,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 29,
+     "summary": 29,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 50,
+     "summary": 50,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 59,
+     "summary": 59,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 82,
+     "summary": 82,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 182,
+     "summary": 182,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r20261213_2047",
+     "expected": "r20261213_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "jpa",
+     "expected": "jpa",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 50,
+     "expected": 50,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "separate",
+     "expected": "separate",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "110eec373ea7604574e22def44eb361890457d62b99d274bae70066145798de3",
+     "expected": "110eec373ea7604574e22def44eb361890457d62b99d274bae70066145798de3",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "66ea3b8af9c0b5dc0104ef1f166efbddf4b322d899f7acaff42479ef61ae403c",
+     "expected": "66ea3b8af9c0b5dc0104ef1f166efbddf4b322d899f7acaff42479ef61ae403c",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797165529403,
+     "expected": 1797165529403,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797165649403,
+     "expected": 1797165649403,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "110eec373ea7604574e22def44eb361890457d62b99d274bae70066145798de3",
+     "expected": "110eec373ea7604574e22def44eb361890457d62b99d274bae70066145798de3",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "66ea3b8af9c0b5dc0104ef1f166efbddf4b322d899f7acaff42479ef61ae403c",
+     "expected": "66ea3b8af9c0b5dc0104ef1f166efbddf4b322d899f7acaff42479ef61ae403c",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r20261213_2047/jpa/100",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "jpa",
+   "threads": 100,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\jpa_100.jtl",
+   "meta_path": "05_结果数据/主实验/r20261213_2047/jpa_100.meta.json",
+   "stat_path": "05_结果数据/主实验/r20261213_2047/jpa_100.stat.json",
+   "mon_path": "05_结果数据/主实验/r20261213_2047/jpa_100.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\jpa_100_jmeter.log",
+   "jtl_sha256": "0b442c32789713522267751c0fc87bcd5397d8dd794a3080f92628c21195d788",
+   "meta_sha256": "6331bb0e5fb587a4c9425dd12be3709694f3203a2e59686ce9a640dde00fcb65",
+   "jmeter_log_sha256": "fc2779d2712ec2b001af5cc16bed1b28193c72b0c6c5f6b357ae4ce30a53861a",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797165712155,
+   "window_end_ms": 1797165832155,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797165702155,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 193823,
+    "throughput": 1615.19,
+    "avg_ms": 61.87,
+    "p50_ms": 48,
+    "p90_ms": 128,
+    "p95_ms": 165,
+    "p99_ms": 251,
+    "max_ms": 763,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 193823,
+     "stat_json": 193823,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1615.19,
+     "stat_json": 1615.19,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 61.87,
+     "stat_json": 61.87,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 48,
+     "stat_json": 48,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 128,
+     "stat_json": 128,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 165,
+     "stat_json": 165,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 251,
+     "stat_json": 251,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 763,
+     "stat_json": 763,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 193823,
+     "summary": 193823,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1615.19,
+     "summary": 1615.19,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 61.87,
+     "summary": 61.87,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 48,
+     "summary": 48,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 128,
+     "summary": 128,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 165,
+     "summary": 165,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 251,
+     "summary": 251,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 763,
+     "summary": 763,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r20261213_2047",
+     "expected": "r20261213_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "jpa",
+     "expected": "jpa",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 100,
+     "expected": 100,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "separate",
+     "expected": "separate",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "0b442c32789713522267751c0fc87bcd5397d8dd794a3080f92628c21195d788",
+     "expected": "0b442c32789713522267751c0fc87bcd5397d8dd794a3080f92628c21195d788",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "fc2779d2712ec2b001af5cc16bed1b28193c72b0c6c5f6b357ae4ce30a53861a",
+     "expected": "fc2779d2712ec2b001af5cc16bed1b28193c72b0c6c5f6b357ae4ce30a53861a",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797165712155,
+     "expected": 1797165712155,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797165832155,
+     "expected": 1797165832155,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "0b442c32789713522267751c0fc87bcd5397d8dd794a3080f92628c21195d788",
+     "expected": "0b442c32789713522267751c0fc87bcd5397d8dd794a3080f92628c21195d788",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "fc2779d2712ec2b001af5cc16bed1b28193c72b0c6c5f6b357ae4ce30a53861a",
+     "expected": "fc2779d2712ec2b001af5cc16bed1b28193c72b0c6c5f6b357ae4ce30a53861a",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r20261213_2047/jpa/200",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "jpa",
+   "threads": 200,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\jpa_200.jtl",
+   "meta_path": "05_结果数据/主实验/r20261213_2047/jpa_200.meta.json",
+   "stat_path": "05_结果数据/主实验/r20261213_2047/jpa_200.stat.json",
+   "mon_path": "05_结果数据/主实验/r20261213_2047/jpa_200.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\jpa_200_jmeter.log",
+   "jtl_sha256": "395a147b7835db3480ae391acad2c989b06c666bb644b6cb88931608caa66c57",
+   "meta_sha256": "500e6ea49a1502c20673eb036138f57d0d2b713ea9076109b07955cdf76f6d07",
+   "jmeter_log_sha256": "147679bbef366859fa0317bdeea3b5e01824572496ded091f2e085c31d7d6ec3",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797165895148,
+   "window_end_ms": 1797166015148,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797165885148,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 192579,
+    "throughput": 1604.83,
+    "avg_ms": 124.51,
+    "p50_ms": 54,
+    "p90_ms": 322,
+    "p95_ms": 443,
+    "p99_ms": 720,
+    "max_ms": 2052,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 192579,
+     "stat_json": 192579,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1604.83,
+     "stat_json": 1604.83,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 124.51,
+     "stat_json": 124.51,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 54,
+     "stat_json": 54,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 322,
+     "stat_json": 322,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 443,
+     "stat_json": 443,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 720,
+     "stat_json": 720,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 2052,
+     "stat_json": 2052,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 192579,
+     "summary": 192579,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1604.83,
+     "summary": 1604.83,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 124.51,
+     "summary": 124.51,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 54,
+     "summary": 54,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 322,
+     "summary": 322,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 443,
+     "summary": 443,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 720,
+     "summary": 720,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 2052,
+     "summary": 2052,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r20261213_2047",
+     "expected": "r20261213_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "jpa",
+     "expected": "jpa",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 200,
+     "expected": 200,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "separate",
+     "expected": "separate",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "395a147b7835db3480ae391acad2c989b06c666bb644b6cb88931608caa66c57",
+     "expected": "395a147b7835db3480ae391acad2c989b06c666bb644b6cb88931608caa66c57",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "147679bbef366859fa0317bdeea3b5e01824572496ded091f2e085c31d7d6ec3",
+     "expected": "147679bbef366859fa0317bdeea3b5e01824572496ded091f2e085c31d7d6ec3",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797165895148,
+     "expected": 1797165895148,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797166015148,
+     "expected": 1797166015148,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "395a147b7835db3480ae391acad2c989b06c666bb644b6cb88931608caa66c57",
+     "expected": "395a147b7835db3480ae391acad2c989b06c666bb644b6cb88931608caa66c57",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "147679bbef366859fa0317bdeea3b5e01824572496ded091f2e085c31d7d6ec3",
+     "expected": "147679bbef366859fa0317bdeea3b5e01824572496ded091f2e085c31d7d6ec3",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r20261213_2047/flux/1",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "flux",
+   "threads": 1,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\flux_1.jtl",
+   "meta_path": "05_结果数据/主实验/r20261213_2047/flux_1.meta.json",
+   "stat_path": "05_结果数据/主实验/r20261213_2047/flux_1.stat.json",
+   "mon_path": "05_结果数据/主实验/r20261213_2047/flux_1.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\flux_1_jmeter.log",
+   "jtl_sha256": "19a53b2680e7a6ba00ee9c1afe56cdfff7d161b510186add6af94ba9fd2a836c",
+   "meta_sha256": "f356c99a309ab8d8a1526917f07c9e167a694994b4cc4bae50b9caa54c55e1b8",
+   "jmeter_log_sha256": "808d60c6d719c5de8e33fdee4e4f5a5810cae0d037c57045e2582bc0365bde71",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797166085581,
+   "window_end_ms": 1797166205581,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797166075581,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 46999,
+    "throughput": 391.66,
+    "avg_ms": 2.51,
+    "p50_ms": 2,
+    "p90_ms": 3,
+    "p95_ms": 3,
+    "p99_ms": 4,
+    "max_ms": 14,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 46999,
+     "stat_json": 46999,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 391.66,
+     "stat_json": 391.66,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 2.51,
+     "stat_json": 2.51,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 2,
+     "stat_json": 2,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 4,
+     "stat_json": 4,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 14,
+     "stat_json": 14,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 46999,
+     "summary": 46999,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 391.66,
+     "summary": 391.66,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 2.51,
+     "summary": 2.51,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 2,
+     "summary": 2,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 3,
+     "summary": 3,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 3,
+     "summary": 3,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 4,
+     "summary": 4,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 14,
+     "summary": 14,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r20261213_2047",
+     "expected": "r20261213_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "flux",
+     "expected": "flux",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 1,
+     "expected": 1,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "r2dbc",
+     "expected": "r2dbc",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-flux",
+     "expected": "lab5-flux",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-flux",
+     "expected": "lab5-flux",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "19a53b2680e7a6ba00ee9c1afe56cdfff7d161b510186add6af94ba9fd2a836c",
+     "expected": "19a53b2680e7a6ba00ee9c1afe56cdfff7d161b510186add6af94ba9fd2a836c",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "808d60c6d719c5de8e33fdee4e4f5a5810cae0d037c57045e2582bc0365bde71",
+     "expected": "808d60c6d719c5de8e33fdee4e4f5a5810cae0d037c57045e2582bc0365bde71",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797166085581,
+     "expected": 1797166085581,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797166205581,
+     "expected": 1797166205581,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "19a53b2680e7a6ba00ee9c1afe56cdfff7d161b510186add6af94ba9fd2a836c",
+     "expected": "19a53b2680e7a6ba00ee9c1afe56cdfff7d161b510186add6af94ba9fd2a836c",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "808d60c6d719c5de8e33fdee4e4f5a5810cae0d037c57045e2582bc0365bde71",
+     "expected": "808d60c6d719c5de8e33fdee4e4f5a5810cae0d037c57045e2582bc0365bde71",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r20261213_2047/flux/10",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "flux",
+   "threads": 10,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\flux_10.jtl",
+   "meta_path": "05_结果数据/主实验/r20261213_2047/flux_10.meta.json",
+   "stat_path": "05_结果数据/主实验/r20261213_2047/flux_10.stat.json",
+   "mon_path": "05_结果数据/主实验/r20261213_2047/flux_10.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\flux_10_jmeter.log",
+   "jtl_sha256": "f99995f261ad12e123ef407ba6a6af5faff1aa0cdceb40964f9b455472869558",
+   "meta_sha256": "5322cfa107671697fd3654d7795024cfbb6102f61eb5d480089aa049066e25d7",
+   "jmeter_log_sha256": "e195e9c54f0aaad3ed37534b7545634bf831a954f3405a792a4e226eb04dbf0c",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797166267423,
+   "window_end_ms": 1797166387423,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797166257423,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 151430,
+    "throughput": 1261.92,
+    "avg_ms": 7.89,
+    "p50_ms": 7,
+    "p90_ms": 11,
+    "p95_ms": 13,
+    "p99_ms": 18,
+    "max_ms": 55,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 151430,
+     "stat_json": 151430,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1261.92,
+     "stat_json": 1261.92,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 7.89,
+     "stat_json": 7.89,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 7,
+     "stat_json": 7,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 11,
+     "stat_json": 11,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 13,
+     "stat_json": 13,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 18,
+     "stat_json": 18,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 55,
+     "stat_json": 55,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 151430,
+     "summary": 151430,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1261.92,
+     "summary": 1261.92,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 7.89,
+     "summary": 7.89,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 7,
+     "summary": 7,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 11,
+     "summary": 11,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 13,
+     "summary": 13,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 18,
+     "summary": 18,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 55,
+     "summary": 55,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r20261213_2047",
+     "expected": "r20261213_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "flux",
+     "expected": "flux",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "r2dbc",
+     "expected": "r2dbc",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-flux",
+     "expected": "lab5-flux",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-flux",
+     "expected": "lab5-flux",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "f99995f261ad12e123ef407ba6a6af5faff1aa0cdceb40964f9b455472869558",
+     "expected": "f99995f261ad12e123ef407ba6a6af5faff1aa0cdceb40964f9b455472869558",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "e195e9c54f0aaad3ed37534b7545634bf831a954f3405a792a4e226eb04dbf0c",
+     "expected": "e195e9c54f0aaad3ed37534b7545634bf831a954f3405a792a4e226eb04dbf0c",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797166267423,
+     "expected": 1797166267423,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797166387423,
+     "expected": 1797166387423,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "f99995f261ad12e123ef407ba6a6af5faff1aa0cdceb40964f9b455472869558",
+     "expected": "f99995f261ad12e123ef407ba6a6af5faff1aa0cdceb40964f9b455472869558",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "e195e9c54f0aaad3ed37534b7545634bf831a954f3405a792a4e226eb04dbf0c",
+     "expected": "e195e9c54f0aaad3ed37534b7545634bf831a954f3405a792a4e226eb04dbf0c",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r20261213_2047/flux/50",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "flux",
+   "threads": 50,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\flux_50.jtl",
+   "meta_path": "05_结果数据/主实验/r20261213_2047/flux_50.meta.json",
+   "stat_path": "05_结果数据/主实验/r20261213_2047/flux_50.stat.json",
+   "mon_path": "05_结果数据/主实验/r20261213_2047/flux_50.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\flux_50_jmeter.log",
+   "jtl_sha256": "32742159442d4e95a922a1c34091f8239dd6dc22e8a9f41b2c99c9c5ebd0c7cd",
+   "meta_sha256": "f2cac2b5439a777bbbae23e4a5fe4f12119d567dd529328bc505592ed2133f17",
+   "jmeter_log_sha256": "9e3cfb9ddd72a3db6807da942c02387b17877769fc725c476cbb165366f0853b",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797166449713,
+   "window_end_ms": 1797166569713,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797166439713,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 158543,
+    "throughput": 1321.19,
+    "avg_ms": 37.8,
+    "p50_ms": 37,
+    "p90_ms": 50,
+    "p95_ms": 54,
+    "p99_ms": 64,
+    "max_ms": 101,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 158543,
+     "stat_json": 158543,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1321.19,
+     "stat_json": 1321.19,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 37.8,
+     "stat_json": 37.8,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 37,
+     "stat_json": 37,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 50,
+     "stat_json": 50,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 54,
+     "stat_json": 54,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 64,
+     "stat_json": 64,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 101,
+     "stat_json": 101,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 158543,
+     "summary": 158543,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1321.19,
+     "summary": 1321.19,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 37.8,
+     "summary": 37.8,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 37,
+     "summary": 37,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 50,
+     "summary": 50,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 54,
+     "summary": 54,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 64,
+     "summary": 64,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 101,
+     "summary": 101,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r20261213_2047",
+     "expected": "r20261213_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "flux",
+     "expected": "flux",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 50,
+     "expected": 50,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "r2dbc",
+     "expected": "r2dbc",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-flux",
+     "expected": "lab5-flux",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-flux",
+     "expected": "lab5-flux",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "32742159442d4e95a922a1c34091f8239dd6dc22e8a9f41b2c99c9c5ebd0c7cd",
+     "expected": "32742159442d4e95a922a1c34091f8239dd6dc22e8a9f41b2c99c9c5ebd0c7cd",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "9e3cfb9ddd72a3db6807da942c02387b17877769fc725c476cbb165366f0853b",
+     "expected": "9e3cfb9ddd72a3db6807da942c02387b17877769fc725c476cbb165366f0853b",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797166449713,
+     "expected": 1797166449713,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797166569713,
+     "expected": 1797166569713,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "32742159442d4e95a922a1c34091f8239dd6dc22e8a9f41b2c99c9c5ebd0c7cd",
+     "expected": "32742159442d4e95a922a1c34091f8239dd6dc22e8a9f41b2c99c9c5ebd0c7cd",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "9e3cfb9ddd72a3db6807da942c02387b17877769fc725c476cbb165366f0853b",
+     "expected": "9e3cfb9ddd72a3db6807da942c02387b17877769fc725c476cbb165366f0853b",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r20261213_2047/flux/100",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "flux",
+   "threads": 100,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\flux_100.jtl",
+   "meta_path": "05_结果数据/主实验/r20261213_2047/flux_100.meta.json",
+   "stat_path": "05_结果数据/主实验/r20261213_2047/flux_100.stat.json",
+   "mon_path": "05_结果数据/主实验/r20261213_2047/flux_100.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\flux_100_jmeter.log",
+   "jtl_sha256": "4bacfe988fcc4735e4841cf3aa4f7308a2009abaeef852459a0955514cabf057",
+   "meta_sha256": "4da1c9737aa22e175c2d648a0d7bbbd4e472918a42786248e069d9697f758b59",
+   "jmeter_log_sha256": "d5c44dcc4d0675dccb9ba201a735ca678a049ec6f58b7d37ef48b9e5e3e5e6d1",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797166632334,
+   "window_end_ms": 1797166752334,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797166622334,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 159037,
+    "throughput": 1325.31,
+    "avg_ms": 75.41,
+    "p50_ms": 74,
+    "p90_ms": 87,
+    "p95_ms": 92,
+    "p99_ms": 102,
+    "max_ms": 140,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 159037,
+     "stat_json": 159037,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1325.31,
+     "stat_json": 1325.31,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 75.41,
+     "stat_json": 75.41,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 74,
+     "stat_json": 74,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 87,
+     "stat_json": 87,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 92,
+     "stat_json": 92,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 102,
+     "stat_json": 102,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 140,
+     "stat_json": 140,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 159037,
+     "summary": 159037,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1325.31,
+     "summary": 1325.31,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 75.41,
+     "summary": 75.41,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 74,
+     "summary": 74,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 87,
+     "summary": 87,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 92,
+     "summary": 92,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 102,
+     "summary": 102,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 140,
+     "summary": 140,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r20261213_2047",
+     "expected": "r20261213_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "flux",
+     "expected": "flux",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 100,
+     "expected": 100,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "r2dbc",
+     "expected": "r2dbc",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-flux",
+     "expected": "lab5-flux",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-flux",
+     "expected": "lab5-flux",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "4bacfe988fcc4735e4841cf3aa4f7308a2009abaeef852459a0955514cabf057",
+     "expected": "4bacfe988fcc4735e4841cf3aa4f7308a2009abaeef852459a0955514cabf057",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "d5c44dcc4d0675dccb9ba201a735ca678a049ec6f58b7d37ef48b9e5e3e5e6d1",
+     "expected": "d5c44dcc4d0675dccb9ba201a735ca678a049ec6f58b7d37ef48b9e5e3e5e6d1",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797166632334,
+     "expected": 1797166632334,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797166752334,
+     "expected": 1797166752334,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "4bacfe988fcc4735e4841cf3aa4f7308a2009abaeef852459a0955514cabf057",
+     "expected": "4bacfe988fcc4735e4841cf3aa4f7308a2009abaeef852459a0955514cabf057",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "d5c44dcc4d0675dccb9ba201a735ca678a049ec6f58b7d37ef48b9e5e3e5e6d1",
+     "expected": "d5c44dcc4d0675dccb9ba201a735ca678a049ec6f58b7d37ef48b9e5e3e5e6d1",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r20261213_2047/flux/200",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "flux",
+   "threads": 200,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\flux_200.jtl",
+   "meta_path": "05_结果数据/主实验/r20261213_2047/flux_200.meta.json",
+   "stat_path": "05_结果数据/主实验/r20261213_2047/flux_200.stat.json",
+   "mon_path": "05_结果数据/主实验/r20261213_2047/flux_200.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r20261213_2047\\flux_200_jmeter.log",
+   "jtl_sha256": "520c3f507c62a20447599e991654b0e1a18de7b16cdd8c7dab983dbd63e48829",
+   "meta_sha256": "f1017624456bfbea9521755f1cb89c95f8c1385541032d78d4410cfbd6df984c",
+   "jmeter_log_sha256": "3ed0aa22daf5f2c1fd3d0f144f74faab426b9c8ae07fcb55b37309dbd45718da",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797166815222,
+   "window_end_ms": 1797166935222,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797166805222,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 156163,
+    "throughput": 1301.36,
+    "avg_ms": 153.65,
+    "p50_ms": 152,
+    "p90_ms": 167,
+    "p95_ms": 172,
+    "p99_ms": 182,
+    "max_ms": 232,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 156163,
+     "stat_json": 156163,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1301.36,
+     "stat_json": 1301.36,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 153.65,
+     "stat_json": 153.65,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 152,
+     "stat_json": 152,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 167,
+     "stat_json": 167,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 172,
+     "stat_json": 172,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 182,
+     "stat_json": 182,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 232,
+     "stat_json": 232,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 156163,
+     "summary": 156163,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1301.36,
+     "summary": 1301.36,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 153.65,
+     "summary": 153.65,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 152,
+     "summary": 152,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 167,
+     "summary": 167,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 172,
+     "summary": 172,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 182,
+     "summary": 182,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 232,
+     "summary": 232,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r20261213_2047",
+     "expected": "r20261213_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "flux",
+     "expected": "flux",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 200,
+     "expected": 200,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "r2dbc",
+     "expected": "r2dbc",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-flux",
+     "expected": "lab5-flux",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-flux",
+     "expected": "lab5-flux",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "520c3f507c62a20447599e991654b0e1a18de7b16cdd8c7dab983dbd63e48829",
+     "expected": "520c3f507c62a20447599e991654b0e1a18de7b16cdd8c7dab983dbd63e48829",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "3ed0aa22daf5f2c1fd3d0f144f74faab426b9c8ae07fcb55b37309dbd45718da",
+     "expected": "3ed0aa22daf5f2c1fd3d0f144f74faab426b9c8ae07fcb55b37309dbd45718da",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797166815222,
+     "expected": 1797166815222,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797166935222,
+     "expected": 1797166935222,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "520c3f507c62a20447599e991654b0e1a18de7b16cdd8c7dab983dbd63e48829",
+     "expected": "520c3f507c62a20447599e991654b0e1a18de7b16cdd8c7dab983dbd63e48829",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "3ed0aa22daf5f2c1fd3d0f144f74faab426b9c8ae07fcb55b37309dbd45718da",
+     "expected": "3ed0aa22daf5f2c1fd3d0f144f74faab426b9c8ae07fcb55b37309dbd45718da",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r_join_2047/jpa/1",
+   "run_id": "r_join_2047",
+   "kind": "Join",
+   "version": "jpa",
+   "threads": 1,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r_join_2047\\jpa_1.jtl",
+   "meta_path": "05_结果数据/Join补充实验/r_join_2047/jpa_1.meta.json",
+   "stat_path": "05_结果数据/Join补充实验/r_join_2047/jpa_1.stat.json",
+   "mon_path": "05_结果数据/Join补充实验/r_join_2047/jpa_1.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r_join_2047\\jpa_1_jmeter.log",
+   "jtl_sha256": "dfd8eb9b4a5018d07ade64efa563c21e8c0d27e3519c83d24280f63386713f71",
+   "meta_sha256": "2e204e403b381d1f9a66a2f6230328bd618565874ef259e0f5b6ad213927b6a4",
+   "jmeter_log_sha256": "2cb5020b70da28bfaae09e5488bd65e077d527ca391398ab543882296a13473d",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797167472643,
+   "window_end_ms": 1797167592643,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797167462643,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 61579,
+    "throughput": 513.16,
+    "avg_ms": 1.9,
+    "p50_ms": 2,
+    "p90_ms": 2,
+    "p95_ms": 2,
+    "p99_ms": 3,
+    "max_ms": 28,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 61579,
+     "stat_json": 61579,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 513.16,
+     "stat_json": 513.16,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 1.9,
+     "stat_json": 1.9,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 2,
+     "stat_json": 2,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 2,
+     "stat_json": 2,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 2,
+     "stat_json": 2,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 28,
+     "stat_json": 28,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 61579,
+     "summary": 61579,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 513.16,
+     "summary": 513.16,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 1.9,
+     "summary": 1.9,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 2,
+     "summary": 2,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 2,
+     "summary": 2,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 2,
+     "summary": 2,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 3,
+     "summary": 3,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 28,
+     "summary": 28,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r_join_2047",
+     "expected": "r_join_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "jpa",
+     "expected": "jpa",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 1,
+     "expected": 1,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "join",
+     "expected": "join",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-jpa-join",
+     "expected": "lab5-jpa-join",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "dfd8eb9b4a5018d07ade64efa563c21e8c0d27e3519c83d24280f63386713f71",
+     "expected": "dfd8eb9b4a5018d07ade64efa563c21e8c0d27e3519c83d24280f63386713f71",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "2cb5020b70da28bfaae09e5488bd65e077d527ca391398ab543882296a13473d",
+     "expected": "2cb5020b70da28bfaae09e5488bd65e077d527ca391398ab543882296a13473d",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797167472643,
+     "expected": 1797167472643,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797167592643,
+     "expected": 1797167592643,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "dfd8eb9b4a5018d07ade64efa563c21e8c0d27e3519c83d24280f63386713f71",
+     "expected": "dfd8eb9b4a5018d07ade64efa563c21e8c0d27e3519c83d24280f63386713f71",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "2cb5020b70da28bfaae09e5488bd65e077d527ca391398ab543882296a13473d",
+     "expected": "2cb5020b70da28bfaae09e5488bd65e077d527ca391398ab543882296a13473d",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r_join_2047/jpa/10",
+   "run_id": "r_join_2047",
+   "kind": "Join",
+   "version": "jpa",
+   "threads": 10,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r_join_2047\\jpa_10.jtl",
+   "meta_path": "05_结果数据/Join补充实验/r_join_2047/jpa_10.meta.json",
+   "stat_path": "05_结果数据/Join补充实验/r_join_2047/jpa_10.stat.json",
+   "mon_path": "05_结果数据/Join补充实验/r_join_2047/jpa_10.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r_join_2047\\jpa_10_jmeter.log",
+   "jtl_sha256": "b2dd7f57612c67bbaf75dbf1dbebd412b8683d5b481049ad6eaf765261df0fac",
+   "meta_sha256": "15bd848199f6d064d8f5a5c9a8690b80798a28ad7a92f1356771de395289ee29",
+   "jmeter_log_sha256": "b4a8e6a0ed73770dca7599e3d756f57cfc152b3da2b10f8da1875a40f8b32c06",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797167654356,
+   "window_end_ms": 1797167774356,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797167644356,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 225777,
+    "throughput": 1881.47,
+    "avg_ms": 5.28,
+    "p50_ms": 5,
+    "p90_ms": 7,
+    "p95_ms": 8,
+    "p99_ms": 13,
+    "max_ms": 38,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 225777,
+     "stat_json": 225777,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1881.47,
+     "stat_json": 1881.47,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 5.28,
+     "stat_json": 5.28,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 5,
+     "stat_json": 5,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 7,
+     "stat_json": 7,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 8,
+     "stat_json": 8,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 13,
+     "stat_json": 13,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 38,
+     "stat_json": 38,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 225777,
+     "summary": 225777,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1881.47,
+     "summary": 1881.47,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 5.28,
+     "summary": 5.28,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 5,
+     "summary": 5,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 7,
+     "summary": 7,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 8,
+     "summary": 8,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 13,
+     "summary": 13,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 38,
+     "summary": 38,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r_join_2047",
+     "expected": "r_join_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "jpa",
+     "expected": "jpa",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "join",
+     "expected": "join",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-jpa-join",
+     "expected": "lab5-jpa-join",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "b2dd7f57612c67bbaf75dbf1dbebd412b8683d5b481049ad6eaf765261df0fac",
+     "expected": "b2dd7f57612c67bbaf75dbf1dbebd412b8683d5b481049ad6eaf765261df0fac",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "b4a8e6a0ed73770dca7599e3d756f57cfc152b3da2b10f8da1875a40f8b32c06",
+     "expected": "b4a8e6a0ed73770dca7599e3d756f57cfc152b3da2b10f8da1875a40f8b32c06",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797167654356,
+     "expected": 1797167654356,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797167774356,
+     "expected": 1797167774356,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "b2dd7f57612c67bbaf75dbf1dbebd412b8683d5b481049ad6eaf765261df0fac",
+     "expected": "b2dd7f57612c67bbaf75dbf1dbebd412b8683d5b481049ad6eaf765261df0fac",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "b4a8e6a0ed73770dca7599e3d756f57cfc152b3da2b10f8da1875a40f8b32c06",
+     "expected": "b4a8e6a0ed73770dca7599e3d756f57cfc152b3da2b10f8da1875a40f8b32c06",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r_join_2047/jpa/50",
+   "run_id": "r_join_2047",
+   "kind": "Join",
+   "version": "jpa",
+   "threads": 50,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r_join_2047\\jpa_50.jtl",
+   "meta_path": "05_结果数据/Join补充实验/r_join_2047/jpa_50.meta.json",
+   "stat_path": "05_结果数据/Join补充实验/r_join_2047/jpa_50.stat.json",
+   "mon_path": "05_结果数据/Join补充实验/r_join_2047/jpa_50.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r_join_2047\\jpa_50_jmeter.log",
+   "jtl_sha256": "268507d7b1f6f47b1665d51b29cb3fe71cb5513cd64cfb19c10474b0ec806ab9",
+   "meta_sha256": "1f11a1ef923e28d3751646092d86bd2b08cdff49f9b4f66c6bb18c252166160d",
+   "jmeter_log_sha256": "6af5df08a9c82ec68c3f3a7fe3734c8fe95a99645a7b1868e480d4bba4cf564e",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797167837076,
+   "window_end_ms": 1797167957076,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797167827076,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 246017,
+    "throughput": 2050.14,
+    "avg_ms": 24.35,
+    "p50_ms": 22,
+    "p90_ms": 41,
+    "p95_ms": 49,
+    "p99_ms": 68,
+    "max_ms": 206,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 246017,
+     "stat_json": 246017,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 2050.14,
+     "stat_json": 2050.14,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 24.35,
+     "stat_json": 24.35,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 22,
+     "stat_json": 22,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 41,
+     "stat_json": 41,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 49,
+     "stat_json": 49,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 68,
+     "stat_json": 68,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 206,
+     "stat_json": 206,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 246017,
+     "summary": 246017,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 2050.14,
+     "summary": 2050.14,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 24.35,
+     "summary": 24.35,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 22,
+     "summary": 22,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 41,
+     "summary": 41,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 49,
+     "summary": 49,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 68,
+     "summary": 68,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 206,
+     "summary": 206,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r_join_2047",
+     "expected": "r_join_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "jpa",
+     "expected": "jpa",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 50,
+     "expected": 50,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "join",
+     "expected": "join",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-jpa-join",
+     "expected": "lab5-jpa-join",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "268507d7b1f6f47b1665d51b29cb3fe71cb5513cd64cfb19c10474b0ec806ab9",
+     "expected": "268507d7b1f6f47b1665d51b29cb3fe71cb5513cd64cfb19c10474b0ec806ab9",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "6af5df08a9c82ec68c3f3a7fe3734c8fe95a99645a7b1868e480d4bba4cf564e",
+     "expected": "6af5df08a9c82ec68c3f3a7fe3734c8fe95a99645a7b1868e480d4bba4cf564e",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797167837076,
+     "expected": 1797167837076,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797167957076,
+     "expected": 1797167957076,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "268507d7b1f6f47b1665d51b29cb3fe71cb5513cd64cfb19c10474b0ec806ab9",
+     "expected": "268507d7b1f6f47b1665d51b29cb3fe71cb5513cd64cfb19c10474b0ec806ab9",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "6af5df08a9c82ec68c3f3a7fe3734c8fe95a99645a7b1868e480d4bba4cf564e",
+     "expected": "6af5df08a9c82ec68c3f3a7fe3734c8fe95a99645a7b1868e480d4bba4cf564e",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r_join_2047/jpa/100",
+   "run_id": "r_join_2047",
+   "kind": "Join",
+   "version": "jpa",
+   "threads": 100,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r_join_2047\\jpa_100.jtl",
+   "meta_path": "05_结果数据/Join补充实验/r_join_2047/jpa_100.meta.json",
+   "stat_path": "05_结果数据/Join补充实验/r_join_2047/jpa_100.stat.json",
+   "mon_path": "05_结果数据/Join补充实验/r_join_2047/jpa_100.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r_join_2047\\jpa_100_jmeter.log",
+   "jtl_sha256": "d6d35aba3185cd8cf6b7b0841a85cc99939ab4ead9508b009900cccf2af85593",
+   "meta_sha256": "99a9f94250b08767069e683df81dcf037cbd6ee40ce6a1ca7d019823d4ed7aa3",
+   "jmeter_log_sha256": "48a4cdae41a29b16d2bd6417a8cb5f2af3206233e55786b402782307e75d3672",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797168020336,
+   "window_end_ms": 1797168140336,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797168010336,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 248622,
+    "throughput": 2071.85,
+    "avg_ms": 48.22,
+    "p50_ms": 31,
+    "p90_ms": 108,
+    "p95_ms": 141,
+    "p99_ms": 227,
+    "max_ms": 650,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 248622,
+     "stat_json": 248622,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 2071.85,
+     "stat_json": 2071.85,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 48.22,
+     "stat_json": 48.22,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 31,
+     "stat_json": 31,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 108,
+     "stat_json": 108,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 141,
+     "stat_json": 141,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 227,
+     "stat_json": 227,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 650,
+     "stat_json": 650,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 248622,
+     "summary": 248622,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 2071.85,
+     "summary": 2071.85,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 48.22,
+     "summary": 48.22,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 31,
+     "summary": 31,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 108,
+     "summary": 108,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 141,
+     "summary": 141,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 227,
+     "summary": 227,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 650,
+     "summary": 650,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r_join_2047",
+     "expected": "r_join_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "jpa",
+     "expected": "jpa",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 100,
+     "expected": 100,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "join",
+     "expected": "join",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-jpa-join",
+     "expected": "lab5-jpa-join",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "d6d35aba3185cd8cf6b7b0841a85cc99939ab4ead9508b009900cccf2af85593",
+     "expected": "d6d35aba3185cd8cf6b7b0841a85cc99939ab4ead9508b009900cccf2af85593",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "48a4cdae41a29b16d2bd6417a8cb5f2af3206233e55786b402782307e75d3672",
+     "expected": "48a4cdae41a29b16d2bd6417a8cb5f2af3206233e55786b402782307e75d3672",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797168020336,
+     "expected": 1797168020336,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797168140336,
+     "expected": 1797168140336,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "d6d35aba3185cd8cf6b7b0841a85cc99939ab4ead9508b009900cccf2af85593",
+     "expected": "d6d35aba3185cd8cf6b7b0841a85cc99939ab4ead9508b009900cccf2af85593",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "48a4cdae41a29b16d2bd6417a8cb5f2af3206233e55786b402782307e75d3672",
+     "expected": "48a4cdae41a29b16d2bd6417a8cb5f2af3206233e55786b402782307e75d3672",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "case": "r_join_2047/jpa/200",
+   "run_id": "r_join_2047",
+   "kind": "Join",
+   "version": "jpa",
+   "threads": 200,
+   "JTL_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r_join_2047\\jpa_200.jtl",
+   "meta_path": "05_结果数据/Join补充实验/r_join_2047/jpa_200.meta.json",
+   "stat_path": "05_结果数据/Join补充实验/r_join_2047/jpa_200.stat.json",
+   "mon_path": "05_结果数据/Join补充实验/r_join_2047/jpa_200.mon.json",
+   "JMeter日志_path": "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_recompute_djjgzt_v\\r_join_2047\\jpa_200_jmeter.log",
+   "jtl_sha256": "993a236ad0d235a930a426416bf71c50eff939cf25b5968ee83faac66f062b97",
+   "meta_sha256": "7e4cd2f586ffe30305e95562e2060476d64be7844609aa5530093facef52015c",
+   "jmeter_log_sha256": "2e502e8022f2af5dbd982ecf4b85cd057096373733477eee07c5d57225572ab4",
+   "jtl_sha256_matches_meta": true,
+   "jmeter_log_sha256_matches_meta": true,
+   "window_start_ms": 1797168204014,
+   "window_end_ms": 1797168324014,
+   "window_interval": "[window_start_ms, window_end_ms)",
+   "steady_duration_s": 120,
+   "window_duration_ok": true,
+   "jmeter_running_test_ms": 1797168194014,
+   "window_start_from_log_ok": true,
+   "window_end_from_log_ok": true,
+   "recomputed": {
+    "samples": 246191,
+    "throughput": 2051.59,
+    "avg_ms": 97.45,
+    "p50_ms": 38,
+    "p90_ms": 257,
+    "p95_ms": 357,
+    "p99_ms": 611,
+    "max_ms": 2138,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 246191,
+     "stat_json": 246191,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 2051.59,
+     "stat_json": 2051.59,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 97.45,
+     "stat_json": 97.45,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 38,
+     "stat_json": 38,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 257,
+     "stat_json": 257,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 357,
+     "stat_json": 357,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 611,
+     "stat_json": 611,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 2138,
+     "stat_json": 2138,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "stat_window_match": true,
+   "percentile_method_note": "历史 stat.json 描述为 round(p/100*n+0.5)-1；deploy/bench/pct_check.py 已对当前正式 15 份 + 历史 15 份共 30 份 JTL 证明 P95/P99 与 ceil(p*n/100)-1 完全一致，数值未变化。stat.py 与 recompute_final.py 均已统一为 ceil 实现。",
+   "summary_comparison": {
+    "samples": {
+     "recomputed": 246191,
+     "summary": 246191,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 2051.59,
+     "summary": 2051.59,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 97.45,
+     "summary": 97.45,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 38,
+     "summary": 38,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 257,
+     "summary": 257,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 357,
+     "summary": 357,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 611,
+     "summary": 611,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 2138,
+     "summary": 2138,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "summary": 0,
+     "match": true
+    }
+   },
+   "checks": {
+    "meta.run_id": {
+     "actual": "r_join_2047",
+     "expected": "r_join_2047",
+     "match": true
+    },
+    "meta.version": {
+     "actual": "jpa",
+     "expected": "jpa",
+     "match": true
+    },
+    "meta.threads": {
+     "actual": 200,
+     "expected": 200,
+     "match": true
+    },
+    "meta.mode": {
+     "actual": "join",
+     "expected": "join",
+     "match": true
+    },
+    "meta.target_container": {
+     "actual": "lab5-jpa-join",
+     "expected": "lab5-jpa-join",
+     "match": true
+    },
+    "meta.prometheus_job": {
+     "actual": "lab5-jpa",
+     "expected": "lab5-jpa",
+     "match": true
+    },
+    "meta.protocol_standard": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "meta.nonstandard": {
+     "actual": false,
+     "expected": false,
+     "match": true
+    },
+    "meta.total_duration_s": {
+     "actual": 130,
+     "expected": 130,
+     "match": true
+    },
+    "meta.ramp_up_s": {
+     "actual": 10,
+     "expected": 10,
+     "match": true
+    },
+    "meta.steady_duration_s": {
+     "actual": 120,
+     "expected": 120,
+     "match": true
+    },
+    "meta.warmup_s": {
+     "actual": 45,
+     "expected": 45,
+     "match": true
+    },
+    "jtl_sha256_matches_meta": {
+     "actual": "993a236ad0d235a930a426416bf71c50eff939cf25b5968ee83faac66f062b97",
+     "expected": "993a236ad0d235a930a426416bf71c50eff939cf25b5968ee83faac66f062b97",
+     "match": true
+    },
+    "jmeter_log_sha256_matches_meta": {
+     "actual": "2e502e8022f2af5dbd982ecf4b85cd057096373733477eee07c5d57225572ab4",
+     "expected": "2e502e8022f2af5dbd982ecf4b85cd057096373733477eee07c5d57225572ab4",
+     "match": true
+    },
+    "window_start_from_log": {
+     "actual": 1797168204014,
+     "expected": 1797168204014,
+     "match": true
+    },
+    "window_end_from_log": {
+     "actual": 1797168324014,
+     "expected": 1797168324014,
+     "match": true
+    },
+    "stat.window.total_duration_s": {
+     "actual": 130.0,
+     "expected": 130,
+     "match": true
+    },
+    "stat.window.ramp_up_s": {
+     "actual": 10.0,
+     "expected": 10,
+     "match": true
+    },
+    "stat.window.steady_duration_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.throughput_denominator_s": {
+     "actual": 120.0,
+     "expected": 120,
+     "match": true
+    },
+    "stat.percentile_method_nearest_rank": {
+     "actual": true,
+     "expected": true,
+     "match": true
+    },
+    "stat.jtl_sha256": {
+     "actual": "993a236ad0d235a930a426416bf71c50eff939cf25b5968ee83faac66f062b97",
+     "expected": "993a236ad0d235a930a426416bf71c50eff939cf25b5968ee83faac66f062b97",
+     "match": true
+    },
+    "stat.jmeter_log_sha256": {
+     "actual": "2e502e8022f2af5dbd982ecf4b85cd057096373733477eee07c5d57225572ab4",
+     "expected": "2e502e8022f2af5dbd982ecf4b85cd057096373733477eee07c5d57225572ab4",
+     "match": true
+    },
+    "no_smoke_in_summary": {
+     "actual": 0,
+     "expected": 0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+hcss-ecs-85ee
+OS=Ubuntu 22.04.5 LTS
+IP=172.31.6.101
+2
+Mem:            1771         366         827           2         577        1226
+openjdk version "21.0.13.1" 2026-11-17
+Apache Maven 3.6.3
+JMETER_HOME=/opt/apache-jmeter-5.6.3
+JMETER_JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64

@@ -1,0 +1,25 @@
+{
+ "jtl": "/root/bench/results/r20261213_1710/jpa_10.jtl",
+ "samples_total": 195440,
+ "samples_in_window": 184685,
+ "window": {
+  "start_ms": 1797152938886,
+  "end_ms": 1797153068886,
+  "planned_s": 130.0,
+  "observed_s": 119.78,
+  "excluded_ramp_s": 10.0
+ },
+ "throughput_rps": 1420.65,
+ "avg_ms": 6.45,
+ "p50_ms": 6,
+ "p90_ms": 9,
+ "p95_ms": 10,
+ "p99_ms": 15,
+ "min_ms": 2,
+ "max_ms": 40,
+ "errors": 0,
+ "error_rate_pct": 0.0,
+ "response_codes": {
+  "200": 184685
+ }
+}

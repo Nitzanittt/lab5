@@ -1,0 +1,610 @@
+{
+ "old_method": "k = int(round(p/100*n+0.5)) - 1",
+ "new_method": "nearest-rank：ceil(p*n/100)-1",
+ "total_cases": 30,
+ "changed_cases": 0,
+ "stat_mismatch_cases": 0,
+ "conclusion": "新旧算法在这 30 份数据的 P95/P99 上完全一致，且与 stat.json 一致；无需更新 summary/图表/报告",
+ "rows": [
+  {
+   "batch": "当前正式批次",
+   "run_id": "r20261213_2047",
+   "case": "flux_1",
+   "n": 46999,
+   "p95_ms": {
+    "old_round": 3,
+    "new_ceil": 3,
+    "stat_json": 3,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 4,
+    "new_ceil": 4,
+    "stat_json": 4,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r20261213_2047",
+   "case": "flux_10",
+   "n": 151430,
+   "p95_ms": {
+    "old_round": 13,
+    "new_ceil": 13,
+    "stat_json": 13,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 18,
+    "new_ceil": 18,
+    "stat_json": 18,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r20261213_2047",
+   "case": "flux_100",
+   "n": 159037,
+   "p95_ms": {
+    "old_round": 92,
+    "new_ceil": 92,
+    "stat_json": 92,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 102,
+    "new_ceil": 102,
+    "stat_json": 102,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r20261213_2047",
+   "case": "flux_200",
+   "n": 156163,
+   "p95_ms": {
+    "old_round": 172,
+    "new_ceil": 172,
+    "stat_json": 172,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 182,
+    "new_ceil": 182,
+    "stat_json": 182,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r20261213_2047",
+   "case": "flux_50",
+   "n": 158543,
+   "p95_ms": {
+    "old_round": 54,
+    "new_ceil": 54,
+    "stat_json": 54,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 64,
+    "new_ceil": 64,
+    "stat_json": 64,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r20261213_2047",
+   "case": "jpa_1",
+   "n": 49124,
+   "p95_ms": {
+    "old_round": 3,
+    "new_ceil": 3,
+    "stat_json": 3,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 4,
+    "new_ceil": 4,
+    "stat_json": 4,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r20261213_2047",
+   "case": "jpa_10",
+   "n": 181775,
+   "p95_ms": {
+    "old_round": 10,
+    "new_ceil": 10,
+    "stat_json": 10,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 15,
+    "new_ceil": 15,
+    "stat_json": 15,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r20261213_2047",
+   "case": "jpa_100",
+   "n": 193823,
+   "p95_ms": {
+    "old_round": 165,
+    "new_ceil": 165,
+    "stat_json": 165,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 251,
+    "new_ceil": 251,
+    "stat_json": 251,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r20261213_2047",
+   "case": "jpa_200",
+   "n": 192579,
+   "p95_ms": {
+    "old_round": 443,
+    "new_ceil": 443,
+    "stat_json": 443,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 720,
+    "new_ceil": 720,
+    "stat_json": 720,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r20261213_2047",
+   "case": "jpa_50",
+   "n": 197549,
+   "p95_ms": {
+    "old_round": 59,
+    "new_ceil": 59,
+    "stat_json": 59,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 82,
+    "new_ceil": 82,
+    "stat_json": 82,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r_join_2047",
+   "case": "jpa_1",
+   "n": 61579,
+   "p95_ms": {
+    "old_round": 2,
+    "new_ceil": 2,
+    "stat_json": 2,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 3,
+    "new_ceil": 3,
+    "stat_json": 3,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r_join_2047",
+   "case": "jpa_10",
+   "n": 225777,
+   "p95_ms": {
+    "old_round": 8,
+    "new_ceil": 8,
+    "stat_json": 8,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 13,
+    "new_ceil": 13,
+    "stat_json": 13,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r_join_2047",
+   "case": "jpa_100",
+   "n": 248622,
+   "p95_ms": {
+    "old_round": 141,
+    "new_ceil": 141,
+    "stat_json": 141,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 227,
+    "new_ceil": 227,
+    "stat_json": 227,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r_join_2047",
+   "case": "jpa_200",
+   "n": 246191,
+   "p95_ms": {
+    "old_round": 357,
+    "new_ceil": 357,
+    "stat_json": 357,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 611,
+    "new_ceil": 611,
+    "stat_json": 611,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "当前正式批次",
+   "run_id": "r_join_2047",
+   "case": "jpa_50",
+   "n": 246017,
+   "p95_ms": {
+    "old_round": 49,
+    "new_ceil": 49,
+    "stat_json": 49,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 68,
+    "new_ceil": 68,
+    "stat_json": 68,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r20261213_1710",
+   "case": "flux_1",
+   "n": 46864,
+   "p95_ms": {
+    "old_round": 3,
+    "new_ceil": 3,
+    "stat_json": 3,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 4,
+    "new_ceil": 4,
+    "stat_json": 4,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r20261213_1710",
+   "case": "flux_10",
+   "n": 160628,
+   "p95_ms": {
+    "old_round": 12,
+    "new_ceil": 12,
+    "stat_json": 12,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 18,
+    "new_ceil": 18,
+    "stat_json": 18,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r20261213_1710",
+   "case": "flux_100",
+   "n": 165537,
+   "p95_ms": {
+    "old_round": 89,
+    "new_ceil": 89,
+    "stat_json": 89,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 99,
+    "new_ceil": 99,
+    "stat_json": 99,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r20261213_1710",
+   "case": "flux_200",
+   "n": 164988,
+   "p95_ms": {
+    "old_round": 163,
+    "new_ceil": 163,
+    "stat_json": 163,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 175,
+    "new_ceil": 175,
+    "stat_json": 175,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r20261213_1710",
+   "case": "flux_50",
+   "n": 167612,
+   "p95_ms": {
+    "old_round": 51,
+    "new_ceil": 51,
+    "stat_json": 51,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 60,
+    "new_ceil": 60,
+    "stat_json": 60,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r20261213_1710",
+   "case": "jpa_1",
+   "n": 50361,
+   "p95_ms": {
+    "old_round": 3,
+    "new_ceil": 3,
+    "stat_json": 3,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 4,
+    "new_ceil": 4,
+    "stat_json": 4,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r20261213_1710",
+   "case": "jpa_10",
+   "n": 184991,
+   "p95_ms": {
+    "old_round": 10,
+    "new_ceil": 10,
+    "stat_json": 10,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 15,
+    "new_ceil": 15,
+    "stat_json": 15,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r20261213_1710",
+   "case": "jpa_100",
+   "n": 200144,
+   "p95_ms": {
+    "old_round": 163,
+    "new_ceil": 163,
+    "stat_json": 163,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 252,
+    "new_ceil": 252,
+    "stat_json": 252,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r20261213_1710",
+   "case": "jpa_200",
+   "n": 194965,
+   "p95_ms": {
+    "old_round": 423,
+    "new_ceil": 423,
+    "stat_json": 423,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 697,
+    "new_ceil": 697,
+    "stat_json": 697,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r20261213_1710",
+   "case": "jpa_50",
+   "n": 200119,
+   "p95_ms": {
+    "old_round": 59,
+    "new_ceil": 59,
+    "stat_json": 59,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 81,
+    "new_ceil": 81,
+    "stat_json": 81,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r_join_1719",
+   "case": "jpa_1",
+   "n": 61730,
+   "p95_ms": {
+    "old_round": 2,
+    "new_ceil": 2,
+    "stat_json": 2,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 3,
+    "new_ceil": 3,
+    "stat_json": 3,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r_join_1719",
+   "case": "jpa_10",
+   "n": 227422,
+   "p95_ms": {
+    "old_round": 8,
+    "new_ceil": 8,
+    "stat_json": 8,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 13,
+    "new_ceil": 13,
+    "stat_json": 13,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r_join_1719",
+   "case": "jpa_100",
+   "n": 248224,
+   "p95_ms": {
+    "old_round": 139,
+    "new_ceil": 139,
+    "stat_json": 139,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 218,
+    "new_ceil": 218,
+    "stat_json": 218,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r_join_1719",
+   "case": "jpa_200",
+   "n": 247277,
+   "p95_ms": {
+    "old_round": 327,
+    "new_ceil": 327,
+    "stat_json": 327,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 512,
+    "new_ceil": 512,
+    "stat_json": 512,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  },
+  {
+   "batch": "历史批次",
+   "run_id": "r_join_1719",
+   "case": "jpa_50",
+   "n": 257955,
+   "p95_ms": {
+    "old_round": 48,
+    "new_ceil": 48,
+    "stat_json": 48,
+    "changed": false,
+    "stat_matches_new": true
+   },
+   "p99_ms": {
+    "old_round": 68,
+    "new_ceil": 68,
+    "stat_json": 68,
+    "changed": false,
+    "stat_matches_new": true
+   }
+  }
+ ]
+}

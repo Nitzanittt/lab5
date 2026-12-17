@@ -1,0 +1,6 @@
+run_id=r20261217_repeat02  tiers=[1 10 50 100 200]  versions=[jpa flux]  warmup=60s  2026-12-17T16:09:07+08:00
+[16:09:07] === jpa threads=1 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=60s ===
+运行中：lab5-jpa（本档新启动容器）
+[16:09:16] health OK
+[16:09:16] warmup 60s ...
+[16:10:19] measured 130s ...

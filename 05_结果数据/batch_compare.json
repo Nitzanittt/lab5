@@ -1,0 +1,61 @@
+{
+ "archive_run_id": "r20261213_1710",
+ "current_run_id": "r20261213_2047",
+ "mid_run_id": "r20261213_1932",
+ "note": "各列均为 [start+ramp, start+total) 左闭右开、分母 120 s 口径重算后的值",
+ "rows": [
+  {
+   "threads": 1,
+   "jpa_now": 409.37,
+   "jpa_archive": 419.68,
+   "jpa_mid": 401.21,
+   "flux_now": 391.66,
+   "flux_archive": 390.53,
+   "flux_mid": 384.93
+  },
+  {
+   "threads": 10,
+   "jpa_now": 1514.79,
+   "jpa_archive": 1541.59,
+   "jpa_mid": 1288.98,
+   "flux_now": 1261.92,
+   "flux_archive": 1338.57,
+   "flux_mid": null
+  },
+  {
+   "threads": 50,
+   "jpa_now": 1646.24,
+   "jpa_archive": 1667.66,
+   "jpa_mid": 797.54,
+   "flux_now": 1321.19,
+   "flux_archive": 1396.77,
+   "flux_mid": null
+  },
+  {
+   "threads": 100,
+   "jpa_now": 1615.19,
+   "jpa_archive": 1667.87,
+   "jpa_mid": 875.14,
+   "flux_now": 1325.31,
+   "flux_archive": 1379.47,
+   "flux_mid": null
+  },
+  {
+   "threads": 200,
+   "jpa_now": 1604.83,
+   "jpa_archive": 1624.71,
+   "jpa_mid": 816.71,
+   "flux_now": 1301.36,
+   "flux_archive": 1374.9,
+   "flux_mid": null
+  }
+ ],
+ "ab": {
+  "jdk17": 799.92,
+  "jdk21": 749.52,
+  "cold": 799.92,
+  "warm": 785.19,
+  "oldjar": 734.62
+ },
+ "rtt_ms": 0.155
+}

@@ -1,0 +1,30 @@
+{
+  "run_id": "r20261216_0054",
+  "version": "flux",
+  "threads_target": 16000,
+  "tool": "asyncio sat client v1 (derived, not JMeter)",
+  "window": {
+    "start_ms": 1797353502994,
+    "end_ms": 1797353802994,
+    "steady_duration_s": 300.0
+  },
+  "samples_total": 417954,
+  "samples_in_window": 374334,
+  "throughput_rps": 248.67,
+  "avg_ms": 11138.83,
+  "p50_ms": 11186,
+  "p95_ms": 13040,
+  "p99_ms": 14091,
+  "max_ms": 17033,
+  "errors": 299733,
+  "error_rate_pct": 80.07,
+  "response_codes": {
+    "READ_TIMEOUT": 292641,
+    "200": 74601,
+    "CONNECT_FAIL": 7092
+  },
+  "first_sample_ms": 1797353473169,
+  "last_sample_ms": 1797353813609,
+  "health_polls": 70,
+  "health_non200": 67
+}

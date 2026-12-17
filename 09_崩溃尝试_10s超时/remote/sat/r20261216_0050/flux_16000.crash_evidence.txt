@@ -1,0 +1,50 @@
+## finished_at=Wed Dec 16 00:50:21 2026 exit_codes=[0, 0, 0, 0] elapsed_s=161.6
+## health_after http_code=200 time_total=0.002
+## b_containers
+lab5-jpa-join | Exited (143) 2 days ago
+lab5-abold | Exited (143) 2 days ago
+lab5-ab21 | Exited (143) 2 days ago
+lab5-flux | Up 5 minutes
+lab5-jpa | Exited (143) 5 minutes ago
+## target_inspect
+Status=running OOMKilled=false ExitCode=0 RestartCount=0 StartedAt=2026-12-15T16:45:01.111939352Z FinishedAt=2026-12-15T14:59:40.483475997Z
+## b_free
+total        used        free      shared  buff/cache   available
+Mem:            1771        1221         139           2         410         377
+Swap:              0           0           0
+## b_dmesg_oom
+[Sun Dec 13 11:44:28 2026] G1 Refine#0 invoked oom-killer: gfp_mask=0x1100cca(GFP_HIGHUSER_MOVABLE), order=0, oom_score_adj=0
+[Sun Dec 13 11:44:28 2026]  oom_kill_process.cold+0xb/0x10
+[Sun Dec 13 11:44:28 2026] [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+[Sun Dec 13 11:44:28 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=docker-684107a221b43a250ffaee3edd88aec3e3c9a2cd8ba12ac4eed0877360620c78.scope,mems_allowed=0,global_oom,task_memcg=/system.slice/docker-684107a221b43a250ffaee3edd88aec3e3c9a2cd8ba12ac4eed0877360620c78.scope,task=java,pid=102561,uid=0
+[Sun Dec 13 11:44:28 2026] Out of memory: Killed process 102561 (java) total-vm:3172788kB, anon-rss:623784kB, file-rss:0kB, shmem-rss:0kB, UID:0 pgtables:1564kB oom_score_adj:0
+[Sun Dec 13 15:32:53 2026] docker invoked oom-killer: gfp_mask=0x1100cca(GFP_HIGHUSER_MOVABLE), order=0, oom_score_adj=0
+[Sun Dec 13 15:32:53 2026]  oom_kill_process.cold+0xb/0x10
+[Sun Dec 13 15:32:53 2026] [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+[Sun Dec 13 15:32:53 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=user.slice,mems_allowed=0,global_oom,task_memcg=/system.slice/docker-684107a221b43a250ffaee3edd88aec3e3c9a2cd8ba12ac4eed0877360620c78.scope,task=java,pid=140395,uid=0
+[Sun Dec 13 15:32:53 2026] Out of memory: Killed process 140395 (java) total-vm:3181816kB, anon-rss:670780kB, file-rss:0kB, shmem-rss:0kB, UID:0 pgtables:1652kB oom_score_adj:0
+## target_log_tail
+at reactor.core.publisher.MonoIgnoreThen$ThenIgnoreMain.cancel(MonoIgnoreThen.java:146) ~[reactor-core-3.8.8.jar!/:3.8.8]
+	at reactor.core.publisher.MonoPeekTerminal$MonoTerminalPeekSubscriber.cancel(MonoPeekTerminal.java:147) ~[reactor-core-3.8.8.jar!/:3.8.8]
+	at reactor.core.publisher.MonoPeekTerminal$MonoTerminalPeekSubscriber.cancel(MonoPeekTerminal.java:147) ~[reactor-core-3.8.8.jar!/:3.8.8]
+	at reactor.core.publisher.Operators.terminate(Operators.java:1327) ~[reactor-core-3.8.8.jar!/:3.8.8]
+	at reactor.netty.channel.ChannelOperations.terminate(ChannelOperations.java:517) ~[reactor-netty-core-1.3.8.jar!/:1.3.8]
+	at reactor.netty.http.server.HttpServerOperations.onInboundClose(HttpServerOperations.java:962) ~[reactor-netty-http-1.3.8.jar!/:1.3.8]
+	at reactor.netty.channel.ChannelOperationsHandler.channelInactive(ChannelOperationsHandler.java:73) ~[reactor-netty-core-1.3.8.jar!/:1.3.8]
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:251) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelInactive(CombinedChannelDuplexHandler.java:416) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.channelInputClosed(ByteToMessageDecoder.java:427) ~[netty-codec-base-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.handler.codec.ByteToMessageDecoder.channelInactive(ByteToMessageDecoder.java:392) ~[netty-codec-base-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.channel.CombinedChannelDuplexHandler.channelInactive(CombinedChannelDuplexHandler.java:219) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:251) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelInactive(DefaultChannelPipeline.java:1466) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.channel.DefaultChannelPipeline.fireChannelInactive(DefaultChannelPipeline.java:918) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.channel.AbstractChannel$AbstractUnsafe$6.run(AbstractChannel.java:676) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:148) ~[netty-common-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:141) ~[netty-common-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:535) ~[netty-common-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:228) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1214) ~[netty-common-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.2.19.Final.jar!/:4.2.19.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.2.19.Final.jar!/:4.2.19.Final]
+	at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]

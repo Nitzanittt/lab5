@@ -1,0 +1,74 @@
+2026-12-13 21:11:02,244 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-13 21:11:02,258 INFO o.a.j.JMeter: Loading user properties from: /opt/apache-jmeter-5.6.3/bin/user.properties
+2026-12-13 21:11:02,259 INFO o.a.j.JMeter: Loading system properties from: /opt/apache-jmeter-5.6.3/bin/system.properties
+2026-12-13 21:11:02,259 INFO o.a.j.JMeter: Setting JMeter property: threads=1
+2026-12-13 21:11:02,259 INFO o.a.j.JMeter: Setting JMeter property: ramp=10
+2026-12-13 21:11:02,259 INFO o.a.j.JMeter: Setting JMeter property: duration=130
+2026-12-13 21:11:02,259 INFO o.a.j.JMeter: Setting JMeter property: host=172.31.9.91
+2026-12-13 21:11:02,259 INFO o.a.j.JMeter: Setting JMeter property: port=8081
+2026-12-13 21:11:02,259 INFO o.a.j.JMeter: Setting JMeter property: csv=/root/bench/product_pairs.csv
+2026-12-13 21:11:02,266 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-13 21:11:02,266 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-13 21:11:02,266 INFO o.a.j.JMeter: java.version=17.0.21.1
+2026-12-13 21:11:02,266 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-12-13 21:11:02,266 INFO o.a.j.JMeter: os.name=Linux
+2026-12-13 21:11:02,266 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-13 21:11:02,266 INFO o.a.j.JMeter: os.version=5.15.0-186-generic
+2026-12-13 21:11:02,266 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-12-13 21:11:02,266 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-13 21:11:02,266 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-13 21:11:02,266 INFO o.a.j.JMeter: Available Processors =2
+2026-12-13 21:11:02,273 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-13 21:11:02,274 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-13 21:11:02,274 INFO o.a.j.JMeter: JMeterHome=/opt/apache-jmeter-5.6.3
+2026-12-13 21:11:02,274 INFO o.a.j.JMeter: user.dir  =/root/bench
+2026-12-13 21:11:02,274 INFO o.a.j.JMeter: PWD       =/root/bench
+2026-12-13 21:11:02,274 INFO o.a.j.JMeter: IP: 127.0.1.1 Name: hcss-ecs-85ee FullName: localhost
+2026-12-13 21:11:02,284 INFO o.a.j.s.FileServer: Default base='/root/bench'
+2026-12-13 21:11:02,285 INFO o.a.j.s.FileServer: Set new base='/root/bench'
+2026-12-13 21:11:02,479 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-13 21:11:02,499 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-13 21:11:02,502 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-13 21:11:02,504 INFO o.a.j.s.SaveService: Loading file: /root/bench/ReadProduct.jmx
+2026-12-13 21:11:02,547 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-13 21:11:02,547 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-13 21:11:02,548 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-13 21:11:02,548 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-13 21:11:02,548 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-13 21:11:02,548 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-13 21:11:02,558 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-13 21:11:02,580 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-13 21:11:02,581 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-13 21:11:02,581 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-13 21:11:02,585 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-13 21:11:02,585 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-13 21:11:02,643 INFO o.a.j.JMeter: Running test (1797167462643)
+2026-12-13 21:11:02,670 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : read
+2026-12-13 21:11:02,671 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group read.
+2026-12-13 21:11:02,671 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-13 21:11:02,671 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=10 delayedStart=false
+2026-12-13 21:11:02,674 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-13 21:11:02,674 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-13 21:11:02,708 INFO o.a.j.t.JMeterThread: Thread started: read 1-1
+2026-12-13 21:11:02,710 INFO o.a.j.s.FileServer: Stored: /root/bench/product_pairs.csv
+2026-12-13 21:11:02,732 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = hcss-ecs-85ee
+2026-12-13 21:11:02,737 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-13 21:11:02,738 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-13 21:11:02,738 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-13 21:11:02,738 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-13 21:11:02,738 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-13 21:11:02,819 INFO o.a.j.r.Summariser: summary +      1 in 00:00:00 =    5.7/s Avg:    25 Min:    25 Max:    25 Err:     0 (0.00%) Active: 1 Started: 1 Finished: 0
+2026-12-13 21:11:30,002 INFO o.a.j.r.Summariser: summary +  13087 in 00:00:27 =  481.4/s Avg:     1 Min:     1 Max:    28 Err:     0 (0.00%) Active: 1 Started: 1 Finished: 0
+2026-12-13 21:11:30,002 INFO o.a.j.r.Summariser: summary =  13088 in 00:00:27 =  478.4/s Avg:     1 Min:     1 Max:    28 Err:     0 (0.00%)
+2026-12-13 21:12:00,000 INFO o.a.j.r.Summariser: summary +  15377 in 00:00:30 =  512.6/s Avg:     1 Min:     1 Max:    20 Err:     0 (0.00%) Active: 1 Started: 1 Finished: 0
+2026-12-13 21:12:00,001 INFO o.a.j.r.Summariser: summary =  28465 in 00:00:57 =  496.3/s Avg:     1 Min:     1 Max:    28 Err:     0 (0.00%)
+2026-12-13 21:12:30,001 INFO o.a.j.r.Summariser: summary +  15699 in 00:00:30 =  523.3/s Avg:     1 Min:     1 Max:    12 Err:     0 (0.00%) Active: 1 Started: 1 Finished: 0
+2026-12-13 21:12:30,002 INFO o.a.j.r.Summariser: summary =  44164 in 00:01:27 =  505.6/s Avg:     1 Min:     1 Max:    28 Err:     0 (0.00%)
+2026-12-13 21:13:00,001 INFO o.a.j.r.Summariser: summary +  15434 in 00:00:30 =  514.5/s Avg:     1 Min:     1 Max:    11 Err:     0 (0.00%) Active: 1 Started: 1 Finished: 0
+2026-12-13 21:13:00,002 INFO o.a.j.r.Summariser: summary =  59598 in 00:01:57 =  507.8/s Avg:     1 Min:     1 Max:    28 Err:     0 (0.00%)
+2026-12-13 21:13:12,672 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: read 1-1
+2026-12-13 21:13:12,672 INFO o.a.j.t.JMeterThread: Thread finished: read 1-1
+2026-12-13 21:13:12,673 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-13 21:13:12,673 INFO o.a.j.s.FileServer: Close: /root/bench/product_pairs.csv
+2026-12-13 21:13:12,674 INFO o.a.j.r.Summariser: summary +   6515 in 00:00:13 =  514.1/s Avg:     1 Min:     1 Max:    11 Err:     0 (0.00%) Active: 0 Started: 1 Finished: 1
+2026-12-13 21:13:12,674 INFO o.a.j.r.Summariser: summary =  66113 in 00:02:10 =  508.4/s Avg:     1 Min:     1 Max:    28 Err:     0 (0.00%)

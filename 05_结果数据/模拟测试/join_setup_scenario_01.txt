@@ -1,0 +1,19 @@
+$ STUB_SCENARIO=none bash $JS   # stub docker 注入
+# 退出码：0
+=== 1. 检查 B 机 Docker 可用 ===
+Docker 可用：20.10.12
+=== 2. 检查 JAR（不修改 JAR 本身）===
+JAR 校验：unzip -t OK，160 字节，SHA-256 7ef1d55e488d89458033d8815491af948942952ddb27031d4c14e7ae3164394a
+=== 3. 检查现存 lab5-jpa-join 容器状态 ===
+同名容器状态=不存在
+=== 4. 无同名容器，直接创建 ===
+=== 5. 创建容器（只 create，不 start）===
+容器状态=created（未启动，符合 setup 阶段要求）
+Join 容器已创建（未启动）；用 TARGET_CONTAINER=lab5-jpa-join 调 run_one.sh 压测。
+监控：复用 Prometheus job lab5-jpa（B:8081），不新增 lab5-jpa-join target。
+--- docker 调用 ---
+info
+version --format {{.Server.Version}}
+ps -a --format {{.Names}} {{.State}}
+create --name lab5-jpa-join --restart=no -e TZ=Asia/Shanghai -e DB_HOST=172.31.6.225 -e DB_PORT=3306 -e DB_NAME=oomall_demo -e DB_USERNAME=demouser -e DB_PASSWORD=sim-placeholder-not-a-real-password -e SERVER_PORT=8080 -e PRODUCTDEMOJPA_JPA=jpa -p 8081:8080 -v C:/Users/薛慧欣/AppData/Local/Temp/tmp.b7dGTOxfFJ/deploy/jpa.jar:/app.jar:ro eclipse-temurin:17-jre java -Xms512m -Xmx512m -XX:+UseG1GC -Duser.timezone=Asia/Shanghai -Dfile.encoding=UTF-8 -jar /app.jar
+ps -a --format {{.Names}} {{.State}}

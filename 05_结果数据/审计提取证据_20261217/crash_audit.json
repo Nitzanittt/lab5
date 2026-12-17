@@ -1,0 +1,159 @@
+[
+ {
+  "run_id": "r20261216_0043",
+  "version": "jpa",
+  "conns": 16000,
+  "ramp": 30.0,
+  "total": 150.0,
+  "win": [
+   1797352917088,
+   1797353037088
+  ],
+  "codes": {
+   "200": 174641,
+   "CONNECT_FAIL": 184523
+  },
+  "samples": 359164,
+  "err_rate": 51.38,
+  "thr": 1455.34,
+  "avg": 5628.24,
+  "p95": 6215,
+  "p99": 6539,
+  "max": 7880,
+  "health_non200": 29,
+  "health_polls": 35,
+  "checks": {
+   "samples_match": true,
+   "err_rate_match": true,
+   "thr_match": true,
+   "health_match": true
+  },
+  "meta_sha_ok": true
+ },
+ {
+  "run_id": "r20261216_0049",
+  "version": "flux",
+  "conns": 400,
+  "ramp": 10.0,
+  "total": 130.0,
+  "win": [
+   1797353120508,
+   1797353240508
+  ],
+  "codes": {
+   "200": 120226
+  },
+  "samples": 120226,
+  "err_rate": 0.0,
+  "thr": 1001.88,
+  "avg": 399.99,
+  "p95": 754,
+  "p99": 933,
+  "max": 1212,
+  "health_non200": 0,
+  "health_polls": 54,
+  "checks": {
+   "samples_match": true,
+   "err_rate_match": true,
+   "thr_match": true,
+   "health_match": true
+  },
+  "meta_sha_ok": true
+ },
+ {
+  "run_id": "r20261216_0050",
+  "version": "flux",
+  "conns": 16000,
+  "ramp": 30.0,
+  "total": 150.0,
+  "win": [
+   1797353286196,
+   1797353406196
+  ],
+  "codes": {
+   "READ_TIMEOUT": 107919,
+   "200": 29617,
+   "CONNECT_FAIL": 3962
+  },
+  "samples": 141498,
+  "err_rate": 79.07,
+  "thr": 246.81,
+  "avg": 11663.58,
+  "p95": 13939,
+  "p99": 15622,
+  "max": 16342,
+  "health_non200": 30,
+  "health_polls": 34,
+  "checks": {
+   "samples_match": true,
+   "err_rate_match": true,
+   "thr_match": true,
+   "health_match": true
+  },
+  "meta_sha_ok": true
+ },
+ {
+  "run_id": "r20261216_0054",
+  "version": "flux",
+  "conns": 16000,
+  "ramp": 30.0,
+  "total": 330.0,
+  "win": [
+   1797353502994,
+   1797353802994
+  ],
+  "codes": {
+   "READ_TIMEOUT": 292641,
+   "200": 74601,
+   "CONNECT_FAIL": 7092
+  },
+  "samples": 374334,
+  "err_rate": 80.07,
+  "thr": 248.67,
+  "avg": 11138.83,
+  "p95": 13040,
+  "p99": 14091,
+  "max": 17033,
+  "health_non200": 67,
+  "health_polls": 70,
+  "checks": {
+   "samples_match": true,
+   "err_rate_match": true,
+   "thr_match": true,
+   "health_match": true
+  },
+  "meta_sha_ok": true
+ },
+ {
+  "run_id": "r20261216_0101",
+  "version": "flux",
+  "conns": 24000,
+  "ramp": 30.0,
+  "total": 630.0,
+  "win": [
+   1797354095208,
+   1797354695208
+  ],
+  "codes": {
+   "READ_TIMEOUT": 1044606,
+   "200": 102541,
+   "CONNECT_FAIL": 9159
+  },
+  "samples": 1156306,
+  "err_rate": 91.13,
+  "thr": 170.9,
+  "avg": 10821.33,
+  "p95": 12144,
+  "p99": 12715,
+  "max": 13776,
+  "health_non200": 127,
+  "health_polls": 129,
+  "checks": {
+   "samples_match": true,
+   "err_rate_match": true,
+   "thr_match": true,
+   "health_match": true
+  },
+  "meta_sha_ok": true
+ }
+]

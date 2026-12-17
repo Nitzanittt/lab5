@@ -1,0 +1,25 @@
+{
+ "jtl": "/root/bench/results/r20261213_1710/jpa_200.jtl",
+ "samples_total": 211509,
+ "samples_in_window": 195278,
+ "window": {
+  "start_ms": 1797153344064,
+  "end_ms": 1797153474064,
+  "planned_s": 130.0,
+  "observed_s": 120.27,
+  "excluded_ramp_s": 10.0
+ },
+ "throughput_rps": 1502.14,
+ "avg_ms": 122.82,
+ "p50_ms": 56,
+ "p90_ms": 312,
+ "p95_ms": 423,
+ "p99_ms": 697,
+ "min_ms": 2,
+ "max_ms": 1874,
+ "errors": 0,
+ "error_rate_pct": 0.0,
+ "response_codes": {
+  "200": 195278
+ }
+}

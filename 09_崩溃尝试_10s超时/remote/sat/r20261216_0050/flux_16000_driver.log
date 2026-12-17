@@ -1,0 +1,5 @@
+[00:47:35] === SAT tier flux conns=16000 run=r20261216_0050 ramp=30.0s total=150.0s timeout=10.0s shards=4 ===
+[00:47:36] running=[lab5-flux] state=running
+[00:47:36] health OK
+[00:47:36] launched 4 shards conns=[4000, 4000, 4000, 4000] at 1797353256.197
+[00:50:21] shards done rcs=[0, 0, 0, 0] elapsed=161.6s

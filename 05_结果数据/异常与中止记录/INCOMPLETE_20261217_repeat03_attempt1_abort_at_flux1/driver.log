@@ -1,0 +1,46 @@
+run_id=r20261217_repeat03  tiers=[1 10 50 100 200]  versions=[jpa flux]  warmup=45s  2026-12-17T16:56:01+08:00
+[16:56:01] === jpa threads=1 run=r20261217_repeat03 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-jpa（本档新启动容器）
+[16:56:13] health OK
+[16:56:13] warmup 45s ...
+[16:57:01] measured 130s ...
+jpa_1.jtl                    n=  48136  thr=  401.13  avg=   2.44  p95=    3  p99=    4  max=    21  err=0
+OK   window=[1797497832419,1797497952419) 必需6项 缺失=无
+[16:59:14] done jpa/1 → /root/bench/results/r20261217_repeat03/jpa_1.jtl
+[16:59:14] === jpa threads=10 run=r20261217_repeat03 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-jpa（本档复用已运行容器）
+[16:59:15] health OK
+[16:59:15] warmup 45s ...
+[17:00:02] measured 130s ...
+jpa_10.jtl                   n= 180101  thr= 1500.84  avg=   6.62  p95=   10  p99=   15  max=    42  err=0
+OK   window=[1797498014076,1797498134076) 必需6项 缺失=无
+[17:02:16] done jpa/10 → /root/bench/results/r20261217_repeat03/jpa_10.jtl
+[17:02:16] === jpa threads=50 run=r20261217_repeat03 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-jpa（本档复用已运行容器）
+[17:02:17] health OK
+[17:02:17] warmup 45s ...
+[17:03:05] measured 130s ...
+jpa_50.jtl                   n= 188871  thr= 1573.92  avg=  31.73  p95=   61  p99=   84  max=   192  err=0
+OK   window=[1797498196780,1797498316780) 必需6项 缺失=无
+[17:05:19] done jpa/50 → /root/bench/results/r20261217_repeat03/jpa_50.jtl
+[17:05:19] === jpa threads=100 run=r20261217_repeat03 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-jpa（本档复用已运行容器）
+[17:05:20] health OK
+[17:05:20] warmup 45s ...
+[17:06:08] measured 130s ...
+jpa_100.jtl                  n= 188693  thr= 1572.44  avg=  63.54  p95=  168  p99=  253  max=   636  err=0
+OK   window=[1797498379989,1797498499989) 必需6项 缺失=无
+[17:08:23] done jpa/100 → /root/bench/results/r20261217_repeat03/jpa_100.jtl
+[17:08:23] === jpa threads=200 run=r20261217_repeat03 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-jpa（本档复用已运行容器）
+[17:08:23] health OK
+[17:08:23] warmup 45s ...
+[17:09:12] measured 130s ...
+jpa_200.jtl                  n= 187191  thr= 1559.92  avg= 128.23  p95=  432  p99=  691  max=  1915  err=0
+OK   window=[1797498563222,1797498683222) 必需6项 缺失=无
+[17:11:26] done jpa/200 → /root/bench/results/r20261217_repeat03/jpa_200.jtl
+[17:11:26] === flux threads=1 run=r20261217_repeat03 total=130s ramp=10s steady=120s warmup=45s ===
+kex_exchange_identification: read: Connection reset by peer
+Connection reset by 172.31.9.91 port 22
+[TIER-FAIL] flux/1: line 50: ssh -i "$KEY" -o BatchMode=yes -o StrictHostKeyChecking=yes root@"$B" "$@"
+=== FAILED at flux/1，已中止（后续档位不再执行）===

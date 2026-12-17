@@ -1,0 +1,268 @@
+{
+ "generated_at": "2026-12-17T17:46:06+0800",
+ "rule": "与 deploy/tools/backfill_meta_mode.py 相同；只追加识别字段，不改任何测量字段",
+ "total": 20,
+ "changed": 10,
+ "records": [
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat02/flux_1.meta.json",
+   "run_id": "r20261217_repeat02",
+   "version": "flux",
+   "threads": 1,
+   "added_fields": [],
+   "sha256_before": "5a90fa2266167ac0e247b30cfd13fc0b40c65a55d01de1b26ff5234b9cf503f4",
+   "sha256_after": "5a90fa2266167ac0e247b30cfd13fc0b40c65a55d01de1b26ff5234b9cf503f4",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat02/flux_10.meta.json",
+   "run_id": "r20261217_repeat02",
+   "version": "flux",
+   "threads": 10,
+   "added_fields": [],
+   "sha256_before": "ed2fe83eac8f9723df15a12426a8ec885074ac14130d84ebaa346da645e7ab5d",
+   "sha256_after": "ed2fe83eac8f9723df15a12426a8ec885074ac14130d84ebaa346da645e7ab5d",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat02/flux_100.meta.json",
+   "run_id": "r20261217_repeat02",
+   "version": "flux",
+   "threads": 100,
+   "added_fields": [],
+   "sha256_before": "ba6f9c51e294ed2cc70fc22d7b84fddc5b5ca34ac3ae8d1bdaa6ae66d03980bf",
+   "sha256_after": "ba6f9c51e294ed2cc70fc22d7b84fddc5b5ca34ac3ae8d1bdaa6ae66d03980bf",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat02/flux_200.meta.json",
+   "run_id": "r20261217_repeat02",
+   "version": "flux",
+   "threads": 200,
+   "added_fields": [],
+   "sha256_before": "ac61416f0a458b56e089a6152c2b8c8f2095b893c9c4965eaf65551384a1665d",
+   "sha256_after": "ac61416f0a458b56e089a6152c2b8c8f2095b893c9c4965eaf65551384a1665d",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat02/flux_50.meta.json",
+   "run_id": "r20261217_repeat02",
+   "version": "flux",
+   "threads": 50,
+   "added_fields": [],
+   "sha256_before": "94507b37468c4fb79fffd753bdc51b638363996d76b9c33d7f7f6a1d3ad9af96",
+   "sha256_after": "94507b37468c4fb79fffd753bdc51b638363996d76b9c33d7f7f6a1d3ad9af96",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat02/jpa_1.meta.json",
+   "run_id": "r20261217_repeat02",
+   "version": "jpa",
+   "threads": 1,
+   "added_fields": [],
+   "sha256_before": "5df920cf1c75f31c358ff50be141f0a9607df247c48d01376186221156cb17f0",
+   "sha256_after": "5df920cf1c75f31c358ff50be141f0a9607df247c48d01376186221156cb17f0",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat02/jpa_10.meta.json",
+   "run_id": "r20261217_repeat02",
+   "version": "jpa",
+   "threads": 10,
+   "added_fields": [],
+   "sha256_before": "2046b5c6c4b9527f93b8f69344130e4c8882a3e4a2ca10fcab7a83a127c678b0",
+   "sha256_after": "2046b5c6c4b9527f93b8f69344130e4c8882a3e4a2ca10fcab7a83a127c678b0",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat02/jpa_100.meta.json",
+   "run_id": "r20261217_repeat02",
+   "version": "jpa",
+   "threads": 100,
+   "added_fields": [],
+   "sha256_before": "2db3c4c5fedd972457c58db4b6080f2a71169a188f42307a242b55201dcec3ad",
+   "sha256_after": "2db3c4c5fedd972457c58db4b6080f2a71169a188f42307a242b55201dcec3ad",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat02/jpa_200.meta.json",
+   "run_id": "r20261217_repeat02",
+   "version": "jpa",
+   "threads": 200,
+   "added_fields": [],
+   "sha256_before": "179ea120f835c64e6d3e4140a70caff0e15e57d90e7b1797eadc19a8956e7e5a",
+   "sha256_after": "179ea120f835c64e6d3e4140a70caff0e15e57d90e7b1797eadc19a8956e7e5a",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat02/jpa_50.meta.json",
+   "run_id": "r20261217_repeat02",
+   "version": "jpa",
+   "threads": 50,
+   "added_fields": [],
+   "sha256_before": "b5f0eba083783a625638afdf7217fc22877b5e1a67b06b3d09435cc764838b68",
+   "sha256_after": "b5f0eba083783a625638afdf7217fc22877b5e1a67b06b3d09435cc764838b68",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat03/flux_1.meta.json",
+   "run_id": "r20261217_repeat03",
+   "version": "flux",
+   "threads": 1,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "17e419687262938c596896c4cdbe8c94eb178f9e8289a96d41a9e0ae61be9754",
+   "sha256_after": "eb91136be86fb25f3efaac91a4d9583bb809efaa5608770d607e9dd056c4e0bf",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat03/flux_10.meta.json",
+   "run_id": "r20261217_repeat03",
+   "version": "flux",
+   "threads": 10,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "305211ae8b6eb5c0501a8b30870d8a1d2e274df5b470ca42cd2b0e5071514e1e",
+   "sha256_after": "753b8ae9cb9de4170c2d16bfcbc92ef8bcbe4da1af56fe42563db0f2988da0b9",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat03/flux_100.meta.json",
+   "run_id": "r20261217_repeat03",
+   "version": "flux",
+   "threads": 100,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "4cbcfbfbb51da54b5d4e8940af514650a6fff22c6156ce844864a098c37eccd1",
+   "sha256_after": "155097c72e65e81edfa751f3146f0810c3d60828b8072ae7d37f5d46235e2a8e",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat03/flux_200.meta.json",
+   "run_id": "r20261217_repeat03",
+   "version": "flux",
+   "threads": 200,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "abd0e45e671ac6227d153f10a72aae6b9c129abdd3bbbb26d701fd9bca16f65d",
+   "sha256_after": "c0934be0e7ad44b707e7553e225ca3f90322f59460d03fbb2bc9081372e0d8bf",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat03/flux_50.meta.json",
+   "run_id": "r20261217_repeat03",
+   "version": "flux",
+   "threads": 50,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "01c8b5cef0d846c9f6be34d8645791996bb0543cff102cf3b21e07e81c82dcce",
+   "sha256_after": "fb26d0ab1f7b1a33321b0eed3a57667cbf9c73ef1a17641ab5bf67ea4f5a49f2",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat03/jpa_1.meta.json",
+   "run_id": "r20261217_repeat03",
+   "version": "jpa",
+   "threads": 1,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "f3a49317f589d587158c3ee7b6890de23f388c55b36a64e2c47f90356bbcfef6",
+   "sha256_after": "9bf1ae216b322aea572a26a5c2437587aae9c4afa714781fbdb86ec645541c19",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat03/jpa_10.meta.json",
+   "run_id": "r20261217_repeat03",
+   "version": "jpa",
+   "threads": 10,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "4781711a6cdf076eb1d454bacd5637b616a40b3686843a99e50ffb0764f52f86",
+   "sha256_after": "1c4ed277be04c34522442eaaad470aa872000b0f4c06762bf85cd14f51fb797e",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat03/jpa_100.meta.json",
+   "run_id": "r20261217_repeat03",
+   "version": "jpa",
+   "threads": 100,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "4c6ca48ccd9ff991382f24cfa10404b3955d475408009695a556399702b9a832",
+   "sha256_after": "d71180c92c55934eb453d92d299edf77986e2a6b79866d2ea7d46de72f887425",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat03/jpa_200.meta.json",
+   "run_id": "r20261217_repeat03",
+   "version": "jpa",
+   "threads": 200,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "6c6af60c224ac28414c5f88261cb41cc8225ed521a61f907d02282f21f03c45a",
+   "sha256_after": "215c110d43034803afb15d50d5288fb25cc7e876e54b67b99098aec64b4681e8",
+   "measurement_fields_untouched": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261217_repeat03/jpa_50.meta.json",
+   "run_id": "r20261217_repeat03",
+   "version": "jpa",
+   "threads": 50,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "fa36e51513e7aba5fd593d310f1d698c152e75f6399591f3e3e802a687316cf0",
+   "sha256_after": "32de2ff71cb3f75d7d8509ed57ad81b49926f8b470ea0b6f682a6ca6c28322ca",
+   "measurement_fields_untouched": true
+  }
+ ]
+}

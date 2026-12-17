@@ -1,0 +1,263 @@
+{
+ "generated_at": "2026-12-14T14:45:09+0800",
+ "purpose": "vFinal 3.6：为正式 meta 追加 mode/target_container/prometheus_job/协议标记；不删除、不修改任何已有键值，不触碰 JTL/日志/stat/mon/summary",
+ "total": 15,
+ "changed": 15,
+ "records": [
+  {
+   "meta": "05_结果数据/主实验/r20261213_2047/flux_1.meta.json",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "flux",
+   "threads": 1,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "8cce60cbd4de5306196c240559b22c362143fc37aec5184cd4f77977d5a71b18",
+   "sha256_after": "f356c99a309ab8d8a1526917f07c9e167a694994b4cc4bae50b9caa54c55e1b8",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261213_2047/flux_10.meta.json",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "flux",
+   "threads": 10,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "ff614045e4748be96d98307baee09cded25d1a1a9712d04eaa1ac1a5900f2b8a",
+   "sha256_after": "5322cfa107671697fd3654d7795024cfbb6102f61eb5d480089aa049066e25d7",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261213_2047/flux_100.meta.json",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "flux",
+   "threads": 100,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "ac614566dc7ea7656b96fd02bc75a8a1cafb91731be6451408c05de3fb1fb29e",
+   "sha256_after": "4da1c9737aa22e175c2d648a0d7bbbd4e472918a42786248e069d9697f758b59",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261213_2047/flux_200.meta.json",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "flux",
+   "threads": 200,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "0d19a2f9e2603f5297aa5abdab2bfef23bd626e9d21e9026e6d7386fca98a764",
+   "sha256_after": "f1017624456bfbea9521755f1cb89c95f8c1385541032d78d4410cfbd6df984c",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261213_2047/flux_50.meta.json",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "flux",
+   "threads": 50,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "3d6a5105a1466e3f86cd1b499129a9e43d8a29338015543ecc20f4622416c86e",
+   "sha256_after": "f2cac2b5439a777bbbae23e4a5fe4f12119d567dd529328bc505592ed2133f17",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261213_2047/jpa_1.meta.json",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "jpa",
+   "threads": 1,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "45d52ee449ab9672f06796ce116d8bf57a28b43aed986f9173200be5ef6c5c61",
+   "sha256_after": "1a9b097e258e5f8cf12a5caaaf74071ddc84b038ff6fa214257c1a495d69f3ef",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261213_2047/jpa_10.meta.json",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "jpa",
+   "threads": 10,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "f5ecab6d9f3b91edbf3cfe6aa053d1168556c1bf2334edf4813ea978a4ee834e",
+   "sha256_after": "88fd22ddae3257c0f2ce6cf825bacd5a280de412d00f999ef7065d8b95aff815",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261213_2047/jpa_100.meta.json",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "jpa",
+   "threads": 100,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "d041cb0449cd714728e8ec883fc58a152a3d4a1e505533186bbe0a50b9f3f8ce",
+   "sha256_after": "6331bb0e5fb587a4c9425dd12be3709694f3203a2e59686ce9a640dde00fcb65",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261213_2047/jpa_200.meta.json",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "jpa",
+   "threads": 200,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "16602f71c61a5042f3e64715dcb59a62267b992e2b25aca9fa05f57aa74d9947",
+   "sha256_after": "500e6ea49a1502c20673eb036138f57d0d2b713ea9076109b07955cdf76f6d07",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/主实验/r20261213_2047/jpa_50.meta.json",
+   "run_id": "r20261213_2047",
+   "kind": "主实验",
+   "version": "jpa",
+   "threads": 50,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "02ccd397d95c3f9972c0b39393e453990b1779064a7edc1c32ac5536c64b9cce",
+   "sha256_after": "dfafff8e42a832a6b61d5da1a7557632f7f9869e6e2357131af342c01405cb3b",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/Join补充实验/r_join_2047/jpa_1.meta.json",
+   "run_id": "r_join_2047",
+   "kind": "Join",
+   "version": "jpa",
+   "threads": 1,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "0e991cc6698c8666f0cfc66beabc2e4eecea6a7bf92f1b90d061c9df5f3537c4",
+   "sha256_after": "2e204e403b381d1f9a66a2f6230328bd618565874ef259e0f5b6ad213927b6a4",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/Join补充实验/r_join_2047/jpa_10.meta.json",
+   "run_id": "r_join_2047",
+   "kind": "Join",
+   "version": "jpa",
+   "threads": 10,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "008ed7c3d8d5f5b2aa251dac0a077f408a35eee3c20ef365aca55024f2a256bf",
+   "sha256_after": "15bd848199f6d064d8f5a5c9a8690b80798a28ad7a92f1356771de395289ee29",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/Join补充实验/r_join_2047/jpa_100.meta.json",
+   "run_id": "r_join_2047",
+   "kind": "Join",
+   "version": "jpa",
+   "threads": 100,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "706afdc8855463873cce8a870a562bc87da3fcaae476ed02dc5c5960ba1b1543",
+   "sha256_after": "99a9f94250b08767069e683df81dcf037cbd6ee40ce6a1ca7d019823d4ed7aa3",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/Join补充实验/r_join_2047/jpa_200.meta.json",
+   "run_id": "r_join_2047",
+   "kind": "Join",
+   "version": "jpa",
+   "threads": 200,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "649ad4d75b1eeed220ea5a09d35a8c135e4c112c9dcea5fe5d0c13542f1cfd9d",
+   "sha256_after": "7e4cd2f586ffe30305e95562e2060476d64be7844609aa5530093facef52015c",
+   "existing_keys_unchanged": true
+  },
+  {
+   "meta": "05_结果数据/Join补充实验/r_join_2047/jpa_50.meta.json",
+   "run_id": "r_join_2047",
+   "kind": "Join",
+   "version": "jpa",
+   "threads": 50,
+   "added_fields": [
+    "mode",
+    "nonstandard",
+    "prometheus_job",
+    "protocol_standard",
+    "target_container"
+   ],
+   "sha256_before": "012080f6c6f72f654b635e0e3318442e3a2084da23cf2bceab60f72baa2b64a0",
+   "sha256_after": "1f11a1ef923e28d3751646092d86bd2b08cdff49f9b4f66c6bb18c252166160d",
+   "existing_keys_unchanged": true
+  }
+ ]
+}

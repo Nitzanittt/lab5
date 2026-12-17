@@ -1,0 +1,25 @@
+{
+ "jtl": "/root/bench/results/r20261213_1710/flux_50.jtl",
+ "samples_total": 179833,
+ "samples_in_window": 167590,
+ "window": {
+  "start_ms": 1797153757203,
+  "end_ms": 1797153887203,
+  "planned_s": 130.0,
+  "observed_s": 120.0,
+  "excluded_ramp_s": 10.0
+ },
+ "throughput_rps": 1289.15,
+ "avg_ms": 35.74,
+ "p50_ms": 35,
+ "p90_ms": 46,
+ "p95_ms": 51,
+ "p99_ms": 60,
+ "min_ms": 3,
+ "max_ms": 99,
+ "errors": 0,
+ "error_rate_pct": 0.0,
+ "response_codes": {
+  "200": 167590
+ }
+}

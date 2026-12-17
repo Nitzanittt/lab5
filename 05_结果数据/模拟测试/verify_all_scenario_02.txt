@@ -1,0 +1,41 @@
+$ LAB5_SIM_FILE=<sim> python3 deploy/tools/verify_all.py --root <包根>
+# 场景：02 仅 lab5-jpa 运行
+# 退出码：0
+== 实验五全链路自检（run_id=r20261213_2047，LAB5_SIM_FILE 模拟只读）==
+== A 压力机：工具链（系统默认 Java 只记录，构建/JMeter 显式 JDK17） ==
+  [PASS     ] A 系统默认 Java 版本（环境信息，不作失败条件）  → openjdk version "21.0.13.1"  [证据 00_环境证据/lab5-env-A.txt]
+  [PASS     ] A JDK17 显式路径 java -version  → rc=0, openjdk version "17.0.13" 2024-10-15  [证据 00_环境证据/lab5-env-A.txt]
+  [PASS     ] A Maven 3.6.3（显式 JAVA_HOME=JDK17）  → rc=0, Apache Maven 3.6.3 (cecedd343002696d0abb50b32b541b8a6ba2883f)  [证据 00_环境证据/lab5-env-A.txt]
+  [PASS     ] A JMeter 5.6.3（显式 JAVA_HOME=JDK17）  → rc=0, Copyright (c) 1999-2024 The Apache Software Foundation  [证据 00_环境证据/lab5-env-A.txt]
+  [PASS     ] A git 可执行  → rc=0, git version 2.34.1  [证据 00_环境证据/lab5-env-A.txt]
+== B 应用机：依次运行协议（含 Join 容器） ==
+  [PASS     ] 主实验两容器均已创建  → lab5-flux=exited lab5-jpa=running lab5-jpa-join=exited
+  [PASS     ] 主 JPA / Join / WebFlux 同一时刻最多一个运行  → 运行中：lab5-jpa
+  [PASS     ] 当前运行模式识别  → lab5-jpa → JPA separate，端口 8081，Prometheus job lab5-jpa  [证据 deploy/bench/run_one.sh]
+  [NOT_RUN  ] lab5-jpa-join health / 接口检查  → 本版本未运行（依次运行协议，属预期）
+  [NOT_RUN  ] lab5-flux health / 接口检查  → 本版本未运行（依次运行协议，属预期）
+  [PASS     ] lab5-jpa health 200  → rc=0 http=200
+  [PASS     ] lab5-jpa 带合法身份 GET /products/1550  → rc=0 http=200 响应 30 字节
+  [PASS     ] lab5-jpa 无身份应 401  → rc=0 http=401
+== 契约一致性：读取 14 例证据（不重新运行、不启动应用） ==
+  [PASS     ] 14 例契约逐项通过（run_id 校验）  → 14 例，逐项校验状态码/errno/响应哈希通过（读取已有证据，本轮未重新执行）  [证据 05_结果数据\主实验\r20261213_2047\contract.json]
+== C 数据库：结构门禁（口令经 stdin option file） ==
+  [NOT_RUN  ] MySQL 结构门禁  → 未设置 MYSQL_ROOT_PASS，未执行数据库检查
+== D 监控：预期 7 个 target 集合与实际集合比较 ==
+  job          instance                 health host         判定理由
+  node         A:9100                   up     A-compiler   OK       四台 node_exporter 必须 UP
+  node         B:9100                   up     B-app        OK       四台 node_exporter 必须 UP
+  node         C:9100                   up     C-db         OK       四台 node_exporter 必须 UP
+  node         D:9100                   up     D-monitor    OK       四台 node_exporter 必须 UP
+  lab5-jpa     172.31.9.91:8081         up                  OK       当前运行应用 target 必须 UP（Join 复用 lab5-jpa）
+  lab5-flux    172.31.9.91:8082         down                OK       应用未运行，DOWN 属预期（依次运行）
+  lab5-mysql   172.31.6.225:9104        up                  OK       MySQL exporter 必须 UP
+  [PASS     ] target 集合完整性（7 个、无重复、4 node+MySQL 必 UP）  → 共 7 个 target，预期集合与实际集合一致，逐项判定符合规则  [证据 00_环境证据/prometheus.yml, 00_环境证据/lab5-env-D.txt]
+
+== 汇总：16 项  PASS 13  DEVIATION 0  BLOCKED 0  NOT_RUN 3  FAIL 0 ==
+  NOT_RUN   lab5-jpa-join health / 接口检查  本版本未运行（依次运行协议，属预期）
+  NOT_RUN   lab5-flux health / 接口检查  本版本未运行（依次运行协议，属预期）
+  NOT_RUN   MySQL 结构门禁  未设置 MYSQL_ROOT_PASS，未执行数据库检查
+
+# 期望标记：['JPA separate', 'PASS     ] lab5-jpa 带合法身份', 'PASS     ] target 集合完整性']
+# 禁止标记：['FAIL     ] target']

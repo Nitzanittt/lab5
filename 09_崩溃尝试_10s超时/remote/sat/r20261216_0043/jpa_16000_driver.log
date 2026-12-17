@@ -1,0 +1,5 @@
+[00:41:26] === SAT tier jpa conns=16000 run=r20261216_0043 ramp=30.0s total=150.0s timeout=10.0s shards=4 ===
+[00:41:27] running=[lab5-jpa] state=running
+[00:41:27] health OK
+[00:41:27] launched 4 shards conns=[4000, 4000, 4000, 4000] at 1797352887.088
+[00:44:09] shards done rcs=[0, 0, 0, 0] elapsed=160.8s

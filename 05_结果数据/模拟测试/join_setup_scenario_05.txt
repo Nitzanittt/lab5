@@ -1,0 +1,11 @@
+$ STUB_SCENARIO=none bash $JS   # stub docker 注入
+# 退出码：1
+=== 1. 检查 B 机 Docker 可用 ===
+Docker 可用：20.10.12
+=== 2. 检查 JAR（不修改 JAR 本身）===
+C:/Users/薛慧欣/AppData/Local/Temp/tmp.b7dGTOxfFJ/deploy/jpa.jar 不存在或为空，尝试用 legacy scp 从 A 拷贝 ...
+[JOINSETUP-FAIL] line 51: scp -O -i "$KEY" -o BatchMode=yes -o StrictHostKeyChecking=yes "root@$A:/root/dist/jpa.jar" "$JAR"
+--- docker 调用 ---
+info
+version --format {{.Server.Version}}
+scp -O -i /root/.ssh/id_ed25519 -o BatchMode=yes -o StrictHostKeyChecking=yes root@172.31.6.101:/root/dist/jpa.jar C:/Users/薛慧欣/AppData/Local/Temp/tmp.b7dGTOxfFJ/deploy/jpa.jar

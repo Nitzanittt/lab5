@@ -1,0 +1,92 @@
+# 实验五：Spring MVC + Spring Data JPA（separate 模式）基线版本
+# 连接信息全部由环境变量注入，仓库内不留任何真实口令。
+# 正式压测时由 03_JMeter/scripts 的启动脚本统一注入，另一版本注入完全相同的取值。
+
+management:
+  endpoints:
+    web:
+      exposure:
+        # 只暴露实验需要的最小端点集
+        include: health,info,prometheus
+  endpoint:
+    health:
+      show-details: always
+
+spring:
+  datasource:
+    #JDBC驱动
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    #数据库服务器url
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:oomall_demo}?serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    #数据库服务器用户名和密码
+    username: ${DB_USERNAME:demouser}
+    password: ${DB_PASSWORD}
+    #数据库连接池
+    type: com.alibaba.druid.pool.DruidDataSource
+    druid:
+      #初始化时建立物理连接的个数（与 WebFlux 版本 r2dbc-pool initial-size 一致）
+      initial-size: 3
+      #最小连接池数量
+      min-idle: 3
+      #最大连接池数量（与 WebFlux 版本 r2dbc-pool max-size 一致）
+      max-active: 30
+      #获取连接时最大等待时间
+      max-wait: 60000
+      #空闲连接校验会周期性发送 select 1，压测期间额外增加数据库往返，
+      #r2dbc-pool 没有等价动作，因此关闭以保持两侧数据库命令量可比
+      test-while-idle: false
+      test-on-borrow: false
+      test-on-return: false
+      keep-alive: false
+      #Druid 监控页与统计 filter 只为诊断，正式压测关闭，避免统计开销污染结果
+      stat-view-servlet:
+        enabled: false
+      filter:
+        stat:
+          enabled: false
+          log-slow-sql: false
+      validation-query: select 1
+  jackson:
+    #JSON的时间数据的时区，与数据库会话、JVM 时区统一
+    time-zone: Asia/Shanghai
+    default-property-inclusion: non_null
+  application:
+    name: ProductDemoJPA
+  messages:
+    basename: "i18n/messages"
+    fallback-to-system-locale: false
+    encoding: UTF-8
+  jpa:
+    hibernate:
+      # 表结构由实验三原始 product.sql 建立，应用不得修改数据库结构
+      ddl-auto: none
+    show-sql: false
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: false
+        jdbc:
+          time_zone: Asia/Shanghai
+    database: mysql
+
+server:
+  port: ${SERVER_PORT:8080}
+  tomcat:
+    mbeanregistry:
+      # 暴露 Tomcat 线程池 MBean，供 micrometer 采集 tomcat_threads_* 指标
+      enabled: true
+    threads:
+      #最大工作线程数（200 并发档的上限，用于观察阻塞线程数）
+      max: 200
+      #最小工作线程数
+      min-spare: 10
+
+productdemojpa:
+  # separate 用分开的po对象，dao层把对象关联起来；实验五正式对照使用 separate
+  # jpa  用Jpa直接查询关联的po对象（join 模式，仅作补充实验）
+  jpa: ${PRODUCTDEMOJPA_JPA:separate}
+
+logging:
+  level:
+    # 正式压测用 info；诊断时用环境变量临时调成 debug，两个版本同步调整
+    cn.edu.xmu.javaee.productdemojpa: ${APP_LOG_LEVEL:info}

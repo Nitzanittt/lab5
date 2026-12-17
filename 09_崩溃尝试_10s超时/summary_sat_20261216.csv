@@ -1,0 +1,6 @@
+﻿run_id,version,conns,ramp_s,steady_s,response_timeout_s,samples_in_window,ok_200,read_timeout,connect_fail,error_rate_pct,throughput_rps,avg_ms,p50_ms,p95_ms,p99_ms,max_ms,health_non200,health_polls,app_heap_mean_mib,app_heap_max_mib,host_b_cpu_pct,host_b_mem_avail_min_mib,gc_pause_per_s,container_after,oom_killed,restart_count,protocol_standard
+r20261216_0043,jpa,16000,30.0,120.0,10.0,359164,174641,0,184523,51.38,1455.34,5628.24,5685,6215,6539,7880,29,35,,,,,,running,false,0,false
+r20261216_0049,flux,400,10.0,120.0,10.0,120226,120226,0,0,0.0,1001.88,399.99,313,754,933,1212,0,54,,,,,,running,false,0,false
+r20261216_0050,flux,16000,30.0,120.0,10.0,141498,29617,107919,3962,79.07,246.81,11663.58,11645,13939,15622,16342,30,34,418.7,505.8,98.8,325.1,7.83,running,false,0,false
+r20261216_0054,flux,16000,30.0,300.0,10.0,374334,74601,292641,7092,80.07,248.67,11138.83,11186,13040,14091,17033,67,70,424.5,498.2,98.8,325.8,8.78,running,false,0,false
+r20261216_0101,flux,24000,30.0,600.0,10.0,1156306,102541,1044606,9159,91.13,170.9,10821.33,10721,12144,12715,13776,127,129,448.2,508.5,98.5,273.2,13.5,running,false,0,false

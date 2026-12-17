@@ -1,0 +1,10 @@
+hcss-ecs-e373
+OS=Ubuntu 22.04.5 LTS
+IP=172.31.6.225
+2
+Mem:            1771        1061          86           2         623         525
+server=29.10.2
+mysqld-exporter	docker.m.daocloud.io/prom/mysqld-exporter:v0.15.1
+lab5-mysql	mysql:8.0
+mysql  Ver 8.0.46 for Linux on x86_64 (MySQL Community Server - GPL)
+--- prometheus.yml ---

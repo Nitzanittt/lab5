@@ -1,0 +1,339 @@
+{
+ "jpa_base": "http://172.31.9.91:8082",
+ "flux_base": "http://172.31.9.91:8082",
+ "captured_at": "2026-12-13T21:38:21+0800",
+ "versions_captured": [
+  "flux"
+ ],
+ "method": {
+  "how": "general_log(log_output=TABLE) + 单次 GET /products/{id}",
+  "filter": "只保留 user_host 含 demouser 的应用连接语句",
+  "classify": "SELECT=业务查询；SET/START TRANSACTION/COMMIT/ROLLBACK=事务控制；其余=other",
+  "caveat": "general_log 为语句级记录，不含服务器内部语句；两版本在同一数据库实例上抓取"
+ },
+ "cases": [
+  {
+   "case": "platform-any",
+   "product_id": "1550",
+   "depart_id": "0",
+   "desc": "平台管理员查任意店铺商品（9 条关联）",
+   "versions": {
+    "flux": {
+     "http_status": 200,
+     "errno": 0,
+     "response_head": "{\"data\":{\"id\":1550,\"shopId\":10,\"name\":\"欢乐家久宝桃罐头\",\"originalPrice\":59337,\"weight\":700,\"price\":53295,\"barcode\":\"6924254673572\",\"unit\":\"瓶\",\"originPlace\":\"广东\",\"quantity\":2000,\"maxQuantity\":50,\"otherProduct\":[{\"id\":2079,\"shopId\":10,\"name\":\"瓜果刨\",\"originalPrice\":97120,\"weight\":6,\"barcode\":\"6944128601074\",\"u",
+     "elapsed_s": 0.51,
+     "statements": [
+      {
+       "event_time": "2026-12-13 21:38:21.877282",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "START TRANSACTION READ ONLY",
+       "kind": "txn_control"
+      },
+      {
+       "event_time": "2026-12-13 21:38:21.941544",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT `goods_product`.* FROM `goods_product` WHERE `goods_product`.`id` = 1550 LIMIT 2",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:21.983731",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT * FROM goods_onsale WHERE product_id = 1550   AND begin_time < '2026-12-13 21:38:21.961998'   AND end_time > '2026-12-13 21:38:21.961998' ORDER BY end_time DESC LIMIT 100",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:22.003038",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT `goods_goods`.`id`, `goods_goods`.`product_id`, `goods_goods`.`relate_product_id`, `goods_goods`.`creator`, `goods_goods`.`gmt_create`, `goods_goods`.`modifier`, `goods_goods`.`gmt_modified` FROM `goods_goods` WHERE `goods_goods`.`product_id` = 1550 ORDER BY `goods_goods`.`id` ASC",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:22.014189",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT * FROM goods_product WHERE id IN (4971, 4315, 3671, 3535, 3056, 2929, 2439, 2358, 2079) ORDER BY id",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:22.035475",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "COMMIT",
+       "kind": "txn_control"
+      }
+     ],
+     "business_select": 4,
+     "txn_control": 2,
+     "pool_validation": 0,
+     "other": 0
+    }
+   }
+  },
+  {
+   "case": "own-shop",
+   "product_id": "1550",
+   "depart_id": "10",
+   "desc": "店铺 10 管理员查本店商品",
+   "versions": {
+    "flux": {
+     "http_status": 200,
+     "errno": 0,
+     "response_head": "{\"data\":{\"id\":1550,\"shopId\":10,\"name\":\"欢乐家久宝桃罐头\",\"originalPrice\":59337,\"weight\":700,\"price\":53295,\"barcode\":\"6924254673572\",\"unit\":\"瓶\",\"originPlace\":\"广东\",\"quantity\":2000,\"maxQuantity\":50,\"otherProduct\":[{\"id\":2079,\"shopId\":10,\"name\":\"瓜果刨\",\"originalPrice\":97120,\"weight\":6,\"barcode\":\"6944128601074\",\"u",
+     "elapsed_s": 0.278,
+     "statements": [
+      {
+       "event_time": "2026-12-13 21:38:22.548051",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "START TRANSACTION READ ONLY",
+       "kind": "txn_control"
+      },
+      {
+       "event_time": "2026-12-13 21:38:22.550421",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT `goods_product`.* FROM `goods_product` WHERE `goods_product`.`id` = 1550 LIMIT 2",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:22.555552",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT * FROM goods_onsale WHERE product_id = 1550   AND begin_time < '2026-12-13 21:38:22.554401'   AND end_time > '2026-12-13 21:38:22.554401' ORDER BY end_time DESC LIMIT 100",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:22.559538",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT `goods_goods`.`id`, `goods_goods`.`product_id`, `goods_goods`.`relate_product_id`, `goods_goods`.`creator`, `goods_goods`.`gmt_create`, `goods_goods`.`modifier`, `goods_goods`.`gmt_modified` FROM `goods_goods` WHERE `goods_goods`.`product_id` = 1550 ORDER BY `goods_goods`.`id` ASC",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:22.565039",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT * FROM goods_product WHERE id IN (4971, 4315, 3671, 3535, 3056, 2929, 2439, 2358, 2079) ORDER BY id",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:22.570859",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "COMMIT",
+       "kind": "txn_control"
+      }
+     ],
+     "business_select": 4,
+     "txn_control": 2,
+     "pool_validation": 0,
+     "other": 0
+    }
+   }
+  },
+  {
+   "case": "cross-shop",
+   "product_id": "1550",
+   "depart_id": "3",
+   "desc": "店铺 3 管理员越权查店铺 10 的商品",
+   "versions": {
+    "flux": {
+     "http_status": 403,
+     "errno": 17,
+     "response_head": "{\"errmsg\":\"Resource exceeds the permitted shop scope\",\"errno\":17}",
+     "elapsed_s": 0.267,
+     "statements": [
+      {
+       "event_time": "2026-12-13 21:38:23.065972",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "START TRANSACTION READ ONLY",
+       "kind": "txn_control"
+      },
+      {
+       "event_time": "2026-12-13 21:38:23.068096",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT `goods_product`.* FROM `goods_product` WHERE `goods_product`.`id` = 1550 LIMIT 2",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:23.073468",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "ROLLBACK",
+       "kind": "txn_control"
+      }
+     ],
+     "business_select": 1,
+     "txn_control": 2,
+     "pool_validation": 0,
+     "other": 0
+    }
+   }
+  },
+  {
+   "case": "not-exist",
+   "product_id": "99999999",
+   "depart_id": "0",
+   "desc": "商品不存在",
+   "versions": {
+    "flux": {
+     "http_status": 404,
+     "errno": 4,
+     "response_head": "{\"errmsg\":\"Resource does not exist\",\"errno\":4}",
+     "elapsed_s": 0.253,
+     "statements": [
+      {
+       "event_time": "2026-12-13 21:38:23.591678",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "START TRANSACTION READ ONLY",
+       "kind": "txn_control"
+      },
+      {
+       "event_time": "2026-12-13 21:38:23.594470",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT `goods_product`.* FROM `goods_product` WHERE `goods_product`.`id` = 99999999 LIMIT 2",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:23.595925",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "ROLLBACK",
+       "kind": "txn_control"
+      }
+     ],
+     "business_select": 1,
+     "txn_control": 2,
+     "pool_validation": 0,
+     "other": 0
+    }
+   }
+  },
+  {
+   "case": "no-active-onsale",
+   "product_id": "2449",
+   "depart_id": "1",
+   "desc": "商品存在但无有效在售",
+   "versions": {
+    "flux": {
+     "http_status": 200,
+     "errno": 0,
+     "response_head": "{\"data\":{\"id\":2449,\"shopId\":1,\"name\":\"为美你水晶之恋香水\",\"originalPrice\":63270,\"weight\":50,\"barcode\":\"6923429196564\",\"unit\":\"瓶\",\"originPlace\":\"\",\"otherProduct\":[{\"id\":2405,\"shopId\":1,\"name\":\"仪隆甜面酱\",\"originalPrice\":21397,\"weight\":400,\"barcode\":\"6930718300038\",\"unit\":\"瓶\",\"originPlace\":\"四川\"},{\"id\":2551,\"shopId",
+     "elapsed_s": 0.261,
+     "statements": [
+      {
+       "event_time": "2026-12-13 21:38:24.073611",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "START TRANSACTION READ ONLY",
+       "kind": "txn_control"
+      },
+      {
+       "event_time": "2026-12-13 21:38:24.075809",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT `goods_product`.* FROM `goods_product` WHERE `goods_product`.`id` = 2449 LIMIT 2",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:24.078558",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT * FROM goods_onsale WHERE product_id = 2449   AND begin_time < '2026-12-13 21:38:24.077461'   AND end_time > '2026-12-13 21:38:24.077461' ORDER BY end_time DESC LIMIT 100",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:24.081148",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT `goods_goods`.`id`, `goods_goods`.`product_id`, `goods_goods`.`relate_product_id`, `goods_goods`.`creator`, `goods_goods`.`gmt_create`, `goods_goods`.`modifier`, `goods_goods`.`gmt_modified` FROM `goods_goods` WHERE `goods_goods`.`product_id` = 2449 ORDER BY `goods_goods`.`id` ASC",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:24.083526",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT * FROM goods_product WHERE id IN (3492, 3290, 2952, 2551, 2405) ORDER BY id",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:24.089845",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "COMMIT",
+       "kind": "txn_control"
+      }
+     ],
+     "business_select": 4,
+     "txn_control": 2,
+     "pool_validation": 0,
+     "other": 0
+    }
+   }
+  },
+  {
+   "case": "empty-relation",
+   "product_id": "2607",
+   "depart_id": "5",
+   "desc": "商品有在售但无关联商品",
+   "versions": {
+    "flux": {
+     "http_status": 200,
+     "errno": 0,
+     "response_head": "{\"data\":{\"id\":2607,\"shopId\":5,\"name\":\"龙嫂米线海虾仁\",\"originalPrice\":49264,\"weight\":100,\"price\":8594,\"barcode\":\"6922312033665\",\"unit\":\"\",\"originPlace\":\"\",\"quantity\":19,\"maxQuantity\":50,\"otherProduct\":[]},\"errmsg\":\"Success\",\"errno\":0}",
+     "elapsed_s": 0.26,
+     "statements": [
+      {
+       "event_time": "2026-12-13 21:38:24.586474",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "START TRANSACTION READ ONLY",
+       "kind": "txn_control"
+      },
+      {
+       "event_time": "2026-12-13 21:38:24.588385",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT `goods_product`.* FROM `goods_product` WHERE `goods_product`.`id` = 2607 LIMIT 2",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:24.591351",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT * FROM goods_onsale WHERE product_id = 2607   AND begin_time < '2026-12-13 21:38:24.589939'   AND end_time > '2026-12-13 21:38:24.589939' ORDER BY end_time DESC LIMIT 100",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:24.594213",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "SELECT `goods_goods`.`id`, `goods_goods`.`product_id`, `goods_goods`.`relate_product_id`, `goods_goods`.`creator`, `goods_goods`.`gmt_create`, `goods_goods`.`modifier`, `goods_goods`.`gmt_modified` FROM `goods_goods` WHERE `goods_goods`.`product_id` = 2607 ORDER BY `goods_goods`.`id` ASC",
+       "kind": "business_select"
+      },
+      {
+       "event_time": "2026-12-13 21:38:24.595792",
+       "thread_id": "77668",
+       "command_type": "Query",
+       "argument": "COMMIT",
+       "kind": "txn_control"
+      }
+     ],
+     "business_select": 3,
+     "txn_control": 2,
+     "pool_validation": 0,
+     "other": 0
+    }
+   }
+  }
+ ]
+}

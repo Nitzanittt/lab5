@@ -1,0 +1,767 @@
+ts_ms,raw
+1797353256402,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 59
+1797353256402,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 175
+1797353256402,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 122892
+1797353256402,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 119
+1797353256402,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 1.111
+1797353256402,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353256402,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353256402,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 1.71966456E8
+1797353256402,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 5.8746368E7
+1797353256402,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 7340032.0
+1797353256402,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1415936.0
+1797353256402,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.4241536E7
+1797353256402,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.8416768E7
+1797353256402,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8791056.0
+1797353256402,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7754784E7
+1797353256402,process_cpu_usage 0.04411764705882353
+1797353256402,system_cpu_usage 0.33852476746701277
+1797353261645,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 60
+1797353261645,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 181
+1797353261645,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 129153
+1797353261645,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 125
+1797353261645,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 1.235
+1797353261645,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353261645,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353261645,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 2.75775488E8
+1797353261645,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 8.8977408E7
+1797353261645,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 4.0894464E7
+1797353261645,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1415936.0
+1797353261645,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.4360192E7
+1797353261645,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.8948224E7
+1797353261645,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8791056.0
+1797353261645,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7770784E7
+1797353261645,process_cpu_usage 0.9402173913043478
+1797353261645,system_cpu_usage 1.0
+1797353266915,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353266915,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 188
+1797353266915,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 134088
+1797353266915,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 140
+1797353266915,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 1.879
+1797353266915,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353266915,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353266915,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 3145728.0
+1797353266915,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 2.58322432E8
+1797353266915,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 2097152.0
+1797353266915,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1415936.0
+1797353266915,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.4317824E7
+1797353266915,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.6146944E7
+1797353266915,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8791608.0
+1797353266915,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.778252E7
+1797353266915,process_cpu_usage 0.7777777777777777
+1797353266915,system_cpu_usage 0.9722222222222222
+1797353272163,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353272163,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 194
+1797353272163,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 138871
+1797353272163,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 1
+1797353272163,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 155
+1797353272163,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 2.324
+1797353272163,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353272163,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353272163,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 1.12197632E8
+1797353272163,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 2.80342528E8
+1797353272163,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 1.8874368E7
+1797353272163,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1415936.0
+1797353272163,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.4548352E7
+1797353272163,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.635456E7
+1797353272163,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8792128.0
+1797353272163,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7791712E7
+1797353272163,process_cpu_usage 0.891566265060241
+1797353272163,system_cpu_usage 1.0
+1797353277435,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353277435,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 200
+1797353277435,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 143467
+1797353277435,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 2
+1797353277435,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 176
+1797353277435,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 2.927
+1797353277435,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353277435,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353277435,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 7340032.0
+1797353277435,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.09317376E8
+1797353277435,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 8388608.0
+1797353277435,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1415936.0
+1797353277435,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.4638336E7
+1797353277435,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.6427904E7
+1797353277435,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8792648.0
+1797353277435,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.780268E7
+1797353277435,process_cpu_usage 0.9280575539568345
+1797353277435,system_cpu_usage 1.0
+1797353282756,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353282756,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 207
+1797353282756,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 147806
+1797353282756,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 3
+1797353282756,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 113
+1797353282756,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 210
+1797353282756,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 3.623
+1797353282756,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353282756,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353282756,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 4.6137344E7
+1797353282756,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.03550208E8
+1797353282756,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 8388608.0
+1797353282756,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1415936.0
+1797353282756,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.4702464E7
+1797353282756,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.6731392E7
+1797353282756,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8735536.0
+1797353282756,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7591592E7
+1797353282756,process_cpu_usage 0.9435897435897436
+1797353282756,system_cpu_usage 0.9948453608247423
+1797353288139,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353288139,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 213
+1797353288139,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 150817
+1797353288139,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 1
+1797353288139,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 4
+1797353288139,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 1251
+1797353288139,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 240
+1797353288139,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 4.296
+1797353288139,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353288139,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353288139,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 3.8797304E7
+1797353288139,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 3.9254016E8
+1797353288139,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 8388608.0
+1797353288139,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1415936.0
+1797353288139,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5339392E7
+1797353288139,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.7345024E7
+1797353288139,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8744080.0
+1797353288139,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7679448E7
+1797353288139,process_cpu_usage 0.7941176470588235
+1797353288139,system_cpu_usage 0.984375
+1797353293481,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 1
+1797353293481,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353293481,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 219
+1797353293481,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 153539
+1797353293481,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 16
+1797353293481,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 6
+1797353293481,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 3414
+1797353293481,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 271
+1797353293481,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 4.935
+1797353293481,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353293481,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353293481,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353293481,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353293481,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 3.4603008E7
+1797353293481,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 3.74714368E8
+1797353293481,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 1.1534336E7
+1797353293481,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353293481,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.581504E7
+1797353293481,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.7855104E7
+1797353293481,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8771104.0
+1797353293481,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7897088E7
+1797353293481,process_cpu_usage 0.9051094890510949
+1797353293481,system_cpu_usage 0.9927536231884058
+1797353298788,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 3
+1797353298788,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353298788,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 226
+1797353298788,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 156205
+1797353298788,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 22
+1797353298788,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 7
+1797353298788,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 7088
+1797353298788,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 303
+1797353298788,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 5.76
+1797353298788,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353298788,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353298788,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353298788,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353298788,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 1.2582912E7
+1797353298788,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.42871808E8
+1797353298788,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 4194304.0
+1797353298788,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353298788,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.614592E7
+1797353298788,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.8059776E7
+1797353298788,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8771104.0
+1797353298788,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7910728E7
+1797353298788,process_cpu_usage 0.5714285714285714
+1797353298788,system_cpu_usage 1.0
+1797353304179,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 4
+1797353304179,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353304179,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 232
+1797353304179,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 159818
+1797353304179,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 25
+1797353304179,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 8
+1797353304179,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 8198
+1797353304179,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 1
+1797353304179,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 0.308
+1797353304179,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 346
+1797353304179,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 6.44
+1797353304179,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 5
+1797353304179,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.14
+1797353304179,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353304179,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353304179,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353304179,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353304179,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 9.7517568E7
+1797353304179,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 2.97609112E8
+1797353304179,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 1.572864E7
+1797353304179,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353304179,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5369344E7
+1797353304179,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.7458944E7
+1797353304179,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8755536.0
+1797353304179,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7846472E7
+1797353304179,process_cpu_usage 0.8333333333333334
+1797353304179,system_cpu_usage 0.9861111111111112
+1797353309533,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 4
+1797353309533,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353309533,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 238
+1797353309533,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 164324
+1797353309533,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 25
+1797353309533,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 9
+1797353309533,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 9588
+1797353309533,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 1
+1797353309533,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 0.308
+1797353309533,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 390
+1797353309533,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 6.936
+1797353309533,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 6
+1797353309533,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.161
+1797353309533,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353309533,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353309533,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353309533,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353309533,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 2.097152E7
+1797353309533,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.89092144E8
+1797353309533,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 3837104.0
+1797353309533,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353309533,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5106304E7
+1797353309533,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.632768E7
+1797353309533,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8755536.0
+1797353309533,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7852928E7
+1797353309533,process_cpu_usage 0.9025974025974026
+1797353309533,system_cpu_usage 0.9871794871794872
+1797353314946,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 4
+1797353314946,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353314946,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 245
+1797353314946,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 168458
+1797353314946,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 25
+1797353314946,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 10
+1797353314946,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 11551
+1797353314946,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 2
+1797353314946,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 0.605
+1797353314946,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 414
+1797353314946,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 7.344
+1797353314946,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 19
+1797353314946,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.302
+1797353314946,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353314946,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353314946,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353314946,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353314946,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 1048576.0
+1797353314946,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.36398872E8
+1797353314946,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 4194304.0
+1797353314946,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353314946,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.514432E7
+1797353314946,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.6376192E7
+1797353314946,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8755536.0
+1797353314946,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7853656E7
+1797353314946,process_cpu_usage 0.6666666666666666
+1797353314946,system_cpu_usage 0.9583333333333334
+1797353320340,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 4
+1797353320340,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353320340,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 251
+1797353320340,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 172714
+1797353320340,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 25
+1797353320340,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 11
+1797353320340,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 14432
+1797353320340,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 2
+1797353320340,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 0.605
+1797353320340,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 453
+1797353320340,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 8.033
+1797353320340,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 19
+1797353320340,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.302
+1797353320340,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353320340,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353320340,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353320340,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353320340,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 3.9845888E7
+1797353320340,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 3.57822024E8
+1797353320340,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 3145728.0
+1797353320340,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353320340,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5250432E7
+1797353320340,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.6438528E7
+1797353320340,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8755536.0
+1797353320340,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7854872E7
+1797353320340,process_cpu_usage 0.8916666666666666
+1797353320340,system_cpu_usage 0.9916666666666667
+1797353325607,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 4
+1797353325607,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353325607,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 257
+1797353325607,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 177119
+1797353325607,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 25
+1797353325607,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 12
+1797353325607,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 14823
+1797353325607,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 2
+1797353325607,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 0.605
+1797353325607,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 485
+1797353325607,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 8.699
+1797353325607,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 19
+1797353325607,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.302
+1797353325607,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353325607,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353325607,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353325607,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353325607,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 3.3554432E7
+1797353325607,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.03025344E8
+1797353325607,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 8388608.0
+1797353325607,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353325607,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5270528E7
+1797353325607,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.6588544E7
+1797353325607,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8755536.0
+1797353325607,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.788292E7
+1797353325607,process_cpu_usage 0.9181286549707602
+1797353325607,system_cpu_usage 0.9941860465116279
+1797353330885,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 4
+1797353330885,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353330885,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 264
+1797353330885,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 181337
+1797353330885,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 25
+1797353330885,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 13
+1797353330885,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 15486
+1797353330885,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 2
+1797353330885,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 0.605
+1797353330885,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 537
+1797353330885,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 9.412
+1797353330885,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 19
+1797353330885,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.302
+1797353330885,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353330885,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353330885,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353330885,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353330885,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 0.0
+1797353330885,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.95399424E8
+1797353330885,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 3145728.0
+1797353330885,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353330885,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.528576E7
+1797353330885,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.6664832E7
+1797353330885,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8755536.0
+1797353330885,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7904352E7
+1797353330885,process_cpu_usage 0.6666666666666666
+1797353330885,system_cpu_usage 0.9642857142857143
+1797353336218,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 4
+1797353336218,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353336218,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 270
+1797353336218,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 185236
+1797353336218,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 26
+1797353336218,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 14
+1797353336218,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 18167
+1797353336218,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 3
+1797353336218,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 0.923
+1797353336218,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 570
+1797353336218,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 9.975
+1797353336218,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 20
+1797353336218,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.323
+1797353336218,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353336218,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353336218,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353336218,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353336218,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 1048576.0
+1797353336218,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.78754352E8
+1797353336218,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 3563672.0
+1797353336218,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353336218,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5309184E7
+1797353336218,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.6717568E7
+1797353336218,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8755536.0
+1797353336218,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7909512E7
+1797353336218,process_cpu_usage 0.8461538461538461
+1797353336218,system_cpu_usage 1.0
+1797353341518,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 4
+1797353341518,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353341518,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 276
+1797353341518,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 189461
+1797353341518,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 26
+1797353341518,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 15
+1797353341518,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 20827
+1797353341518,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 3
+1797353341518,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 0.923
+1797353341518,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 621
+1797353341518,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 10.729
+1797353341518,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 21
+1797353341518,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.346
+1797353341518,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353341518,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353341518,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353341518,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353341518,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 2.2020096E7
+1797353341518,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.24027936E8
+1797353341518,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 3145728.0
+1797353341518,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353341518,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5318656E7
+1797353341518,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.6823424E7
+1797353341518,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8755536.0
+1797353341518,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7918168E7
+1797353341518,process_cpu_usage 0.9066666666666666
+1797353341518,system_cpu_usage 0.9737627237627238
+1797353346823,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 6
+1797353346823,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353346823,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 283
+1797353346823,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 193780
+1797353346823,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 28
+1797353346823,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 16
+1797353346823,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 22431
+1797353346823,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 3
+1797353346823,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 0.923
+1797353346823,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 647
+1797353346823,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 11.33
+1797353346823,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 21
+1797353346823,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.346
+1797353346823,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353346823,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353346823,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353346823,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353346823,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 1.2582904E7
+1797353346823,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 3.7313992E8
+1797353346823,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 1.048576E7
+1797353346823,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353346823,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5329152E7
+1797353346823,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.6905472E7
+1797353346823,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8755536.0
+1797353346823,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7929448E7
+1797353346823,process_cpu_usage 1.0
+1797353346823,system_cpu_usage 1.0
+1797353352128,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 9
+1797353352128,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353352128,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 289
+1797353352128,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 197432
+1797353352128,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 29
+1797353352128,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 17
+1797353352128,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 24081
+1797353352128,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 3
+1797353352128,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 0.923
+1797353352128,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 680
+1797353352128,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 12.178
+1797353352128,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 21
+1797353352128,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.346
+1797353352128,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353352128,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353352128,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353352128,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353352128,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 8388608.0
+1797353352128,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.10888656E8
+1797353352128,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 4194304.0
+1797353352128,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353352128,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5345536E7
+1797353352128,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.6932992E7
+1797353352128,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8755536.0
+1797353352128,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.793456E7
+1797353352128,process_cpu_usage 0.8405797101449275
+1797353352128,system_cpu_usage 0.9857142857142857
+1797353357399,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 19
+1797353357399,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353357399,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 295
+1797353357399,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 201584
+1797353357399,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 34
+1797353357399,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 18
+1797353357399,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 25691
+1797353357399,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 4
+1797353357399,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 1.221
+1797353357399,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 713
+1797353357399,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 12.629
+1797353357399,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 25
+1797353357399,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.413
+1797353357399,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353357399,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353357399,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353357399,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353357399,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 1.4680064E7
+1797353357399,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.31704192E8
+1797353357399,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 5233312.0
+1797353357399,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353357399,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5395712E7
+1797353357399,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.7033472E7
+1797353357399,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8756656.0
+1797353357399,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7953136E7
+1797353357399,process_cpu_usage 0.9047619047619048
+1797353357399,system_cpu_usage 0.9841269841269841
+1797353362774,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 19
+1797353362774,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353362774,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 302
+1797353362774,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 205309
+1797353362774,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 37
+1797353362774,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 19
+1797353362774,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 28904
+1797353362774,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 5
+1797353362774,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 1.515
+1797353362774,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 755
+1797353362774,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 13.139
+1797353362774,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 31
+1797353362774,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.53
+1797353362774,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353362774,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353362774,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353362774,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353362774,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 3.2505856E7
+1797353362774,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 2.80732152E8
+1797353362774,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 1.8874368E7
+1797353362774,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353362774,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5432064E7
+1797353362774,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.7132672E7
+1797353362774,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8756656.0
+1797353362774,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7958424E7
+1797353362774,process_cpu_usage 0.8813559322033898
+1797353362774,system_cpu_usage 0.9913793103448276
+1797353368781,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 19
+1797353368781,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353368781,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 308
+1797353368781,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 209864
+1797353368781,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 39
+1797353368781,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 22
+1797353368781,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 32140
+1797353368781,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 5
+1797353368781,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 1.515
+1797353368781,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 787
+1797353368781,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 13.807
+1797353368781,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 31
+1797353368781,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.53
+1797353368781,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353368781,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353368781,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353368781,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353368781,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 3145728.0
+1797353368781,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.67503528E8
+1797353368781,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 4194304.0
+1797353368781,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353368781,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5457152E7
+1797353368781,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.7208704E7
+1797353368781,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8756656.0
+1797353368781,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7976024E7
+1797353368781,process_cpu_usage 1.0
+1797353368781,system_cpu_usage 1.0
+1797353374081,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 19
+1797353374081,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353374081,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 315
+1797353374081,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 213910
+1797353374081,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 39
+1797353374081,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 23
+1797353374081,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 34006
+1797353374081,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 5
+1797353374081,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 1.515
+1797353374081,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 835
+1797353374081,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 14.62
+1797353374081,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 32
+1797353374081,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.546
+1797353374081,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353374081,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353374081,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353374081,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353374081,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 3.2505856E7
+1797353374081,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.098398E8
+1797353374081,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 3071696.0
+1797353374081,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353374081,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.547328E7
+1797353374081,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.7208704E7
+1797353374081,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8756656.0
+1797353374081,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7976024E7
+1797353374081,process_cpu_usage 0.8
+1797353374081,system_cpu_usage 0.9687194525904204
+1797353379434,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 19
+1797353379434,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353379434,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 321
+1797353379434,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 218017
+1797353379434,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 40
+1797353379434,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 24
+1797353379434,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 35469
+1797353379434,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 6
+1797353379434,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 1.825
+1797353379434,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 874
+1797353379434,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 15.046
+1797353379434,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 57
+1797353379434,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.834
+1797353379434,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353379434,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353379434,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353379434,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353379434,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 3.8797312E7
+1797353379434,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 3.02534312E8
+1797353379434,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 1.6777216E7
+1797353379434,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353379434,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5478912E7
+1797353379434,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.7242752E7
+1797353379434,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8756656.0
+1797353379434,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7976024E7
+1797353379434,process_cpu_usage 0.8870967741935485
+1797353379434,system_cpu_usage 0.9919354838709677
+1797353384741,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 19
+1797353384741,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353384741,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 327
+1797353384741,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 221934
+1797353384741,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 42
+1797353384741,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 25
+1797353384741,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 39119
+1797353384741,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 6
+1797353384741,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 1.825
+1797353384741,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 913
+1797353384741,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 15.613
+1797353384741,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 57
+1797353384741,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.834
+1797353384741,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353384741,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353384741,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353384741,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353384741,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 1.6777216E7
+1797353384741,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.56740568E8
+1797353384741,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 4194304.0
+1797353384741,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353384741,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5483904E7
+1797353384741,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.7277568E7
+1797353384741,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8756656.0
+1797353384741,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7984048E7
+1797353384741,process_cpu_usage 0.9384615384615385
+1797353384741,system_cpu_usage 0.9897959183673469
+1797353390079,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 19
+1797353390079,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353390079,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 334
+1797353390079,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 225920
+1797353390079,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 42
+1797353390079,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 26
+1797353390079,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 41736
+1797353390079,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 6
+1797353390079,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 1.825
+1797353390079,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 962
+1797353390079,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 16.366
+1797353390079,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 57
+1797353390079,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.834
+1797353390079,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353390079,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353390079,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353390079,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353390079,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 1.6777216E7
+1797353390079,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.7203112E8
+1797353390079,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 3547888.0
+1797353390079,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353390079,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5503616E7
+1797353390079,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.7315328E7
+1797353390079,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8756656.0
+1797353390079,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7984048E7
+1797353390079,process_cpu_usage 0.7741935483870968
+1797353390079,system_cpu_usage 0.9838709677419355
+1797353395606,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 25
+1797353395606,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353395606,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 340
+1797353395606,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 229428
+1797353395606,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 55
+1797353395606,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 27
+1797353395606,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 44563
+1797353395606,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 7
+1797353395606,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 2.18
+1797353395606,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 1006
+1797353395606,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 17.028
+1797353395606,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 60
+1797353395606,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 0.905
+1797353395606,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353395606,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353395606,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353395606,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353395606,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 1.00663296E8
+1797353395606,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 2.72521712E8
+1797353395606,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 0.0
+1797353395606,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353395606,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5576448E7
+1797353395606,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.7372032E7
+1797353395606,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8756656.0
+1797353395606,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.7991984E7
+1797353395606,process_cpu_usage 0.9230769230769231
+1797353395606,system_cpu_usage 0.9825581395348837
+1797353400974,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 31
+1797353400974,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353400974,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 347
+1797353400974,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 233362
+1797353400974,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 58
+1797353400974,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 28
+1797353400974,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 47117
+1797353400974,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 7
+1797353400974,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 2.18
+1797353400974,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 1038
+1797353400974,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 17.558
+1797353400974,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 72
+1797353400974,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 1.015
+1797353400974,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353400974,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353400974,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353400974,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353400974,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 4194304.0
+1797353400974,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.5794396E8
+1797353400974,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 4194304.0
+1797353400974,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353400974,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.564288E7
+1797353400974,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.74624E7
+1797353400974,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8756656.0
+1797353400974,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.800804E7
+1797353400974,process_cpu_usage 0.8157894736842106
+1797353400974,system_cpu_usage 1.0
+1797353406286,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 31
+1797353406286,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353406286,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 353
+1797353406286,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 236828
+1797353406286,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 58
+1797353406286,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 29
+1797353406286,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 49404
+1797353406286,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 7
+1797353406286,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 2.18
+1797353406286,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 1073
+1797353406286,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 18.075
+1797353406286,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 98
+1797353406286,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 1.234
+1797353406286,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353406286,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353406286,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353406286,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353406286,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 7340032.0
+1797353406286,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 4.22827448E8
+1797353406286,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 6291456.0
+1797353406286,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1464960.0
+1797353406286,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.5861632E7
+1797353406286,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.7942784E7
+1797353406286,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8777136.0
+1797353406286,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.8086952E7
+1797353406286,process_cpu_usage 0.8877551020408163
+1797353406286,system_cpu_usage 0.99
+1797353411559,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 97
+1797353411559,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353411559,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 359
+1797353411559,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 239430
+1797353411559,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 86
+1797353411559,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 30
+1797353411559,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 57540
+1797353411559,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 7
+1797353411559,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 2.18
+1797353411559,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 1105
+1797353411559,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 18.629
+1797353411559,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 108
+1797353411559,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 1.469
+1797353411559,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353411559,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353411559,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353411559,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353411559,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 2.7262976E7
+1797353411559,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 2.66186344E8
+1797353411559,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 2.097152E7
+1797353411559,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353411559,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.6452736E7
+1797353411559,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.8263424E7
+1797353411559,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8777688.0
+1797353411559,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.8188216E7
+1797353411559,process_cpu_usage 0.927710843373494
+1797353411559,system_cpu_usage 0.9941176470588236
+1797353416805,http_server_requests_seconds_count{error="UnsupportedOperationException";exception="UnsupportedOperationException";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 97
+1797353416805,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/health"} 61
+1797353416805,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/actuator/prometheus"} 366
+1797353416805,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="SUCCESS";status="200";uri="/products/{id}"} 245192
+1797353416805,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="200";uri="/products/{id}"} 86
+1797353416805,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/actuator/health"} 31
+1797353416805,http_server_requests_seconds_count{error="none";exception="none";method="GET";outcome="UNKNOWN";status="UNKNOWN";uri="/products/{id}"} 57621
+1797353416805,jvm_gc_pause_seconds_count{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 7
+1797353416805,jvm_gc_pause_seconds_sum{action="end of major GC";cause="G1 Compaction Pause";gc="G1 Old Generation"} 2.18
+1797353416805,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 1119
+1797353416805,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Evacuation Pause";gc="G1 Young Generation"} 19.072
+1797353416805,jvm_gc_pause_seconds_count{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 108
+1797353416805,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="G1 Preventive Collection";gc="G1 Young Generation"} 1.469
+1797353416805,jvm_gc_pause_seconds_count{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 1
+1797353416805,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="GCLocker Initiated GC";gc="G1 Young Generation"} 0.024
+1797353416805,jvm_gc_pause_seconds_count{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 1
+1797353416805,jvm_gc_pause_seconds_sum{action="end of minor GC";cause="Metadata GC Threshold";gc="G1 Young Generation"} 0.021
+1797353416805,jvm_memory_used_bytes{area="heap";id="G1 Eden Space"} 8.0740352E7
+1797353416805,jvm_memory_used_bytes{area="heap";id="G1 Old Gen"} 1.95931752E8
+1797353416805,jvm_memory_used_bytes{area="heap";id="G1 Survivor Space"} 4194304.0
+1797353416805,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-nmethods'"} 1416704.0
+1797353416805,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'non-profiled nmethods'"} 1.6468608E7
+1797353416805,jvm_memory_used_bytes{area="nonheap";id="CodeHeap 'profiled nmethods'"} 1.8265856E7
+1797353416805,jvm_memory_used_bytes{area="nonheap";id="Compressed Class Space"} 8777688.0
+1797353416805,jvm_memory_used_bytes{area="nonheap";id="Metaspace"} 6.8188216E7
+1797353416805,process_cpu_usage 0.6842105263157895
+1797353416805,system_cpu_usage 1.0

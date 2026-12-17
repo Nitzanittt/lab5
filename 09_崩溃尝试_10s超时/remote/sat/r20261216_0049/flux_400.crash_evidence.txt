@@ -1,0 +1,51 @@
+## finished_at=Wed Dec 16 00:47:22 2026 exit_codes=[0, 0] elapsed_s=130.4
+## health_after http_code=200 time_total=0.003
+## b_containers
+lab5-jpa-join | Exited (143) 2 days ago
+lab5-abold | Exited (143) 2 days ago
+lab5-ab21 | Exited (143) 2 days ago
+lab5-flux | Up 2 minutes
+lab5-jpa | Exited (143) 2 minutes ago
+## target_inspect
+Status=running OOMKilled=false ExitCode=0 RestartCount=0 StartedAt=2026-12-15T16:45:01.111939352Z FinishedAt=2026-12-15T14:59:40.483475997Z
+## b_free
+total        used        free      shared  buff/cache   available
+Mem:            1771        1054         293           2         423         549
+Swap:              0           0           0
+## b_dmesg_oom
+[Sun Dec 13 11:44:28 2026] G1 Refine#0 invoked oom-killer: gfp_mask=0x1100cca(GFP_HIGHUSER_MOVABLE), order=0, oom_score_adj=0
+[Sun Dec 13 11:44:28 2026]  oom_kill_process.cold+0xb/0x10
+[Sun Dec 13 11:44:28 2026] [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+[Sun Dec 13 11:44:28 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=docker-684107a221b43a250ffaee3edd88aec3e3c9a2cd8ba12ac4eed0877360620c78.scope,mems_allowed=0,global_oom,task_memcg=/system.slice/docker-684107a221b43a250ffaee3edd88aec3e3c9a2cd8ba12ac4eed0877360620c78.scope,task=java,pid=102561,uid=0
+[Sun Dec 13 11:44:28 2026] Out of memory: Killed process 102561 (java) total-vm:3172788kB, anon-rss:623784kB, file-rss:0kB, shmem-rss:0kB, UID:0 pgtables:1564kB oom_score_adj:0
+[Sun Dec 13 15:32:53 2026] docker invoked oom-killer: gfp_mask=0x1100cca(GFP_HIGHUSER_MOVABLE), order=0, oom_score_adj=0
+[Sun Dec 13 15:32:53 2026]  oom_kill_process.cold+0xb/0x10
+[Sun Dec 13 15:32:53 2026] [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+[Sun Dec 13 15:32:53 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=user.slice,mems_allowed=0,global_oom,task_memcg=/system.slice/docker-684107a221b43a250ffaee3edd88aec3e3c9a2cd8ba12ac4eed0877360620c78.scope,task=java,pid=140395,uid=0
+[Sun Dec 13 15:32:53 2026] Out of memory: Killed process 140395 (java) total-vm:3181816kB, anon-rss:670780kB, file-rss:0kB, shmem-rss:0kB, UID:0 pgtables:1652kB oom_score_adj:0
+## target_log_tail
+2026-12-15T21:33:27.051+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [           main] c.e.x.j.p.ProductDemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-15T21:33:28.053+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-12-15T21:33:28.191+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 127 ms. Found 3 R2DBC repository interfaces.
+2026-12-15T21:33:29.682+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-12-15T21:33:30.214+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [           main] o.s.boot.reactor.netty.NettyWebServer    : Netty started on port 8080 (http)
+2026-12-15T21:33:30.223+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [           main] c.e.x.j.p.ProductDemoApplication         : Started ProductDemoApplication in 3.946 seconds (process running for 4.802)
+2026-12-15T22:59:38.053+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [ionShutdownHook] o.s.boot.reactor.netty.GracefulShutdown  : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-15T22:59:38.065+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [ netty-shutdown] o.s.boot.reactor.netty.GracefulShutdown  : Graceful shutdown complete
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-12-16T00:45:03.097+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [           main] c.e.x.j.p.ProductDemoApplication         : Starting ProductDemoApplication v0.0.1-SNAPSHOT using Java 17.0.21.1 with PID 1 (/app.jar started by root in /)
+2026-12-16T00:45:03.100+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [           main] c.e.x.j.p.ProductDemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-12-16T00:45:04.150+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data R2DBC repositories in DEFAULT mode.
+2026-12-16T00:45:04.326+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 166 ms. Found 3 R2DBC repository interfaces.
+2026-12-16T00:45:05.855+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-12-16T00:45:06.452+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [           main] o.s.boot.reactor.netty.NettyWebServer    : Netty started on port 8080 (http)
+2026-12-16T00:45:06.463+08:00  INFO 1 --- [productdemo-webflux-r2dbc] [           main] c.e.x.j.p.ProductDemoApplication         : Started ProductDemoApplication in 4.155 seconds (process running for 5.115)

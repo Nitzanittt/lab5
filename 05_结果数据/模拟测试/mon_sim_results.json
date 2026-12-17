@@ -1,0 +1,190 @@
+{
+ "test": "mon.py 模拟测试（vFinal 16.4）",
+ "note": "本地 HTTP mock 提供 query_range 响应，不访问实验 D 机 Prometheus；合成数据仅用于验证判定逻辑，不进入正式 mon.json / summary / 报告",
+ "total": 15,
+ "passed": 15,
+ "rows": [
+  {
+   "case": "01 mysql_up=1 全窗口通过",
+   "rc": 0,
+   "expect_rc": 0,
+   "result": "PASS",
+   "detail": "{'n_points': 120, 'min': 1.0, 'max': 1.0, 'first_ts': 1797165529.403, 'last_ts': 1797165648.403, 'bad_values': [], 'all_ones': True, 'ok': True, 'note': '只要窗口内出现 0、NaN、Inf 或缺失采样即判监控失败；NaN/Inf 在 merge_by_ts 已跳过，不补 0'}"
+  },
+  {
+   "case": "02 mysql_up=0 失败",
+   "rc": 0,
+   "expect_rc": 0,
+   "result": "PASS",
+   "detail": "{'n_points': 120, 'min': 0.0, 'max': 1.0, 'first_ts': 1797165529.403, 'last_ts': 1797165648.403, 'bad_values': [0.0], 'all_ones': False, 'ok': False, 'note': '只要窗口内出现 0、NaN、Inf 或缺失采样即判监控失败；NaN/Inf 在 merge_by_ts 已跳过，不补 0'}"
+  },
+  {
+   "case": "03 mysql_up 缺失失败",
+   "rc": 0,
+   "expect_rc": 0,
+   "result": "PASS",
+   "detail": "{'n_points': 0, 'min': None, 'max': None, 'first_ts': None, 'last_ts': None, 'bad_values': [], 'all_ones': False, 'ok': False, 'note': '只要窗口内出现 0、NaN、Inf 或缺失采样即判监控失败；NaN/Inf 在 merge_by_ts 已跳过，不补 0'}"
+  },
+  {
+   "case": "04 CPU 缺少 idle 失败（不补 0）",
+   "rc": 0,
+   "expect_rc": 0,
+   "result": "PASS",
+   "detail": "(None, {}, 0, 2, {'error': \"CPU 核心 0 缺必要 mode ['idle']（不补 0、不静默删除异常核心）\", 'n_series': 14, 'excluded_guest_series': 0})"
+  },
+  {
+   "case": "05 某核心缺必要 mode 失败",
+   "rc": 0,
+   "expect_rc": 0,
+   "result": "PASS",
+   "detail": "(None, {}, 0, 2, {'error': \"CPU 核心 0 缺必要 mode ['iowait']（不补 0、不静默删除异常核心）\", 'n_series': 15, 'excluded_guest_series': 0})"
+  },
+  {
+   "case": "06 CPU 核数与环境证据不符失败",
+   "rc": 0,
+   "expect_rc": 0,
+   "result": "PASS",
+   "detail": "(None, {}, 0, 3, {'error': 'CPU 核心数 3 与环境证据核数 2 不符', 'n_series': 24, 'excluded_guest_series': 0})"
+  },
+  {
+   "case": "07 Counter 正常递增通过",
+   "rc": 0,
+   "expect_rc": 0,
+   "result": "PASS",
+   "detail": "{'start_ts': 1797165529.403, 'end_ts': 1797165649.403, 'start_value': 0.0, 'end_value': 1200.0, 'coverage_s': 120.0, 'start_gap_s': 0.0, 'end_gap_s': 0.0, 'boundary_ok': True, 'delta': 1200.0, 'rate_per_s': 10.0, 'n_points': 121, 'reset': False, 'error': None}"
+  },
+  {
+   "case": "08 Counter 负增量判 reset（不输出负速率）",
+   "rc": 0,
+   "expect_rc": 0,
+   "result": "PASS",
+   "detail": "{'start_ts': 1797165529.403, 'end_ts': 1797165649.403, 'start_value': 1000.0, 'end_value': 5.0, 'coverage_s': 120.0, 'start_gap_s': 0.0, 'end_gap_s': 0.0, 'boundary_ok': True, 'delta': None, 'rate_per_s': None, 'n_points': 121, 'reset': True, 'error': 'Counter"
+  },
+  {
+   "case": "09 Counter 边界采样不足返回 None",
+   "rc": 0,
+   "expect_rc": 0,
+   "result": "PASS",
+   "detail": "None"
+  },
+  {
+   "case": "10 Gauge 只有极少采样点不能判完整覆盖",
+   "rc": 0,
+   "expect_rc": 0,
+   "result": "PASS",
+   "detail": "{'n_points': 1, 'first_ts': 1797165529.403, 'last_ts': 1797165529.403, 'coverage_s': 0.0, 'max_gap_s': 120.0, 'expected_points': 120, 'min_points': 108, 'max_gap_allowed_s': 3.0, 'ok': False, 'reason': '采样仅 1 点（需 >=108）或最大间隔 120.0s > 3.0s'}"
+  },
+  {
+   "case": "11 Join 调用使用 lab5-jpa job",
+   "rc": 0,
+   "expect_rc": 0,
+   "missing_required": [],
+   "db_up_check": {
+    "n_points": 120,
+    "min": 1.0,
+    "max": 1.0,
+    "first_ts": 1797165529.403,
+    "last_ts": 1797165648.403,
+    "bad_values": [],
+    "all_ones": true,
+    "ok": true,
+    "note": "只要窗口内出现 0、NaN、Inf 或缺失采样即判监控失败；NaN/Inf 在 merge_by_ts 已跳过，不补 0"
+   },
+   "job": "lab5-jpa",
+   "job_mapping": "lab5-jpa-join → lab5-jpa（Join 复用 lab5-jpa job，不新增 target）",
+   "result": "PASS"
+  },
+  {
+   "case": "12 不存在 lab5-jpa-join target 不判 Join 失败",
+   "rc": 0,
+   "expect_rc": 0,
+   "missing_required": [],
+   "db_up_check": {
+    "n_points": 120,
+    "min": 1.0,
+    "max": 1.0,
+    "first_ts": 1797165529.403,
+    "last_ts": 1797165648.403,
+    "bad_values": [],
+    "all_ones": true,
+    "ok": true,
+    "note": "只要窗口内出现 0、NaN、Inf 或缺失采样即判监控失败；NaN/Inf 在 merge_by_ts 已跳过，不补 0"
+   },
+   "job": "lab5-jpa",
+   "job_mapping": "lab5-jpa-join → lab5-jpa（Join 复用 lab5-jpa job，不新增 target）",
+   "result": "PASS"
+  },
+  {
+   "case": "附加 mysql_up=0 全链路失败",
+   "rc": 3,
+   "expect_rc": 3,
+   "missing_required": [
+    "db_up"
+   ],
+   "db_up_check": {
+    "n_points": 120,
+    "min": 0.0,
+    "max": 0.0,
+    "first_ts": 1797165529.403,
+    "last_ts": 1797165648.403,
+    "bad_values": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "all_ones": false,
+    "ok": false,
+    "note": "只要窗口内出现 0、NaN、Inf 或缺失采样即判监控失败；NaN/Inf 在 merge_by_ts 已跳过，不补 0"
+   },
+   "job": "lab5-jpa",
+   "job_mapping": "无需映射",
+   "result": "PASS"
+  },
+  {
+   "case": "附加 CPU 缺 idle 全链路失败",
+   "rc": 3,
+   "expect_rc": 3,
+   "missing_required": [
+    "host_b_cpu_pct",
+    "host_c_cpu_pct",
+    "app_cpu_cores"
+   ],
+   "db_up_check": {
+    "n_points": 120,
+    "min": 1.0,
+    "max": 1.0,
+    "first_ts": 1797165529.403,
+    "last_ts": 1797165648.403,
+    "bad_values": [],
+    "all_ones": true,
+    "ok": true,
+    "note": "只要窗口内出现 0、NaN、Inf 或缺失采样即判监控失败；NaN/Inf 在 merge_by_ts 已跳过，不补 0"
+   },
+   "job": "lab5-jpa",
+   "job_mapping": "无需映射",
+   "result": "PASS"
+  },
+  {
+   "case": "附加 guest 序列正确排除",
+   "rc": 0,
+   "expect_rc": 0,
+   "missing_required": [],
+   "db_up_check": {
+    "n_points": 120,
+    "min": 1.0,
+    "max": 1.0,
+    "first_ts": 1797165529.403,
+    "last_ts": 1797165648.403,
+    "bad_values": [],
+    "all_ones": true,
+    "ok": true,
+    "note": "只要窗口内出现 0、NaN、Inf 或缺失采样即判监控失败；NaN/Inf 在 merge_by_ts 已跳过，不补 0"
+   },
+   "job": "lab5-jpa",
+   "job_mapping": "无需映射",
+   "result": "PASS"
+  }
+ ]
+}

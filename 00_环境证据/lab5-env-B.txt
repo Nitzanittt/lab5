@@ -1,0 +1,11 @@
+hcss-ecs-66db
+OS=Ubuntu 22.04.5 LTS
+IP=172.31.9.91
+2
+Mem:            1771        1054         132           2         583         557
+server=29.10.2
+lab5-jpa-join	eclipse-temurin:17-jre	Up 25 minutes
+lab5-abold	eclipse-temurin:21-jre	Exited (143) About an hour ago
+lab5-ab21	eclipse-temurin:21-jre	Exited (143) 2 hours ago
+lab5-flux	eclipse-temurin:17-jre	Exited (143) 30 minutes ago
+lab5-jpa	eclipse-temurin:17-jre	Exited (143) 30 minutes ago

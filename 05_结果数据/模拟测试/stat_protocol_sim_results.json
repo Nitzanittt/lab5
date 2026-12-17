@@ -1,0 +1,153 @@
+{
+ "test": "统计协议模拟测试（vFinal 16.3）",
+ "note": "合成 JTL/日志仅用于脚本验证，不进入正式汇总、报告主表或正式归档；JTL 与日志哈希场景通过 recompute_final.py 的 req/ck 严格检查函数模拟",
+ "total": 11,
+ "passed": 11,
+ "rows": [
+  {
+   "case": "01 130/10/120 正式通过",
+   "command": [
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\01_130_10_120______jmeter.log",
+    "10",
+    "130",
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\01_130_10_120_____.stat.json"
+   ],
+   "rc": 0,
+   "expect_ok": true,
+   "result": "PASS",
+   "summary": "protocol_standard=True nonstandard=False total=130.0 ramp=10.0 steady=120.0 window=[1797165539403,1797165659403)",
+   "stdout_tail": "01_130_10_120_____.jtl       n=  12000  thr=  100.00  avg=   5.50  p95=   10  p99=   10  max=    10  err=0  protocol=standard"
+  },
+  {
+   "case": "02 140/20/120 正式失败",
+   "command": [
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\02_140_20_120______jmeter.log",
+    "20",
+    "140",
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\02_140_20_120_____.stat.json"
+   ],
+   "rc": 2,
+   "expect_ok": false,
+   "result": "PASS",
+   "summary": "",
+   "stdout_tail": "STAT-FAIL: 正式运行必须 total=130 ramp=10 steady=120；实测 total=140 ramp=20 steady=120。若确为冒烟，须 ALLOW_NONSTANDARD=1 且 run_id 以 smoke_ 开头"
+  },
+  {
+   "case": "03 130/20/110 正式失败",
+   "command": [
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\03_130_20_110______jmeter.log",
+    "20",
+    "130",
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\03_130_20_110_____.stat.json"
+   ],
+   "rc": 2,
+   "expect_ok": false,
+   "result": "PASS",
+   "summary": "",
+   "stdout_tail": "STAT-FAIL: 正式运行必须 total=130 ramp=10 steady=120；实测 total=130 ramp=20 steady=110。若确为冒烟，须 ALLOW_NONSTANDARD=1 且 run_id 以 smoke_ 开头"
+  },
+  {
+   "case": "04 40/10/30 无标记失败",
+   "command": [
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\04_40_10_30_______jmeter.log",
+    "10",
+    "40",
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\04_40_10_30______.stat.json"
+   ],
+   "rc": 2,
+   "expect_ok": false,
+   "result": "PASS",
+   "summary": "",
+   "stdout_tail": "STAT-FAIL: 正式运行必须 total=130 ramp=10 steady=120；实测 total=40 ramp=10 steady=30。若确为冒烟，须 ALLOW_NONSTANDARD=1 且 run_id 以 smoke_ 开头"
+  },
+  {
+   "case": "05 40/10/30 冒烟允许",
+   "command": [
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\05_40_10_30______jmeter.log",
+    "10",
+    "40",
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\05_40_10_30_____.stat.json"
+   ],
+   "rc": 0,
+   "expect_ok": true,
+   "result": "PASS",
+   "summary": "protocol_standard=False nonstandard=True total=40.0 ramp=10.0 steady=30.0 window=[1797165539403,1797165569403)",
+   "stdout_tail": "[SMOKE] 冒烟非标准：total=40 ramp=10 steady=30，结果不得进入正式汇总\n05_40_10_30_____.jtl         n=   3000  thr=  100.00  avg=   5.50  p95=   10  p99=   10  max=    10  err=0  protocol=NONSTANDARD(smoke)"
+  },
+  {
+   "case": "06 非标准放入正式 run_id 失败",
+   "command": [
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\06_________run_id____jmeter.log",
+    "10",
+    "40",
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\06_________run_id___.stat.json"
+   ],
+   "rc": 2,
+   "expect_ok": false,
+   "result": "PASS",
+   "summary": "",
+   "stdout_tail": "STAT-FAIL: 非标准参数只能用于冒烟（run_id 必须以 smoke_ 开头），当前 run_id='r20261213_2047'；正式 run_id 下出现非标准参数必须失败"
+  },
+  {
+   "case": "07 窗口起点与日志不符",
+   "command": [
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\07___________jmeter.log",
+    "10",
+    "130",
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\07__________.stat.json"
+   ],
+   "rc": 2,
+   "expect_ok": false,
+   "result": "PASS",
+   "summary": "",
+   "stdout_tail": "STAT-FAIL: 末样本 1797165659393 早于窗口终点 1797165664403（差 5.01 s）：窗口未被完整覆盖"
+  },
+  {
+   "case": "08 窗口终点与日志不符",
+   "command": [
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\08___________jmeter.log",
+    "10",
+    "130",
+    "C:\\Users\\薛慧欣\\AppData\\Local\\Temp\\lab5_stat_sim_dzlx7dgy\\08__________.stat.json"
+   ],
+   "rc": 2,
+   "expect_ok": false,
+   "result": "PASS",
+   "summary": "",
+   "stdout_tail": "STAT-FAIL: 首样本 1797165539403 晚于窗口起点 1797165534403：ramp 内没有采样，窗口不可信"
+  },
+  {
+   "case": "JTL 哈希不符",
+   "rc": 0,
+   "expect_ok": false,
+   "result": "PASS",
+   "summary": "严格检查捕获不一致：jtl_sha256_matches_meta：实际 '1111111111111111111111111111111111111111111111111111111111111111' ≠ 期望 '0000000000000000000000000000000000000000000000000000000000000000'",
+   "command": [
+    "recompute_final.py:req/ck"
+   ],
+   "stdout_tail": ""
+  },
+  {
+   "case": "JMeter 日志哈希不符",
+   "rc": 0,
+   "expect_ok": false,
+   "result": "PASS",
+   "summary": "严格检查捕获不一致：jmeter_log_sha256_matches_meta：实际 '1111111111111111111111111111111111111111111111111111111111111111' ≠ 期望 '0000000000000000000000000000000000000000000000000000000000000000'",
+   "command": [
+    "recompute_final.py:req/ck"
+   ],
+   "stdout_tail": ""
+  },
+  {
+   "case": "meta 字段缺失",
+   "rc": 0,
+   "expect_ok": false,
+   "result": "PASS",
+   "summary": "严格检查捕获不一致：meta 缺必需字段 steady_duration_s（不使用默认值掩盖）",
+   "command": [
+    "recompute_final.py:req/ck"
+   ],
+   "stdout_tail": ""
+  }
+ ]
+}

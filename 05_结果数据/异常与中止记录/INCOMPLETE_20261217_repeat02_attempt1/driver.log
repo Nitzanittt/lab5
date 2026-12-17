@@ -1,0 +1,24 @@
+run_id=r20261217_repeat02  tiers=[1 10 50 100 200]  versions=[jpa flux]  warmup=45s  2026-12-17T16:11:07+08:00
+[16:11:07] === jpa threads=1 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-jpa（本档新启动容器）
+[16:11:16] health OK
+[16:11:16] warmup 45s ...
+[16:12:04] measured 130s ...
+jpa_1.jtl                    n=  48372  thr=  403.10  avg=   2.44  p95=    3  p99=    4  max=    21  err=0
+OK   window=[1797495135739,1797495255739) 必需6项 缺失=无
+[16:14:17] done jpa/1 → /root/bench/results/r20261217_repeat02/jpa_1.jtl
+[16:14:17] === jpa threads=10 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-jpa（本档复用已运行容器）
+[16:14:18] health OK
+[16:14:18] warmup 45s ...
+[16:15:06] measured 130s ...
+jpa_10.jtl                   n= 183379  thr= 1528.16  avg=   6.51  p95=   10  p99=   15  max=    44  err=0
+OK   window=[1797495317730,1797495437730) 必需6项 缺失=无
+[16:17:20] done jpa/10 → /root/bench/results/r20261217_repeat02/jpa_10.jtl
+[16:17:20] === jpa threads=50 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=45s ===
+kex_exchange_identification: read: Connection reset by peer
+Connection reset by 172.31.9.91 port 22
+[TIER-FAIL] jpa/50: line 50: ssh -i "$KEY" -o BatchMode=yes -o StrictHostKeyChecking=yes root@"$B" "$@"
+[TIER-FAIL] jpa/50: line 69: sed 's/ *$//'
+[TIER-FAIL] jpa/50: line 69: RUNNING=$(ssh_b "docker ps --format '{{.Names}}'" | tr '\n' ' ' | sed 's/ *$//')
+=== FAILED at jpa/50，已中止（后续档位不再执行）===

@@ -1,0 +1,35 @@
+{
+ "jtl": "/root/bench/results/r20261213_2047/flux_200.jtl",
+ "jmeter_log": "/root/bench/results/r20261213_2047/flux_200_jmeter.log",
+ "jtl_sha256": "520c3f507c62a20447599e991654b0e1a18de7b16cdd8c7dab983dbd63e48829",
+ "jmeter_log_sha256": "3ed0aa22daf5f2c1fd3d0f144f74faab426b9c8ae07fcb55b37309dbd45718da",
+ "test_start_ms": 1797166805222,
+ "samples_total": 169522,
+ "samples_in_window": 156163,
+ "window": {
+  "start_ms": 1797166815222,
+  "end_ms": 1797166935222,
+  "total_duration_s": 130.0,
+  "ramp_up_s": 10.0,
+  "steady_duration_s": 120.0,
+  "first_sample_ms": 1797166805399,
+  "last_sample_ms": 1797166935715,
+  "last_sample_offset_s": 120.49,
+  "interval": "[start,end)；timeStamp 为样本 START 时间"
+ },
+ "throughput_rps": 1301.36,
+ "throughput_denominator_s": 120.0,
+ "avg_ms": 153.65,
+ "p50_ms": 152,
+ "p90_ms": 167,
+ "p95_ms": 172,
+ "p99_ms": 182,
+ "min_ms": 127,
+ "max_ms": 232,
+ "errors": 0,
+ "error_rate_pct": 0.0,
+ "response_codes": {
+  "200": 156163
+ },
+ "percentile_method": "nearest-rank：k=round(p/100*n+0.5)-1（与整改前同一算法，未换口径）"
+}

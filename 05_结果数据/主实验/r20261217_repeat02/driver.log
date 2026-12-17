@@ -1,0 +1,82 @@
+run_id=r20261217_repeat02  tiers=[1 10 50 100 200]  versions=[jpa flux]  warmup=45s  2026-12-17T16:21:53+08:00
+[16:21:53] === jpa threads=1 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-jpa（本档新启动容器）
+[16:22:02] health OK
+[16:22:02] warmup 45s ...
+[16:22:50] measured 130s ...
+jpa_1.jtl                    n=  48450  thr=  403.75  avg=   2.44  p95=    3  p99=    4  max=    20  err=0
+OK   window=[1797495781576,1797495901576) 必需6项 缺失=无
+[16:25:03] done jpa/1 → /root/bench/results/r20261217_repeat02/jpa_1.jtl
+[16:25:03] === jpa threads=10 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-jpa（本档复用已运行容器）
+[16:25:04] health OK
+[16:25:04] warmup 45s ...
+[16:25:52] measured 130s ...
+jpa_10.jtl                   n= 181948  thr= 1516.23  avg=   6.56  p95=   10  p99=   15  max=    38  err=0
+OK   window=[1797495963549,1797496083549) 必需6项 缺失=无
+[16:28:06] done jpa/10 → /root/bench/results/r20261217_repeat02/jpa_10.jtl
+[16:28:06] === jpa threads=50 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-jpa（本档复用已运行容器）
+[16:28:07] health OK
+[16:28:07] warmup 45s ...
+[16:28:54] measured 130s ...
+jpa_50.jtl                   n= 193800  thr= 1615.00  avg=  30.92  p95=   56  p99=   77  max=   223  err=0
+OK   window=[1797496146211,1797496266211) 必需6项 缺失=无
+[16:31:09] done jpa/50 → /root/bench/results/r20261217_repeat02/jpa_50.jtl
+[16:31:09] === jpa threads=100 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-jpa（本档复用已运行容器）
+[16:31:09] health OK
+[16:31:09] warmup 45s ...
+[16:31:57] measured 130s ...
+jpa_100.jtl                  n= 192690  thr= 1605.75  avg=  62.21  p95=  159  p99=  239  max=   656  err=0
+OK   window=[1797496329059,1797496449059) 必需6项 缺失=无
+[16:34:12] done jpa/100 → /root/bench/results/r20261217_repeat02/jpa_100.jtl
+[16:34:12] === jpa threads=200 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-jpa（本档复用已运行容器）
+[16:34:12] health OK
+[16:34:12] warmup 45s ...
+[16:35:00] measured 130s ...
+jpa_200.jtl                  n= 191086  thr= 1592.38  avg= 125.50  p95=  432  p99=  693  max=  1701  err=0
+OK   window=[1797496512112,1797496632112) 必需6项 缺失=无
+[16:37:15] done jpa/200 → /root/bench/results/r20261217_repeat02/jpa_200.jtl
+[16:37:15] === flux threads=1 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-flux（本档新启动容器）
+[16:37:23] health OK
+[16:37:23] warmup 45s ...
+[16:38:11] measured 130s ...
+flux_1.jtl                   n=  46494  thr=  387.45  avg=   2.54  p95=    3  p99=    4  max=    14  err=0
+OK   window=[1797496702733,1797496822733) 必需6项 缺失=无
+[16:40:24] done flux/1 → /root/bench/results/r20261217_repeat02/flux_1.jtl
+[16:40:24] === flux threads=10 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-flux（本档复用已运行容器）
+[16:40:25] health OK
+[16:40:25] warmup 45s ...
+[16:41:13] measured 130s ...
+flux_10.jtl                  n= 151582  thr= 1263.18  avg=   7.88  p95=   13  p99=   18  max=    40  err=0
+OK   window=[1797496884545,1797497004545) 必需6项 缺失=无
+[16:43:27] done flux/10 → /root/bench/results/r20261217_repeat02/flux_10.jtl
+[16:43:27] === flux threads=50 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-flux（本档复用已运行容器）
+[16:43:27] health OK
+[16:43:27] warmup 45s ...
+[16:44:15] measured 130s ...
+flux_50.jtl                  n= 155066  thr= 1292.22  avg=  38.65  p95=   55  p99=   63  max=   102  err=0
+OK   window=[1797497066982,1797497186982) 必需6项 缺失=无
+[16:46:29] done flux/50 → /root/bench/results/r20261217_repeat02/flux_50.jtl
+[16:46:29] === flux threads=100 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-flux（本档复用已运行容器）
+[16:46:30] health OK
+[16:46:30] warmup 45s ...
+[16:47:18] measured 130s ...
+flux_100.jtl                 n= 153967  thr= 1283.06  avg=  77.90  p95=   94  p99=  104  max=   158  err=0
+OK   window=[1797497249809,1797497369809) 必需6项 缺失=无
+[16:49:32] done flux/100 → /root/bench/results/r20261217_repeat02/flux_100.jtl
+[16:49:32] === flux threads=200 run=r20261217_repeat02 total=130s ramp=10s steady=120s warmup=45s ===
+运行中：lab5-flux（本档复用已运行容器）
+[16:49:33] health OK
+[16:49:33] warmup 45s ...
+[16:50:21] measured 130s ...
+flux_200.jtl                 n= 154410  thr= 1286.75  avg= 155.39  p95=  173  p99=  183  max=   219  err=0
+OK   window=[1797497433023,1797497553023) 必需6项 缺失=无
+[16:52:36] done flux/200 → /root/bench/results/r20261217_repeat02/flux_200.jtl
+=== all done: /root/bench/results/r20261217_repeat02 ===

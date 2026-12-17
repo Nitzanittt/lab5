@@ -1,0 +1,49 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: productdemo-webflux-r2dbc
+  r2dbc:
+    # 动态链接的数据库地址全部由环境变量注入，与 JPA 版本连接同一实例、同一库
+    url: r2dbc:mysql://${DB_HOST:mysql}:${DB_PORT:3306}/${DB_NAME:oomall_demo}?serverZoneId=Asia/Shanghai
+    username: ${DB_USERNAME:demouser}
+    password: ${DB_PASSWORD}
+    pool:
+      enabled: true
+      # 与 JPA 版本 Druid 的 initial-size / min-idle / max-active 一一对应
+      initial-size: 3
+      min-idle: 3
+      max-size: 30
+      max-idle-time: 30m
+  codec:
+    max-in-memory-size: 2MB
+  messages:
+    basename: i18n/messages
+    fallback-to-system-locale: false
+    encoding: UTF-8
+  jackson:
+    default-property-inclusion: non_null
+    time-zone: Asia/Shanghai
+  sql:
+    init:
+      # 表结构与数据由实验三原始 product.sql 建立，应用启动不得执行任何建表/初始化脚本
+      mode: never
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  charset:
+    console: UTF-8
+    file: UTF-8
+  level:
+    # 正式压测用 info，与 JPA 版本保持同一级别；诊断时用环境变量临时调 debug
+    cn.edu.xmu.javaee.productdemo: ${APP_LOG_LEVEL:info}
+    org.springframework.r2dbc: info

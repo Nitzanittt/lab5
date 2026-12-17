@@ -1,0 +1,29 @@
+{
+  "run_id": "r20261216_0043",
+  "version": "jpa",
+  "threads_target": 16000,
+  "tool": "asyncio sat client v1 (derived, not JMeter)",
+  "window": {
+    "start_ms": 1797352917088,
+    "end_ms": 1797353037088,
+    "steady_duration_s": 120.0
+  },
+  "samples_total": 426040,
+  "samples_in_window": 359164,
+  "throughput_rps": 1455.34,
+  "avg_ms": 5628.24,
+  "p50_ms": 5685,
+  "p95_ms": 6215,
+  "p99_ms": 6539,
+  "max_ms": 7880,
+  "errors": 184523,
+  "error_rate_pct": 51.38,
+  "response_codes": {
+    "200": 174641,
+    "CONNECT_FAIL": 184523
+  },
+  "first_sample_ms": 1797352887271,
+  "last_sample_ms": 1797353047870,
+  "health_polls": 35,
+  "health_non200": 29
+}

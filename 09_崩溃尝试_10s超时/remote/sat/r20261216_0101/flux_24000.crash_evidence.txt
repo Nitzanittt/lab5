@@ -1,0 +1,51 @@
+## finished_at=Wed Dec 16 01:11:49 2026 exit_codes=[0, 0, 0, 0] elapsed_s=641.8
+## health_after http_code=200 time_total=0.002
+## b_containers
+lab5-jpa-join | Exited (143) 2 days ago
+lab5-abold | Exited (143) 2 days ago
+lab5-ab21 | Exited (143) 2 days ago
+lab5-flux | Up 26 minutes
+lab5-jpa | Exited (143) 26 minutes ago
+## target_inspect
+Status=running OOMKilled=false ExitCode=0 RestartCount=0 StartedAt=2026-12-15T16:45:01.111939352Z FinishedAt=2026-12-15T14:59:40.483475997Z
+## b_free
+total        used        free      shared  buff/cache   available
+Mem:            1771        1212         166           2         391         389
+Swap:              0           0           0
+## b_dmesg_oom
+[Sun Dec 13 11:44:28 2026] G1 Refine#0 invoked oom-killer: gfp_mask=0x1100cca(GFP_HIGHUSER_MOVABLE), order=0, oom_score_adj=0
+[Sun Dec 13 11:44:28 2026]  oom_kill_process.cold+0xb/0x10
+[Sun Dec 13 11:44:28 2026] [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+[Sun Dec 13 11:44:28 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=docker-684107a221b43a250ffaee3edd88aec3e3c9a2cd8ba12ac4eed0877360620c78.scope,mems_allowed=0,global_oom,task_memcg=/system.slice/docker-684107a221b43a250ffaee3edd88aec3e3c9a2cd8ba12ac4eed0877360620c78.scope,task=java,pid=102561,uid=0
+[Sun Dec 13 11:44:28 2026] Out of memory: Killed process 102561 (java) total-vm:3172788kB, anon-rss:623784kB, file-rss:0kB, shmem-rss:0kB, UID:0 pgtables:1564kB oom_score_adj:0
+[Sun Dec 13 15:32:53 2026] docker invoked oom-killer: gfp_mask=0x1100cca(GFP_HIGHUSER_MOVABLE), order=0, oom_score_adj=0
+[Sun Dec 13 15:32:53 2026]  oom_kill_process.cold+0xb/0x10
+[Sun Dec 13 15:32:53 2026] [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+[Sun Dec 13 15:32:53 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=user.slice,mems_allowed=0,global_oom,task_memcg=/system.slice/docker-684107a221b43a250ffaee3edd88aec3e3c9a2cd8ba12ac4eed0877360620c78.scope,task=java,pid=140395,uid=0
+[Sun Dec 13 15:32:53 2026] Out of memory: Killed process 140395 (java) total-vm:3181816kB, anon-rss:670780kB, file-rss:0kB, shmem-rss:0kB, UID:0 pgtables:1652kB oom_score_adj:0
+## target_log_tail
+at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:361) ~[netty-codec-base-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:325) ~[netty-codec-base-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1526) ~[netty-handler-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1384) ~[netty-handler-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1435) ~[netty-handler-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:545) ~[netty-codec-base-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:484) ~[netty-codec-base-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:296) ~[netty-codec-base-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1471) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:960) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:804) ~[netty-transport-classes-epoll-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.handle(AbstractEpollChannel.java:487) ~[netty-transport-classes-epoll-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.channel.epoll.EpollIoHandler$DefaultEpollIoRegistration.handle(EpollIoHandler.java:349) ~[netty-transport-classes-epoll-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.channel.epoll.EpollIoHandler.processReady(EpollIoHandler.java:548) ~[netty-transport-classes-epoll-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:491) ~[netty-transport-classes-epoll-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:274) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:210) ~[netty-transport-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1214) ~[netty-common-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.2.19.Final.jar!/:4.2.19.Final]
+		at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.2.19.Final.jar!/:4.2.19.Final]
+		at java.base/java.lang.Thread.run(Unknown Source) ~[na:na]
+
+2026-12-16T01:11:47.173+08:00 ERROR 1 --- [productdemo-webflux-r2dbc] [tor-tcp-epoll-2] o.s.w.s.adapter.HttpWebHandlerAdapter    : [b7bbe716-1917729] Error [java.lang.UnsupportedOperationException] for HTTP GET "/products/2187", but ServerHttpResponse already committed (200 OK)

@@ -1,0 +1,142 @@
+{
+ "test": "Join 脚本模拟测试（vFinal 16.5）",
+ "note": "前 6 项由 run_join_sim.sh 在隔离临时目录用 stub docker/scp 真实执行 join_setup.sh 分支（不接触真实 Docker/服务器）；后 5 项为调用链静态断言。两者都不等同 B 机部署实测。",
+ "total": 11,
+ "passed": 11,
+ "rows": [
+  {
+   "case": "01 Join 容器不存在：先检查再创建",
+   "kind": "脚本真实执行（stub docker 注入，shell 通道驱动）",
+   "rc": 0,
+   "expect_ok": true,
+   "result": "PASS",
+   "output": "05_结果数据/模拟测试/join_setup_scenario_01.txt",
+   "docker_calls": [
+    "info",
+    "version --format {{.Server.Version}}",
+    "ps -a --format {{.Names}} {{.State}}",
+    "create --name lab5-jpa-join --restart=no -e TZ=Asia/Shanghai -e DB_HOST=172.31.6.225 -e DB_PORT=3306 -e DB_NAME=oomall_demo -e DB_USERNAME=demouser -e DB_PASSWORD=sim-placeholder-not-a-real-password -e SERVER_PORT=8080 -e PRODUCTDEMOJPA_JPA=jpa -p 8081:8080 -v C:/Users/薛慧欣/AppData/Local/Temp/tmp.R870KQg4YZ/deploy/jpa.jar:/app.jar:ro eclipse-temurin:17-jre java -Xms512m -Xmx512m -XX:+UseG1GC -Duser.timezone=Asia/Shanghai -Dfile.encoding=UTF-8 -jar /app.jar",
+    "ps -a --format {{.Names}} {{.State}}"
+   ]
+  },
+  {
+   "case": "02 Join 容器正在运行：不得强制删除",
+   "kind": "脚本真实执行（stub docker 注入，shell 通道驱动）",
+   "rc": 1,
+   "expect_ok": false,
+   "result": "PASS",
+   "output": "05_结果数据/模拟测试/join_setup_scenario_02.txt",
+   "docker_calls": [
+    "info",
+    "version --format {{.Server.Version}}",
+    "ps -a --format {{.Names}} {{.State}}"
+   ]
+  },
+  {
+   "case": "03 Join 容器已停止且身份符合：核验后重建",
+   "kind": "脚本真实执行（stub docker 注入，shell 通道驱动）",
+   "rc": 0,
+   "expect_ok": true,
+   "result": "PASS",
+   "output": "05_结果数据/模拟测试/join_setup_scenario_03.txt",
+   "docker_calls": [
+    "info",
+    "version --format {{.Server.Version}}",
+    "ps -a --format {{.Names}} {{.State}}",
+    "inspect lab5-jpa-join --format {{.Config.Image}}",
+    "inspect lab5-jpa-join --format {{range .Mounts}}{{.Source}} -> {{.Destination}} {{.Mode}}{{println}}{{end}}",
+    "inspect lab5-jpa-join --format {{range $p, $b := .HostConfig.PortBindings}}{{$p}}={{(index $b 0).HostPort}}{{println}}{{end}}",
+    "inspect lab5-jpa-join --format {{range .Config.Env}}{{println .}}{{end}}",
+    "rm lab5-jpa-join",
+    "create --name lab5-jpa-join --restart=no -e TZ=Asia/Shanghai -e DB_HOST=172.31.6.225 -e DB_PORT=3306 -e DB_NAME=oomall_demo -e DB_USERNAME=demouser -e DB_PASSWORD=sim-placeholder-not-a-real-password -e SERVER_PORT=8080 -e PRODUCTDEMOJPA_JPA=jpa -p 8081:8080 -v C:/Users/薛慧欣/AppData/Local/Temp/tmp.R870KQg4YZ/deploy/jpa.jar:/app.jar:ro eclipse-temurin:17-jre java -Xms512m -Xmx512m -XX:+UseG1GC -Duser.timezone=Asia/Shanghai -Dfile.encoding=UTF-8 -jar /app.jar",
+    "ps -a --format {{.Names}} {{.State}}"
+   ]
+  },
+  {
+   "case": "04 已停止但镜像/身份不符：中止不删除",
+   "kind": "脚本真实执行（stub docker 注入，shell 通道驱动）",
+   "rc": 1,
+   "expect_ok": false,
+   "result": "PASS",
+   "output": "05_结果数据/模拟测试/join_setup_scenario_04.txt"
+  },
+  {
+   "case": "05 JAR 缺失或为空：失败",
+   "kind": "脚本真实执行（stub docker 注入，shell 通道驱动）",
+   "rc": 1,
+   "expect_ok": false,
+   "result": "PASS",
+   "output": "05_结果数据/模拟测试/join_setup_scenario_05.txt",
+   "docker_calls": [
+    "info",
+    "version --format {{.Server.Version}}",
+    "scp -O -i /root/.ssh/id_ed25519 -o BatchMode=yes -o StrictHostKeyChecking=yes root@172.31.6.101:/root/dist/jpa.jar C:/Users/薛慧欣/AppData/Local/Temp/tmp.R870KQg4YZ/deploy/jpa.jar"
+   ]
+  },
+  {
+   "case": "06 创建后不自动启动",
+   "kind": "脚本真实执行（stub docker 注入，shell 通道驱动）",
+   "rc": 0,
+   "expect_ok": true,
+   "result": "PASS",
+   "output": "05_结果数据/模拟测试/join_setup_scenario_06.txt",
+   "docker_calls": [
+    "info",
+    "version --format {{.Server.Version}}",
+    "ps -a --format {{.Names}} {{.State}}",
+    "create --name lab5-jpa-join --restart=no -e TZ=Asia/Shanghai -e DB_HOST=172.31.6.225 -e DB_PORT=3306 -e DB_NAME=oomall_demo -e DB_USERNAME=demouser -e DB_PASSWORD=sim-placeholder-not-a-real-password -e SERVER_PORT=8080 -e PRODUCTDEMOJPA_JPA=jpa -p 8081:8080 -v C:/Users/薛慧欣/AppData/Local/Temp/tmp.R870KQg4YZ/deploy/jpa.jar:/app.jar:ro eclipse-temurin:17-jre java -Xms512m -Xmx512m -XX:+UseG1GC -Duser.timezone=Asia/Shanghai -Dfile.encoding=UTF-8 -jar /app.jar",
+    "ps -a --format {{.Names}} {{.State}}"
+   ]
+  },
+  {
+   "case": "07 Join 正式运行只允许 Join 容器运行",
+   "kind": "调用链静态断言",
+   "rc": 0,
+   "expect_ok": true,
+   "result": "PASS",
+   "path": "deploy/bench/run_one.sh",
+   "note": "run_one.sh 启动前后各检查一次运行中实验应用",
+   "missing": []
+  },
+  {
+   "case": "08 主 JPA / Flux / Join 同时运行必须失败",
+   "kind": "调用链静态断言",
+   "rc": 0,
+   "expect_ok": true,
+   "result": "PASS",
+   "path": "deploy/tools/verify_all.py",
+   "note": "verify_all.py check_B 三容器同一时刻最多一个",
+   "missing": []
+  },
+  {
+   "case": "09 Join Prometheus job 复用 lab5-jpa，不新增第 8 个 target",
+   "kind": "调用链静态断言",
+   "rc": 0,
+   "expect_ok": true,
+   "result": "PASS",
+   "path": "deploy/bench/run_one.sh",
+   "note": "配合 00_环境证据/prometheus.yml 仅 7 个 target",
+   "missing": []
+  },
+  {
+   "case": "10 Join meta 标记 mode=join、独立 run_id 目录",
+   "kind": "调用链静态断言",
+   "rc": 0,
+   "expect_ok": true,
+   "result": "PASS",
+   "path": "deploy/bench/run_one.sh",
+   "note": "driver_join.sh 使用独立 RID 目录",
+   "missing": []
+  },
+  {
+   "case": "11 Join 五档顺序执行、失败即中止",
+   "kind": "调用链静态断言",
+   "rc": 0,
+   "expect_ok": true,
+   "result": "PASS",
+   "path": "deploy/bench/driver_join.sh",
+   "note": "五档 1 10 50 100 200，预热 45 s，130/10/120",
+   "missing": []
+  }
+ ]
+}

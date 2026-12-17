@@ -1,0 +1,131 @@
+{
+ "all_identical": true,
+ "cases": [
+  {
+   "case": "platform-any",
+   "jpa": {
+    "code": "200",
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 1541,
+    "sha256": "d1cf430c1338990d"
+   },
+   "flux": {
+    "code": "200",
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 1541,
+    "sha256": "d1cf430c1338990d"
+   },
+   "identical": true
+  },
+  {
+   "case": "own-shop",
+   "jpa": {
+    "code": "200",
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 1541,
+    "sha256": "d1cf430c1338990d"
+   },
+   "flux": {
+    "code": "200",
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 1541,
+    "sha256": "d1cf430c1338990d"
+   },
+   "identical": true
+  },
+  {
+   "case": "cross-shop",
+   "jpa": {
+    "code": "403",
+    "errno": 17,
+    "errmsg": "Resource exceeds the permitted shop scope",
+    "bytes": 65,
+    "sha256": "7d0d5af0db39b45e"
+   },
+   "flux": {
+    "code": "403",
+    "errno": 17,
+    "errmsg": "Resource exceeds the permitted shop scope",
+    "bytes": 65,
+    "sha256": "7d0d5af0db39b45e"
+   },
+   "identical": true
+  },
+  {
+   "case": "not-found",
+   "jpa": {
+    "code": "404",
+    "errno": 4,
+    "errmsg": "Resource does not exist",
+    "bytes": 46,
+    "sha256": "caf576dfb6a7551f"
+   },
+   "flux": {
+    "code": "404",
+    "errno": 4,
+    "errmsg": "Resource does not exist",
+    "bytes": 46,
+    "sha256": "caf576dfb6a7551f"
+   },
+   "identical": true
+  },
+  {
+   "case": "no-relations",
+   "jpa": {
+    "code": "200",
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 241,
+    "sha256": "fce4b613dc1811c2"
+   },
+   "flux": {
+    "code": "200",
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 241,
+    "sha256": "fce4b613dc1811c2"
+   },
+   "identical": true
+  },
+  {
+   "case": "bad-id",
+   "jpa": {
+    "code": "400",
+    "errno": 10,
+    "errmsg": "Required parameter is missing",
+    "bytes": 53,
+    "sha256": "e802df80b8fd58c4"
+   },
+   "flux": {
+    "code": "400",
+    "errno": 10,
+    "errmsg": "Required parameter is missing",
+    "bytes": 53,
+    "sha256": "e802df80b8fd58c4"
+   },
+   "identical": true
+  },
+  {
+   "case": "no-auth",
+   "jpa": {
+    "code": "401",
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c"
+   },
+   "flux": {
+    "code": "401",
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c"
+   },
+   "identical": true
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+threads,jpa_thr_mean,flux_thr_mean,thr_diff_mean_rps,thr_ratio_pct,paired_round_thr_ratio_pct,jpa_p99_median,flux_p99_median,p99_lower_version_per_round,jpa_cv_pct,flux_cv_pct,jpa_err_round_mean_pct,flux_err_round_mean_pct,jpa_err_pooled_pct,flux_err_pooled_pct
+1,404.99,388.31,16.68,4.3,"[4.52, 4.21, 4.15]",4,4,"['tie', 'tie', 'tie']",0.97,0.77,0.0,0.0,0.0,0.0
+10,1501.95,1266.42,235.53,18.6,"[20.04, 20.03, 15.75]",15,18,"['jpa', 'jpa', 'jpa']",1.56,0.53,0.0,0.0,0.0,0.0
+50,1620.16,1309.7,310.46,23.7,"[24.6, 24.98, 21.55]",80,63,"['flux', 'flux', 'flux']",1.48,1.17,0.0,0.0,0.0,0.0
+100,1608.96,1299.94,309.02,23.77,"[21.87, 25.15, 24.35]",243,103,"['flux', 'flux', 'flux']",0.34,1.72,0.0,0.0,0.0,0.0
+200,1588.75,1294.74,294.01,22.71,"[23.32, 23.75, 21.06]",715,182,"['flux', 'flux', 'flux']",1.14,0.57,0.0,0.0,0.0,0.0

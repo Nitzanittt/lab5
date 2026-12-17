@@ -1,0 +1,51 @@
+## finished_at=Wed Dec 16 00:44:09 2026 exit_codes=[0, 0, 0, 0] elapsed_s=160.8
+## health_after http_code=200 time_total=0.002
+## b_containers
+lab5-jpa-join | Exited (143) 2 days ago
+lab5-abold | Exited (143) 2 days ago
+lab5-ab21 | Exited (143) 2 days ago
+lab5-flux | Exited (143) 2 hours ago
+lab5-jpa | Up 2 hours
+## target_inspect
+Status=running OOMKilled=false ExitCode=0 RestartCount=0 StartedAt=2026-12-15T14:59:41.145256164Z FinishedAt=2026-12-15T13:33:24.551842318Z
+## b_free
+total        used        free      shared  buff/cache   available
+Mem:            1771        1306         110           2         354         295
+Swap:              0           0           0
+## b_dmesg_oom
+[Sun Dec 13 11:44:28 2026] G1 Refine#0 invoked oom-killer: gfp_mask=0x1100cca(GFP_HIGHUSER_MOVABLE), order=0, oom_score_adj=0
+[Sun Dec 13 11:44:28 2026]  oom_kill_process.cold+0xb/0x10
+[Sun Dec 13 11:44:28 2026] [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+[Sun Dec 13 11:44:28 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=docker-684107a221b43a250ffaee3edd88aec3e3c9a2cd8ba12ac4eed0877360620c78.scope,mems_allowed=0,global_oom,task_memcg=/system.slice/docker-684107a221b43a250ffaee3edd88aec3e3c9a2cd8ba12ac4eed0877360620c78.scope,task=java,pid=102561,uid=0
+[Sun Dec 13 11:44:28 2026] Out of memory: Killed process 102561 (java) total-vm:3172788kB, anon-rss:623784kB, file-rss:0kB, shmem-rss:0kB, UID:0 pgtables:1564kB oom_score_adj:0
+[Sun Dec 13 15:32:53 2026] docker invoked oom-killer: gfp_mask=0x1100cca(GFP_HIGHUSER_MOVABLE), order=0, oom_score_adj=0
+[Sun Dec 13 15:32:53 2026]  oom_kill_process.cold+0xb/0x10
+[Sun Dec 13 15:32:53 2026] [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+[Sun Dec 13 15:32:53 2026] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=user.slice,mems_allowed=0,global_oom,task_memcg=/system.slice/docker-684107a221b43a250ffaee3edd88aec3e3c9a2cd8ba12ac4eed0877360620c78.scope,task=java,pid=140395,uid=0
+[Sun Dec 13 15:32:53 2026] Out of memory: Killed process 140395 (java) total-vm:3181816kB, anon-rss:670780kB, file-rss:0kB, shmem-rss:0kB, UID:0 pgtables:1652kB oom_score_adj:0
+## target_log_tail
+22:59:42,422 |-WARN in ch.qos.logback.core.model.processor.AppenderModelHandler - Appender named [DruidFILE] not referenced. Skipping further processing.
+22:59:42,423 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to ERROR
+22:59:42,424 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [STDOUT] to Logger[ROOT]
+22:59:42,424 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [FILE] to Logger[ROOT]
+22:59:42,424 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@7e9131d5 - End of configuration.
+22:59:42,425 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@2e1d27ba - Registering current configuration as safe fallback point
+22:59:42,425 |-INFO in ch.qos.logback.classic.util.ContextInitializer@5f683daf - ch.qos.logback.classic.util.DefaultJoranConfigurator.configure() call lasted 301 milliseconds. ExecutionStatus=DO_NOT_INVOKE_NEXT_IF_ANY
+
+22:59:43,026 |-WARN in ch.qos.logback.core.rolling.RollingFileAppender[FILE] - A triggering policy of type TimeBasedRollingPolicy was already set.
+22:59:43,026 |-WARN in ch.qos.logback.core.rolling.RollingFileAppender[FILE] - Note that TimeBasedRollingPolicy doubles as a RollingPolicy
+22:59:43,026 |-WARN in ch.qos.logback.core.rolling.RollingFileAppender[FILE] - See also https://logback.qos.ch/codes.html#rfa_reset_rp_or_tp
+22:59:43,027 |-WARN in ch.qos.logback.core.model.processor.AppenderModelHandler - Appender named [DruidFILE] not referenced. Skipping further processing.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.2)
+
+2026-12-15 22:59:43.224 [main] [] INFO  c.e.x.j.productdemojpa.ProductDemoJpaApplication - Starting ProductDemoJpaApplication v0.0.1-SNAPSHOT using Java 17.0.21.1 with PID 1 (/app.jar started by root in /)
+2026-12-15 22:59:43.237 [main] [] INFO  c.e.x.j.productdemojpa.ProductDemoJpaApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-15 22:59:49.202 [main] [] INFO  c.e.x.j.productdemojpa.ProductDemoJpaApplication - Started ProductDemoJpaApplication in 6.638 seconds (process running for 7.816)

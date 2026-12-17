@@ -1,0 +1,25 @@
+{
+ "jtl": "/root/bench/results/r_join_1719/jpa_1.jtl",
+ "samples_total": 64931,
+ "samples_in_window": 61684,
+ "window": {
+  "start_ms": 1797154430816,
+  "end_ms": 1797154560816,
+  "planned_s": 130.0,
+  "observed_s": 119.88,
+  "excluded_ramp_s": 10.0
+ },
+ "throughput_rps": 474.49,
+ "avg_ms": 1.89,
+ "p50_ms": 2,
+ "p90_ms": 2,
+ "p95_ms": 2,
+ "p99_ms": 3,
+ "min_ms": 1,
+ "max_ms": 31,
+ "errors": 0,
+ "error_rate_pct": 0.0,
+ "response_codes": {
+  "200": 61684
+ }
+}

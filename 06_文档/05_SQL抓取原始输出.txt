@@ -1,0 +1,33 @@
+实验五 SQL 抓取原始输出（MySQL general_log，TABLE 输出）
+============================================================
+抓取时间：2026-12-11 00:39—00:41（北京时间），单条 GET /products/1550，Authorization: {"id":2,"name":"admin2","departId":0}
+说明：general_log 同时记录了 mysqld_exporter 的采集语句（SHOW GLOBAL STATUS、information_schema 等），
+下文已剔除这些与业务无关的行；其余内容为原样输出，未做改写。
+
+########## jpa-separate   HTTP: ":"Success","errno":0}
+HTTP200
+SET autocommit=0
+select pp1_0.id,pp1_0.barcode,pp1_0.category_id,pp1_0.commission_ratio,pp1_0.creator,pp1_0.free_threshold,pp1_0.gmt_create,pp1_0.gmt_modified,pp1_0.modifier,pp1_0.name,pp1_0.origin_place,pp1_0.original_price,pp1_0.shop_id,pp1_0.shop_logistic_id,pp1_0.status,pp1_0.template_id,pp1_0.unit,pp1_0.weight from goods_product pp1_0 where pp1_0.id=1550
+select osp1_0.id,osp1_0.begin_time,osp1_0.creator,osp1_0.end_time,osp1_0.gmt_create,osp1_0.gmt_modified,osp1_0.invalid,osp1_0.max_quantity,osp1_0.modifier,osp1_0.price,osp1_0.product_id,osp1_0.quantity,osp1_0.shop_id,osp1_0.type from goods_onsale osp1_0 where osp1_0.product_id=1550 and osp1_0.begin_time<'2026-12-11 00:39:56.991987' and osp1_0.end_time>'2026-12-11 00:39:56.991987' order by osp1_0.end_time desc limit 100
+select gp1_0.id,gp1_0.creator,gp1_0.gmt_create,gp1_0.gmt_modified,gp1_0.modifier,gp1_0.product_id,gp1_0.relate_product_id from goods_goods gp1_0 where gp1_0.product_id=1550
+select pp1_0.id,pp1_0.barcode,pp1_0.category_id,pp1_0.commission_ratio,pp1_0.creator,pp1_0.free_threshold,pp1_0.gmt_create,pp1_0.gmt_modified,pp1_0.modifier,pp1_0.name,pp1_0.origin_place,pp1_0.original_price,pp1_0.shop_id,pp1_0.shop_logistic_id,pp1_0.status,pp1_0.template_id,pp1_0.unit,pp1_0.weight from goods_product pp1_0 where pp1_0.id in (4971,4315,3671,3535,3056,2929,2439,2358,2079)
+COMMIT
+SET autocommit=1
+
+########## flux   HTTP: ":"Success","errno":0}
+HTTP200
+START TRANSACTION READ ONLY
+SELECT `goods_product`.* FROM `goods_product` WHERE `goods_product`.`id` = 1550 LIMIT 2
+SELECT * FROM goods_onsale WHERE product_id = 1550   AND begin_time <= '2026-12-11 00:40:13.260937'   AND end_time > '2026-12-11 00:40:13.260937' ORDER BY end_time DESC LIMIT 100
+SELECT `goods_goods`.`id`, `goods_goods`.`product_id`, `goods_goods`.`relate_product_id`, `goods_goods`.`creator`, `goods_goods`.`gmt_create`, `goods_goods`.`modifier`, `goods_goods`.`gmt_modified` FROM `goods_goods` WHERE `goods_goods`.`product_id` = 1550 ORDER BY `goods_goods`.`id` ASC
+SELECT * FROM goods_product WHERE id IN (4971, 4315, 3671, 3535, 3056, 2929, 2439, 2358, 2079) ORDER BY id
+COMMIT
+
+########## jpa-jpa   HTTP: ":"Success","errno":0}
+HTTP200
+SET autocommit=0
+select jpp1_0.id,jpp1_0.barcode,jpp1_0.commission_ratio,jpp1_0.creator,jpp1_0.free_threshold,jpp1_0.gmt_create,jpp1_0.gmt_modified,jpp1_0.modifier,jpp1_0.name,jpp1_0.origin_place,jpp1_0.original_price,jpp1_0.shop_id,jpp1_0.status,jpp1_0.unit,jpp1_0.weight from goods_product jpp1_0 where jpp1_0.id=1550
+select osl1_0.product_id,osl1_0.id,osl1_0.begin_time,osl1_0.creator,osl1_0.end_time,osl1_0.gmt_create,osl1_0.gmt_modified,osl1_0.invalid,osl1_0.max_quantity,osl1_0.modifier,osl1_0.price,osl1_0.quantity,osl1_0.shop_id,osl1_0.type from goods_onsale osl1_0 where osl1_0.product_id=1550
+select op1_0.product_id,op1_1.id,op1_1.barcode,op1_1.category_id,op1_1.commission_ratio,op1_1.creator,op1_1.free_threshold,op1_1.gmt_create,op1_1.gmt_modified,op1_1.modifier,op1_1.name,op1_1.origin_place,op1_1.original_price,op1_1.shop_id,op1_1.shop_logistic_id,op1_1.status,op1_1.template_id,op1_1.unit,op1_1.weight from goods_goods op1_0 join goods_product op1_1 on op1_1.id=op1_0.relate_product_id where op1_0.product_id=1550
+COMMIT
+SET autocommit=1

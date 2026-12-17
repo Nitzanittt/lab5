@@ -1,0 +1,1532 @@
+{
+ "generated_at": "2026-12-17T17:47:02+0800",
+ "rounds": [
+  "r20261217_repeat02",
+  "r20261217_repeat03"
+ ],
+ "total": 20,
+ "inconsistent": 0,
+ "policy": "与 recompute_final.py 同口径：窗口 [window_start_ms, window_end_ms)，throughput=samples/120，nearest-rank 分位；meta 字段缺失即失败",
+ "rows": [
+  {
+   "run_id": "r20261217_repeat02",
+   "version": "jpa",
+   "threads": 1,
+   "case": "r20261217_repeat02/jpa/1",
+   "jtl_sha256": "b68693e10b27480dad0309a50f737321fdf816458b491f7ec25ba0bb42d00f8c",
+   "jmeter_log_sha256": "74e8ebb77f7a8e03b1af65c9fb44a65bd3ab48a013b0ae4a4cb9486732d21439",
+   "meta_sha256": "5df920cf1c75f31c358ff50be141f0a9607df247c48d01376186221156cb17f0",
+   "jmeter_running_test_ms": 1797495771576,
+   "recomputed": {
+    "samples": 48450,
+    "throughput": 403.75,
+    "avg_ms": 2.44,
+    "p50_ms": 2,
+    "p90_ms": 3,
+    "p95_ms": 3,
+    "p99_ms": 4,
+    "max_ms": 20,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 48450,
+     "stat_json": 48450,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 403.75,
+     "stat_json": 403.75,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 2.44,
+     "stat_json": 2.44,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 2,
+     "stat_json": 2,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 4,
+     "stat_json": 4,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 20,
+     "stat_json": 20,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat02",
+   "version": "jpa",
+   "threads": 10,
+   "case": "r20261217_repeat02/jpa/10",
+   "jtl_sha256": "d7e501dfc4a02f2fe572990a63ad58ff5512f1219d1422ebb7e31f5032e4ff49",
+   "jmeter_log_sha256": "a61fb7f097ea0228cb0d59f7676416cc77780468af89938adacce9b5727911a8",
+   "meta_sha256": "2046b5c6c4b9527f93b8f69344130e4c8882a3e4a2ca10fcab7a83a127c678b0",
+   "jmeter_running_test_ms": 1797495953549,
+   "recomputed": {
+    "samples": 181948,
+    "throughput": 1516.23,
+    "avg_ms": 6.56,
+    "p50_ms": 6,
+    "p90_ms": 9,
+    "p95_ms": 10,
+    "p99_ms": 15,
+    "max_ms": 38,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 181948,
+     "stat_json": 181948,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1516.23,
+     "stat_json": 1516.23,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 6.56,
+     "stat_json": 6.56,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 6,
+     "stat_json": 6,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 9,
+     "stat_json": 9,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 10,
+     "stat_json": 10,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 15,
+     "stat_json": 15,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 38,
+     "stat_json": 38,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat02",
+   "version": "jpa",
+   "threads": 50,
+   "case": "r20261217_repeat02/jpa/50",
+   "jtl_sha256": "6e31fa8f73ccf7402a15f3740cb54510f1d38c7e40f964bef3a92e7d129128aa",
+   "jmeter_log_sha256": "837136481f9425ebf0dfb34f61f587031c4e066d6d8b29393299ba752b0f5998",
+   "meta_sha256": "b5f0eba083783a625638afdf7217fc22877b5e1a67b06b3d09435cc764838b68",
+   "jmeter_running_test_ms": 1797496136211,
+   "recomputed": {
+    "samples": 193800,
+    "throughput": 1615.0,
+    "avg_ms": 30.92,
+    "p50_ms": 30,
+    "p90_ms": 47,
+    "p95_ms": 56,
+    "p99_ms": 77,
+    "max_ms": 223,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 193800,
+     "stat_json": 193800,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1615.0,
+     "stat_json": 1615.0,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 30.92,
+     "stat_json": 30.92,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 30,
+     "stat_json": 30,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 47,
+     "stat_json": 47,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 56,
+     "stat_json": 56,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 77,
+     "stat_json": 77,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 223,
+     "stat_json": 223,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat02",
+   "version": "jpa",
+   "threads": 100,
+   "case": "r20261217_repeat02/jpa/100",
+   "jtl_sha256": "189775bcea5e2c9290c6bca69f5f7f347fde2cf6f2b4ba46336e0a91b9f8b7f0",
+   "jmeter_log_sha256": "5dd82181ec21b23528cb748753bb793214b479ed14447973fed2b7ad1a0a3bdd",
+   "meta_sha256": "2db3c4c5fedd972457c58db4b6080f2a71169a188f42307a242b55201dcec3ad",
+   "jmeter_running_test_ms": 1797496319059,
+   "recomputed": {
+    "samples": 192690,
+    "throughput": 1605.75,
+    "avg_ms": 62.21,
+    "p50_ms": 50,
+    "p90_ms": 126,
+    "p95_ms": 159,
+    "p99_ms": 239,
+    "max_ms": 656,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 192690,
+     "stat_json": 192690,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1605.75,
+     "stat_json": 1605.75,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 62.21,
+     "stat_json": 62.21,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 50,
+     "stat_json": 50,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 126,
+     "stat_json": 126,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 159,
+     "stat_json": 159,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 239,
+     "stat_json": 239,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 656,
+     "stat_json": 656,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat02",
+   "version": "jpa",
+   "threads": 200,
+   "case": "r20261217_repeat02/jpa/200",
+   "jtl_sha256": "895a1928bcff240b9f03d57a68e6b00cef5cd81154320106c6403fe6b5da4165",
+   "jmeter_log_sha256": "f08b2600d39d80b876b43cb8b7dc26d7975b4d43df1e89653d1fad20b539adf8",
+   "meta_sha256": "179ea120f835c64e6d3e4140a70caff0e15e57d90e7b1797eadc19a8956e7e5a",
+   "jmeter_running_test_ms": 1797496502112,
+   "recomputed": {
+    "samples": 191086,
+    "throughput": 1592.38,
+    "avg_ms": 125.5,
+    "p50_ms": 62,
+    "p90_ms": 317,
+    "p95_ms": 432,
+    "p99_ms": 693,
+    "max_ms": 1701,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 191086,
+     "stat_json": 191086,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1592.38,
+     "stat_json": 1592.38,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 125.5,
+     "stat_json": 125.5,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 62,
+     "stat_json": 62,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 317,
+     "stat_json": 317,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 432,
+     "stat_json": 432,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 693,
+     "stat_json": 693,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 1701,
+     "stat_json": 1701,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat02",
+   "version": "flux",
+   "threads": 1,
+   "case": "r20261217_repeat02/flux/1",
+   "jtl_sha256": "b28faa9b9cb55cf645c699003f193e79ad4601826fa85273ed72ffc56b743341",
+   "jmeter_log_sha256": "8340d90ed8767f425857233a9e4f5043ad30d08afc2971d2ff009603e94867f1",
+   "meta_sha256": "5a90fa2266167ac0e247b30cfd13fc0b40c65a55d01de1b26ff5234b9cf503f4",
+   "jmeter_running_test_ms": 1797496692733,
+   "recomputed": {
+    "samples": 46494,
+    "throughput": 387.45,
+    "avg_ms": 2.54,
+    "p50_ms": 3,
+    "p90_ms": 3,
+    "p95_ms": 3,
+    "p99_ms": 4,
+    "max_ms": 14,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 46494,
+     "stat_json": 46494,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 387.45,
+     "stat_json": 387.45,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 2.54,
+     "stat_json": 2.54,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 4,
+     "stat_json": 4,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 14,
+     "stat_json": 14,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat02",
+   "version": "flux",
+   "threads": 10,
+   "case": "r20261217_repeat02/flux/10",
+   "jtl_sha256": "97523d31e14e861386782bad1af9984e0f71732cdae56367730cd7b50164ce83",
+   "jmeter_log_sha256": "dbdf88ed1b8dfc60747a6c7359bbd27720f0e95d9a793cbcf257d3d835ffc931",
+   "meta_sha256": "ed2fe83eac8f9723df15a12426a8ec885074ac14130d84ebaa346da645e7ab5d",
+   "jmeter_running_test_ms": 1797496874545,
+   "recomputed": {
+    "samples": 151582,
+    "throughput": 1263.18,
+    "avg_ms": 7.88,
+    "p50_ms": 7,
+    "p90_ms": 11,
+    "p95_ms": 13,
+    "p99_ms": 18,
+    "max_ms": 40,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 151582,
+     "stat_json": 151582,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1263.18,
+     "stat_json": 1263.18,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 7.88,
+     "stat_json": 7.88,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 7,
+     "stat_json": 7,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 11,
+     "stat_json": 11,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 13,
+     "stat_json": 13,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 18,
+     "stat_json": 18,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 40,
+     "stat_json": 40,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat02",
+   "version": "flux",
+   "threads": 50,
+   "case": "r20261217_repeat02/flux/50",
+   "jtl_sha256": "ede5a27c9eb49c9a2414e8875044f342779046f3c8235161c798d4ee77e94ca2",
+   "jmeter_log_sha256": "f661b00f9792b7cf80bc90b168f460cbf0b195728f59e3683c1299b9acd5b0dc",
+   "meta_sha256": "94507b37468c4fb79fffd753bdc51b638363996d76b9c33d7f7f6a1d3ad9af96",
+   "jmeter_running_test_ms": 1797497056982,
+   "recomputed": {
+    "samples": 155066,
+    "throughput": 1292.22,
+    "avg_ms": 38.65,
+    "p50_ms": 37,
+    "p90_ms": 50,
+    "p95_ms": 55,
+    "p99_ms": 63,
+    "max_ms": 102,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 155066,
+     "stat_json": 155066,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1292.22,
+     "stat_json": 1292.22,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 38.65,
+     "stat_json": 38.65,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 37,
+     "stat_json": 37,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 50,
+     "stat_json": 50,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 55,
+     "stat_json": 55,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 63,
+     "stat_json": 63,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 102,
+     "stat_json": 102,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat02",
+   "version": "flux",
+   "threads": 100,
+   "case": "r20261217_repeat02/flux/100",
+   "jtl_sha256": "04cd9f9a8efdab801b23ae690817a5356a1c6bfe2cf1a99651ed1e1c95a9816f",
+   "jmeter_log_sha256": "f6a0d866fa740bb60bbb6da46857a95e614a372f62e0dba385bdde03d18defd5",
+   "meta_sha256": "ba6f9c51e294ed2cc70fc22d7b84fddc5b5ca34ac3ae8d1bdaa6ae66d03980bf",
+   "jmeter_running_test_ms": 1797497239809,
+   "recomputed": {
+    "samples": 153967,
+    "throughput": 1283.06,
+    "avg_ms": 77.9,
+    "p50_ms": 77,
+    "p90_ms": 90,
+    "p95_ms": 94,
+    "p99_ms": 104,
+    "max_ms": 158,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 153967,
+     "stat_json": 153967,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1283.06,
+     "stat_json": 1283.06,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 77.9,
+     "stat_json": 77.9,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 77,
+     "stat_json": 77,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 90,
+     "stat_json": 90,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 94,
+     "stat_json": 94,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 104,
+     "stat_json": 104,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 158,
+     "stat_json": 158,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat02",
+   "version": "flux",
+   "threads": 200,
+   "case": "r20261217_repeat02/flux/200",
+   "jtl_sha256": "6ef37bcc0f26730f2b8dc77bd653e86c0dca8795ad3626b70824314dd7603e53",
+   "jmeter_log_sha256": "d28f22f654a6b1903b999966e8a8267e6eb28ce18e6b1c1b980b97889db14d6b",
+   "meta_sha256": "ac61416f0a458b56e089a6152c2b8c8f2095b893c9c4965eaf65551384a1665d",
+   "jmeter_running_test_ms": 1797497423023,
+   "recomputed": {
+    "samples": 154410,
+    "throughput": 1286.75,
+    "avg_ms": 155.39,
+    "p50_ms": 154,
+    "p90_ms": 168,
+    "p95_ms": 173,
+    "p99_ms": 183,
+    "max_ms": 219,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 154410,
+     "stat_json": 154410,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1286.75,
+     "stat_json": 1286.75,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 155.39,
+     "stat_json": 155.39,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 154,
+     "stat_json": 154,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 168,
+     "stat_json": 168,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 173,
+     "stat_json": 173,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 183,
+     "stat_json": 183,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 219,
+     "stat_json": 219,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat03",
+   "version": "jpa",
+   "threads": 1,
+   "case": "r20261217_repeat03/jpa/1",
+   "jtl_sha256": "631156d905cf9851dfab42a30b1e0e7e76382307c4594b1a19a7a5c43611db71",
+   "jmeter_log_sha256": "d6e666ac7490c170d049a3ff998e302a77509cb03556f1d12d97bcbecfb3586b",
+   "meta_sha256": "9bf1ae216b322aea572a26a5c2437587aae9c4afa714781fbdb86ec645541c19",
+   "jmeter_running_test_ms": 1797498777676,
+   "recomputed": {
+    "samples": 48221,
+    "throughput": 401.84,
+    "avg_ms": 2.43,
+    "p50_ms": 2,
+    "p90_ms": 3,
+    "p95_ms": 3,
+    "p99_ms": 4,
+    "max_ms": 25,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 48221,
+     "stat_json": 48221,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 401.84,
+     "stat_json": 401.84,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 2.43,
+     "stat_json": 2.43,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 2,
+     "stat_json": 2,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 4,
+     "stat_json": 4,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 25,
+     "stat_json": 25,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat03",
+   "version": "jpa",
+   "threads": 10,
+   "case": "r20261217_repeat03/jpa/10",
+   "jtl_sha256": "92a72491f90e65240d2d5cde8f4eeaf6db8ea4196fcc23c1c735326ab89c8936",
+   "jmeter_log_sha256": "be6c27adb35099ffb71351ceb4367281f54657e82c08896e5ef295cdb5b2e20e",
+   "meta_sha256": "1c4ed277be04c34522442eaaad470aa872000b0f4c06762bf85cd14f51fb797e",
+   "jmeter_running_test_ms": 1797498959654,
+   "recomputed": {
+    "samples": 176980,
+    "throughput": 1474.83,
+    "avg_ms": 6.74,
+    "p50_ms": 6,
+    "p90_ms": 9,
+    "p95_ms": 10,
+    "p99_ms": 17,
+    "max_ms": 49,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 176980,
+     "stat_json": 176980,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1474.83,
+     "stat_json": 1474.83,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 6.74,
+     "stat_json": 6.74,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 6,
+     "stat_json": 6,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 9,
+     "stat_json": 9,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 10,
+     "stat_json": 10,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 17,
+     "stat_json": 17,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 49,
+     "stat_json": 49,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat03",
+   "version": "jpa",
+   "threads": 50,
+   "case": "r20261217_repeat03/jpa/50",
+   "jtl_sha256": "309affa4bc827d427024f5187fe3452328564daf84c1ac4e0266cb2a1763c8ac",
+   "jmeter_log_sha256": "bd4257cd299aa2b721fb4ae2b2f2955e743dc1146e54dd30ae95e984ac60ac03",
+   "meta_sha256": "32de2ff71cb3f75d7d8509ed57ad81b49926f8b470ea0b6f682a6ca6c28322ca",
+   "jmeter_running_test_ms": 1797499142227,
+   "recomputed": {
+    "samples": 191910,
+    "throughput": 1599.25,
+    "avg_ms": 31.22,
+    "p50_ms": 30,
+    "p90_ms": 49,
+    "p95_ms": 59,
+    "p99_ms": 80,
+    "max_ms": 189,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 191910,
+     "stat_json": 191910,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1599.25,
+     "stat_json": 1599.25,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 31.22,
+     "stat_json": 31.22,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 30,
+     "stat_json": 30,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 49,
+     "stat_json": 49,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 59,
+     "stat_json": 59,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 80,
+     "stat_json": 80,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 189,
+     "stat_json": 189,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat03",
+   "version": "jpa",
+   "threads": 100,
+   "case": "r20261217_repeat03/jpa/100",
+   "jtl_sha256": "a3560ba0360db178ff35257cd3545343a9cb37d4c429cc00cef7e44addef9750",
+   "jmeter_log_sha256": "6bdb7fc1ccfd137ba2c60512499754cc4cd32077ed98163600a07f112d209f02",
+   "meta_sha256": "d71180c92c55934eb453d92d299edf77986e2a6b79866d2ea7d46de72f887425",
+   "jmeter_running_test_ms": 1797499325314,
+   "recomputed": {
+    "samples": 192713,
+    "throughput": 1605.94,
+    "avg_ms": 62.23,
+    "p50_ms": 49,
+    "p90_ms": 127,
+    "p95_ms": 161,
+    "p99_ms": 243,
+    "max_ms": 670,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 192713,
+     "stat_json": 192713,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1605.94,
+     "stat_json": 1605.94,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 62.23,
+     "stat_json": 62.23,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 49,
+     "stat_json": 49,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 127,
+     "stat_json": 127,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 161,
+     "stat_json": 161,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 243,
+     "stat_json": 243,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 670,
+     "stat_json": 670,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat03",
+   "version": "jpa",
+   "threads": 200,
+   "case": "r20261217_repeat03/jpa/200",
+   "jtl_sha256": "4e74d78ad8dbfe695a96bd2c3706e5fcce432b1cb9c3334e360315e1a24f8da7",
+   "jmeter_log_sha256": "e796c00836d2753396c43ab95c2f722fdcab30df5286f198e9bdf5e177af6fee",
+   "meta_sha256": "215c110d43034803afb15d50d5288fb25cc7e876e54b67b99098aec64b4681e8",
+   "jmeter_running_test_ms": 1797499508786,
+   "recomputed": {
+    "samples": 188284,
+    "throughput": 1569.03,
+    "avg_ms": 127.42,
+    "p50_ms": 59,
+    "p90_ms": 325,
+    "p95_ms": 441,
+    "p99_ms": 715,
+    "max_ms": 2028,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 188284,
+     "stat_json": 188284,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1569.03,
+     "stat_json": 1569.03,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 127.42,
+     "stat_json": 127.42,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 59,
+     "stat_json": 59,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 325,
+     "stat_json": 325,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 441,
+     "stat_json": 441,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 715,
+     "stat_json": 715,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 2028,
+     "stat_json": 2028,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat03",
+   "version": "flux",
+   "threads": 1,
+   "case": "r20261217_repeat03/flux/1",
+   "jtl_sha256": "54f853e2e605309956cade317c8e3ac9975b05ea73471914dd5ba39c2f11b507",
+   "jmeter_log_sha256": "2ff37f319652193dbafde6a717bab598267c1ca1b1d0bd71b540346c38fc48a1",
+   "meta_sha256": "eb91136be86fb25f3efaac91a4d9583bb809efaa5608770d607e9dd056c4e0bf",
+   "jmeter_running_test_ms": 1797499699553,
+   "recomputed": {
+    "samples": 46300,
+    "throughput": 385.83,
+    "avg_ms": 2.56,
+    "p50_ms": 3,
+    "p90_ms": 3,
+    "p95_ms": 3,
+    "p99_ms": 4,
+    "max_ms": 15,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 46300,
+     "stat_json": 46300,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 385.83,
+     "stat_json": 385.83,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 2.56,
+     "stat_json": 2.56,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 3,
+     "stat_json": 3,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 4,
+     "stat_json": 4,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 15,
+     "stat_json": 15,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat03",
+   "version": "flux",
+   "threads": 10,
+   "case": "r20261217_repeat03/flux/10",
+   "jtl_sha256": "1477fbdd7e04577822fec01c397a8663fb554c43ea8f0d8e6db7a3f97f278a2d",
+   "jmeter_log_sha256": "93def228a208d9602d1a506e674d88fa528588a9c620e013ba98a2b8f6bbc424",
+   "meta_sha256": "753b8ae9cb9de4170c2d16bfcbc92ef8bcbe4da1af56fe42563db0f2988da0b9",
+   "jmeter_running_test_ms": 1797499881448,
+   "recomputed": {
+    "samples": 152899,
+    "throughput": 1274.16,
+    "avg_ms": 7.81,
+    "p50_ms": 7,
+    "p90_ms": 11,
+    "p95_ms": 13,
+    "p99_ms": 18,
+    "max_ms": 39,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 152899,
+     "stat_json": 152899,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1274.16,
+     "stat_json": 1274.16,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 7.81,
+     "stat_json": 7.81,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 7,
+     "stat_json": 7,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 11,
+     "stat_json": 11,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 13,
+     "stat_json": 13,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 18,
+     "stat_json": 18,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 39,
+     "stat_json": 39,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat03",
+   "version": "flux",
+   "threads": 50,
+   "case": "r20261217_repeat03/flux/50",
+   "jtl_sha256": "b8b0ee7eedd726ce2a3afad0ffb95cff0aa83322e4f57b1b40a2c245eb4b901a",
+   "jmeter_log_sha256": "b8de890210a733e957c9b3640ad245aa143321bccf6e87e077e17bd7604fa5ed",
+   "meta_sha256": "fb26d0ab1f7b1a33321b0eed3a57667cbf9c73ef1a17641ab5bf67ea4f5a49f2",
+   "jmeter_running_test_ms": 1797500063777,
+   "recomputed": {
+    "samples": 157883,
+    "throughput": 1315.69,
+    "avg_ms": 37.96,
+    "p50_ms": 37,
+    "p90_ms": 49,
+    "p95_ms": 53,
+    "p99_ms": 62,
+    "max_ms": 103,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 157883,
+     "stat_json": 157883,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1315.69,
+     "stat_json": 1315.69,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 37.96,
+     "stat_json": 37.96,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 37,
+     "stat_json": 37,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 49,
+     "stat_json": 49,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 53,
+     "stat_json": 53,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 62,
+     "stat_json": 62,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 103,
+     "stat_json": 103,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat03",
+   "version": "flux",
+   "threads": 100,
+   "case": "r20261217_repeat03/flux/100",
+   "jtl_sha256": "eac0f41c80d38f34305abbfd49485dc2ce9472662540861c7bdb7f153b38562a",
+   "jmeter_log_sha256": "7a9ed21814b911376300c348724e6df72f4cb44e02658bc9f2d267edd18370c4",
+   "meta_sha256": "155097c72e65e81edfa751f3146f0810c3d60828b8072ae7d37f5d46235e2a8e",
+   "jmeter_running_test_ms": 1797500246438,
+   "recomputed": {
+    "samples": 154973,
+    "throughput": 1291.44,
+    "avg_ms": 77.38,
+    "p50_ms": 76,
+    "p90_ms": 89,
+    "p95_ms": 94,
+    "p99_ms": 103,
+    "max_ms": 143,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 154973,
+     "stat_json": 154973,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1291.44,
+     "stat_json": 1291.44,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 77.38,
+     "stat_json": 77.38,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 76,
+     "stat_json": 76,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 89,
+     "stat_json": 89,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 94,
+     "stat_json": 94,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 103,
+     "stat_json": 103,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 143,
+     "stat_json": 143,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  },
+  {
+   "run_id": "r20261217_repeat03",
+   "version": "flux",
+   "threads": 200,
+   "case": "r20261217_repeat03/flux/200",
+   "jtl_sha256": "6a8e05943379545100ff9e592b0dd06a23dfa89460af5b3e0dd02aa853f2557f",
+   "jmeter_log_sha256": "af366bdfd6b2e5c16462758ff956f2e8979c58261e6f27d16357d7a96e368ef7",
+   "meta_sha256": "c0934be0e7ad44b707e7553e225ca3f90322f59460d03fbb2bc9081372e0d8bf",
+   "jmeter_running_test_ms": 1797500429433,
+   "recomputed": {
+    "samples": 155534,
+    "throughput": 1296.12,
+    "avg_ms": 154.26,
+    "p50_ms": 153,
+    "p90_ms": 167,
+    "p95_ms": 171,
+    "p99_ms": 181,
+    "max_ms": 232,
+    "errors": 0,
+    "error_rate_pct": 0.0
+   },
+   "stat_comparison": {
+    "samples": {
+     "recomputed": 155534,
+     "stat_json": 155534,
+     "match": true
+    },
+    "throughput": {
+     "recomputed": 1296.12,
+     "stat_json": 1296.12,
+     "match": true
+    },
+    "avg_ms": {
+     "recomputed": 154.26,
+     "stat_json": 154.26,
+     "match": true
+    },
+    "p50_ms": {
+     "recomputed": 153,
+     "stat_json": 153,
+     "match": true
+    },
+    "p90_ms": {
+     "recomputed": 167,
+     "stat_json": 167,
+     "match": true
+    },
+    "p95_ms": {
+     "recomputed": 171,
+     "stat_json": 171,
+     "match": true
+    },
+    "p99_ms": {
+     "recomputed": 181,
+     "stat_json": 181,
+     "match": true
+    },
+    "max_ms": {
+     "recomputed": 232,
+     "stat_json": 232,
+     "match": true
+    },
+    "errors": {
+     "recomputed": 0,
+     "stat_json": 0,
+     "match": true
+    },
+    "error_rate_pct": {
+     "recomputed": 0.0,
+     "stat_json": 0.0,
+     "match": true
+    }
+   },
+   "consistent": true,
+   "problems": []
+  }
+ ]
+}

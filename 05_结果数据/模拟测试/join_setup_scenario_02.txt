@@ -1,0 +1,14 @@
+$ STUB_SCENARIO=running bash $JS   # stub docker 注入
+# 退出码：1
+=== 1. 检查 B 机 Docker 可用 ===
+Docker 可用：20.10.12
+=== 2. 检查 JAR（不修改 JAR 本身）===
+JAR 校验：unzip -t OK，160 字节，SHA-256 7ef1d55e488d89458033d8815491af948942952ddb27031d4c14e7ae3164394a
+=== 3. 检查现存 lab5-jpa-join 容器状态 ===
+同名容器状态=running
+!! lab5-jpa-join 正在运行：为避免中断正在进行的实验，本脚本不会强制删除运行中容器。
+   请先明确停止该容器（docker stop lab5-jpa-join）并确认后再重试。
+--- docker 调用 ---
+info
+version --format {{.Server.Version}}
+ps -a --format {{.Names}} {{.State}}

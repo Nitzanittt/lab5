@@ -1,0 +1,23 @@
+{
+  "run_id": "r20261216_0043",
+  "version": "jpa",
+  "conns": 16000,
+  "shards": [
+    4000,
+    4000,
+    4000,
+    4000
+  ],
+  "ramp_s": 30.0,
+  "total_s": 150.0,
+  "response_timeout_s": 10.0,
+  "connect_timeout_s": 5.0,
+  "protocol_standard": false,
+  "protocol_note": "derived: asyncio client (not JMeter); response_timeout 10s; ramp 30.0s total 150.0s",
+  "client_sha256": "145da404ef768ca3aed8ed4c42cd03a3280d1906d91f4e5adf2e8b8730a4a448",
+  "driver_sha256": "723f1c5609e7c0b125f04cb51eca0b12601ac2f102b004aa2013a19b67af59bd",
+  "csv_sha256": "e0b22edcbca229128fbeede3633551b61955f0d647ff364f5d59ce5196f1f1aa",
+  "t_launch_epoch": 1797352887.0880811,
+  "t_end_epoch": 1797353047.899745,
+  "finished_at": "2026-12-16T00:44:11+0800"
+}

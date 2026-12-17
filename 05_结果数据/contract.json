@@ -1,0 +1,367 @@
+{
+ "run_id": "r20261213_2047",
+ "sequential": true,
+ "cases": [
+  {
+   "case": "platform-any",
+   "path": "/products/1550",
+   "auth": "platform",
+   "expected": {
+    "code": 200,
+    "errno": 0
+   },
+   "jpa": {
+    "code": 200,
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 1541,
+    "sha256": "d1cf430c1338990d0ecf63c6b348bf82e699e24fa3f7065ea6aebac3cabd18f8"
+   },
+   "flux": {
+    "code": 200,
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 1541,
+    "sha256": "d1cf430c1338990d0ecf63c6b348bf82e699e24fa3f7065ea6aebac3cabd18f8"
+   },
+   "identical": true,
+   "pass": true
+  },
+  {
+   "case": "own-shop",
+   "path": "/products/1550",
+   "auth": "shop10",
+   "expected": {
+    "code": 200,
+    "errno": 0
+   },
+   "jpa": {
+    "code": 200,
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 1541,
+    "sha256": "d1cf430c1338990d0ecf63c6b348bf82e699e24fa3f7065ea6aebac3cabd18f8"
+   },
+   "flux": {
+    "code": 200,
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 1541,
+    "sha256": "d1cf430c1338990d0ecf63c6b348bf82e699e24fa3f7065ea6aebac3cabd18f8"
+   },
+   "identical": true,
+   "pass": true
+  },
+  {
+   "case": "cross-shop",
+   "path": "/products/1550",
+   "auth": "shop5",
+   "expected": {
+    "code": 403,
+    "errno": 17
+   },
+   "jpa": {
+    "code": 403,
+    "errno": 17,
+    "errmsg": "Resource exceeds the permitted shop scope",
+    "bytes": 65,
+    "sha256": "7d0d5af0db39b45ed551bfd534ea44d4f27733678ac073902ba5ec2aa06265ec"
+   },
+   "flux": {
+    "code": 403,
+    "errno": 17,
+    "errmsg": "Resource exceeds the permitted shop scope",
+    "bytes": 65,
+    "sha256": "7d0d5af0db39b45ed551bfd534ea44d4f27733678ac073902ba5ec2aa06265ec"
+   },
+   "identical": true,
+   "pass": true
+  },
+  {
+   "case": "not-exist",
+   "path": "/products/99999999",
+   "auth": "platform",
+   "expected": {
+    "code": 404,
+    "errno": 4
+   },
+   "jpa": {
+    "code": 404,
+    "errno": 4,
+    "errmsg": "Resource does not exist",
+    "bytes": 46,
+    "sha256": "caf576dfb6a7551fdfe563e22846cabb19b9736b14b0d20731767df61ec4f3a9"
+   },
+   "flux": {
+    "code": 404,
+    "errno": 4,
+    "errmsg": "Resource does not exist",
+    "bytes": 46,
+    "sha256": "caf576dfb6a7551fdfe563e22846cabb19b9736b14b0d20731767df61ec4f3a9"
+   },
+   "identical": true,
+   "pass": true
+  },
+  {
+   "case": "empty-relation",
+   "path": "/products/2607",
+   "auth": "shop5",
+   "expected": {
+    "code": 200,
+    "errno": 0
+   },
+   "jpa": {
+    "code": 200,
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 241,
+    "sha256": "fce4b613dc1811c2771ab1fca4fa11f86f97a062b5a62d4cca8ab6dc084ece58"
+   },
+   "flux": {
+    "code": 200,
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 241,
+    "sha256": "fce4b613dc1811c2771ab1fca4fa11f86f97a062b5a62d4cca8ab6dc084ece58"
+   },
+   "identical": true,
+   "pass": true,
+   "semantic": {
+    "jpa": "otherProduct=[]",
+    "flux": "otherProduct=[]"
+   }
+  },
+  {
+   "case": "no-active-onsale",
+   "path": "/products/2449",
+   "auth": "shop1",
+   "expected": {
+    "code": 200,
+    "errno": 0
+   },
+   "jpa": {
+    "code": 200,
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 917,
+    "sha256": "d35ed8d7e38484253c7277fab5e38ed78718f5d1a5cb8dfad2683d727003b942"
+   },
+   "flux": {
+    "code": 200,
+    "errno": 0,
+    "errmsg": "Success",
+    "bytes": 917,
+    "sha256": "d35ed8d7e38484253c7277fab5e38ed78718f5d1a5cb8dfad2683d727003b942"
+   },
+   "identical": true,
+   "pass": true,
+   "semantic": {
+    "jpa": "price 字段存在=False",
+    "flux": "price 字段存在=False"
+   }
+  },
+  {
+   "case": "illegal-id",
+   "path": "/products/abc",
+   "auth": "platform",
+   "expected": {
+    "code": 400,
+    "errno": 10
+   },
+   "jpa": {
+    "code": 400,
+    "errno": 10,
+    "errmsg": "Required parameter is missing",
+    "bytes": 53,
+    "sha256": "e802df80b8fd58c47c3243ed8ae8825cc51f2c4b6f4cb4e68b9b8542d1127107"
+   },
+   "flux": {
+    "code": 400,
+    "errno": 10,
+    "errmsg": "Required parameter is missing",
+    "bytes": 53,
+    "sha256": "e802df80b8fd58c47c3243ed8ae8825cc51f2c4b6f4cb4e68b9b8542d1127107"
+   },
+   "identical": true,
+   "pass": true
+  },
+  {
+   "case": "no-auth",
+   "path": "/products/1550",
+   "auth": "none",
+   "expected": {
+    "code": 401,
+    "errno": 15
+   },
+   "jpa": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "flux": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "identical": true,
+   "pass": true
+  },
+  {
+   "case": "malformed-json",
+   "path": "/products/1550",
+   "auth": "malformed",
+   "expected": {
+    "code": 401,
+    "errno": 15
+   },
+   "jpa": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "flux": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "identical": true,
+   "pass": true
+  },
+  {
+   "case": "duplicate-field",
+   "path": "/products/1550",
+   "auth": "dup",
+   "expected": {
+    "code": 401,
+    "errno": 15
+   },
+   "jpa": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "flux": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "identical": true,
+   "pass": true
+  },
+  {
+   "case": "missing-departId",
+   "path": "/products/1550",
+   "auth": "missing",
+   "expected": {
+    "code": 401,
+    "errno": 15
+   },
+   "jpa": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "flux": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "identical": true,
+   "pass": true
+  },
+  {
+   "case": "negative-departId",
+   "path": "/products/1550",
+   "auth": "negative",
+   "expected": {
+    "code": 401,
+    "errno": 15
+   },
+   "jpa": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "flux": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "identical": true,
+   "pass": true
+  },
+  {
+   "case": "out-of-range-departId",
+   "path": "/products/1550",
+   "auth": "huge",
+   "expected": {
+    "code": 401,
+    "errno": 15
+   },
+   "jpa": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "flux": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "identical": true,
+   "pass": true
+  },
+  {
+   "case": "trailing-token",
+   "path": "/products/1550",
+   "auth": "trailing",
+   "expected": {
+    "code": 401,
+    "errno": 15
+   },
+   "jpa": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "flux": {
+    "code": 401,
+    "errno": 15,
+    "errmsg": "Need login",
+    "bytes": 34,
+    "sha256": "54af8a5e8f830d6c0ef838ed2c23a73aa636e49bb5af4a75634c8b7c6f30c168"
+   },
+   "identical": true,
+   "pass": true
+  }
+ ],
+ "all_pass": true,
+ "failed_cases": [],
+ "note": "每个用例都断言了预期状态码与 errno，再比较两版本 errmsg 与响应体是否逐字节一致。"
+}

@@ -1,0 +1,216 @@
+{
+ "test": "verify_all.py 15 个模拟场景（vFinal 第 10 章）",
+ "command": "LAB5_SIM_FILE=<sim.json> python3 deploy/tools/verify_all.py --root <包根>",
+ "note": "只读模拟：不启动/停止容器、不改数据库、不触发压测；13–15 临时改写契约证据后立即恢复",
+ "total": 15,
+ "passed": 15,
+ "rows": [
+  {
+   "case": "01 无应用运行",
+   "rc": 0,
+   "expected_marks": [
+    "[NOT_RUN  ] lab5-jpa health / 接口检查  → 当前无应用运行",
+    "PASS     ] target 集合完整性"
+   ],
+   "forbidden_marks": [
+    "FAIL     ] target"
+   ],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_01.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "02 仅 lab5-jpa 运行",
+   "rc": 0,
+   "expected_marks": [
+    "JPA separate",
+    "PASS     ] lab5-jpa 带合法身份",
+    "PASS     ] target 集合完整性"
+   ],
+   "forbidden_marks": [
+    "FAIL     ] target"
+   ],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_02.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "03 仅 lab5-jpa-join 运行",
+   "rc": 0,
+   "expected_marks": [
+    "JPA Join",
+    "Prometheus job lab5-jpa",
+    "PASS     ] target 集合完整性"
+   ],
+   "forbidden_marks": [
+    "FAIL     ] target",
+    "lab5-jpa-join target"
+   ],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_03.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "04 仅 lab5-flux 运行",
+   "rc": 0,
+   "expected_marks": [
+    "WebFlux R2DBC",
+    "PASS     ] lab5-flux 带合法身份",
+    "PASS     ] target 集合完整性"
+   ],
+   "forbidden_marks": [
+    "FAIL     ] target"
+   ],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_04.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "05 JPA 和 Flux 同时运行",
+   "rc": 1,
+   "expected_marks": [
+    "FAIL     ] 主 JPA / Join / WebFlux 同一时刻最多一个运行"
+   ],
+   "forbidden_marks": [],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_05.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "06 主 JPA 和 Join 同时运行",
+   "rc": 1,
+   "expected_marks": [
+    "FAIL     ] 主 JPA / Join / WebFlux 同一时刻最多一个运行"
+   ],
+   "forbidden_marks": [],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_06.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "07 缺少一个 node target",
+   "rc": 1,
+   "expected_marks": [
+    "FAIL     ] target 集合完整性",
+    "node host 集合"
+   ],
+   "forbidden_marks": [],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_07.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "08 缺少 MySQL target",
+   "rc": 1,
+   "expected_marks": [
+    "FAIL     ] target 集合完整性",
+    "缺 job lab5-mysql"
+   ],
+   "forbidden_marks": [],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_08.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "09 MySQL target DOWN",
+   "rc": 1,
+   "expected_marks": [
+    "FAIL     ] target 集合完整性",
+    "lab5-mysql"
+   ],
+   "forbidden_marks": [],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_09.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "10 当前应用 target DOWN",
+   "rc": 1,
+   "expected_marks": [
+    "FAIL     ] target 集合完整性",
+    "当前运行应用 target 必须 UP"
+   ],
+   "forbidden_marks": [],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_10.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "11 未运行应用 target DOWN",
+   "rc": 0,
+   "expected_marks": [
+    "PASS     ] target 集合完整性",
+    "应用未运行，DOWN 属预期"
+   ],
+   "forbidden_marks": [
+    "FAIL     ] target"
+   ],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_11.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "12 B 机状态读取失败",
+   "rc": 0,
+   "expected_marks": [
+    "BLOCKED  ] B 机状态读取",
+    "BLOCKED  ] B 机状态读取失败时的应用 target 判定"
+   ],
+   "forbidden_marks": [
+    "当前无应用运行，接口检查未执行"
+   ],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_12.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "13 contract.json run_id 不一致",
+   "rc": 1,
+   "expected_marks": [
+    "FAIL     ] 14 例契约",
+    "与当前"
+   ],
+   "forbidden_marks": [],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_13.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "14 contract.json 少于 14 例",
+   "rc": 1,
+   "expected_marks": [
+    "FAIL     ] 14 例契约"
+   ],
+   "forbidden_marks": [],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_14.txt",
+   "result": "PASS"
+  },
+  {
+   "case": "15 contract.json 某一例响应哈希不一致",
+   "rc": 1,
+   "expected_marks": [
+    "FAIL     ] 14 例契约"
+   ],
+   "forbidden_marks": [],
+   "missing": [],
+   "unexpected": [],
+   "output": "05_结果数据/模拟测试/verify_all_scenario_15.txt",
+   "result": "PASS"
+  }
+ ]
+}
