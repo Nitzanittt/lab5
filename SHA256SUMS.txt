@@ -1,6 +1,6 @@
 # 实验五最终提交包 SHA-256 清单（相对包根目录；POSIX / 分隔）
 # 校验：cd <包根目录> && sha256sum -c SHA256SUMS.txt
-# 2026-12-17 环境信息纠错（云实例规格 2 核 2 GiB 与系统可见内存 1771 MiB 分开表述、A 机公网 IP 更正、JDK 说明、门禁 14）后重新生成；2026-12-18 更正为正确的最终版实验报告 PDF 后再次重算：覆盖包内全部交付文件；不含本清单自身与 .git 内部对象。
+# 2026-12-17 环境信息纠错（云实例规格 2 核 2 GiB 与系统可见内存 1771 MiB 分开表述、A 机公网 IP 更正、JDK 说明、门禁 14）后重新生成；2026-12-18 更新为 11 页最新版实验报告后再次重算：覆盖包内全部交付文件；不含本清单自身与 .git 内部对象。
 c7da3cf389b9831752c7f0082c4bcc691b9160a600091b894fa3b01cca94ce3f  .env.example
 8017b12d61a000c8ac5b490c07d525cc640a9247facf50e4169c154973588f87  00_环境证据/env.json
 3ffd72fb1e1bf48022731a61b9c60b03e3d245676eeee249b9693b265fccfafa  00_环境证据/env_原始采集_20261213.json
@@ -17,7 +17,7 @@ b7e160230ee317913651854c4dfd651d467bb0eda60efb5a287d48cc96ec423f  01_报告/图/
 c8a9b011f011e772cbbef1e8a5686306a696e69ec065b4a9386a2246aa834a1f  01_报告/图/fig3_threads.png
 86b73c4c5b5955083b0460a85c3e126c1965e695350f0bd3e7a1fbbb05ad08a2  01_报告/图/fig4_resource.png
 ca5ac4d02ad56de68863af21845dbd65e6645e8fc9af7701765608835fcf43ca  01_报告/图/fig4_resources.png
-6e57d09e2ab07f1dd94054d62f12a4a3954da06f4f52a3e07cc0a720d4c8484f  01_报告/实验五报告.pdf
+d50a0e3bfee31e2660b93401f557996306f72e1db5c1600de17dc3b3fb931159  01_报告/实验五报告.pdf
 0b6743750f823dd5d14176060626d5db4d19ea9d07ca4c0949e0d7510c323196  01_报告/实验五报告_最终版.docx
 6027b99c365a17d46c4ff31d07dcb3428ebf6871f28b78abe8b7f9021fea45bf  01_报告/实验五报告_最终版.pdf
 3a0b2566ac33f4373d0a2738cbdab6eafdaafda108cc5bcb7a090b6e5212c6ef  02_源码/clonefactory/pom.xml
@@ -536,7 +536,7 @@ a0947399d1e06b4b098963ed9567336b1193b61702954c8987933462e9d51479  09_崩溃尝�
 723f1c5609e7c0b125f04cb51eca0b12601ac2f102b004aa2013a19b67af59bd  09_崩溃尝试_10s超时/sat/sat_tier.py
 53eb3048f40d9680744368122762cedc151fe7eea05e65855b8d0bbddeb087d8  09_崩溃尝试_10s超时/summary_sat_20261216.csv
 d436f73aec79459dc022079d2d6b2d615ef5f932a4b680be6e7535b743bd54c2  09_崩溃尝试_10s超时/实验五_崩溃尝试报告_20261216.md
-9a3926ceda497eb125d8594b6bf350fc759e7523f2715fbd80414aa02b57585a  README.md
+11bfb15665355d6ad44152a9fe3e4ec6e8dda8430a8a25a288ae4ff3e1bdb1ea  README.md
 c8e5a62b446a65c9cd390721faafc771f93ae7c6acb21babc7ab4da037d307e7  deploy/01-setup-A.sh
 d5e699bd6de4647a2ac4a78453d6a2209655c606c6ccdde288d9643ef6ca8de1  deploy/02-setup-B.sh
 af0aa13966f6640923bc0e8a1673c9794ed50b12bcb2b6ad73c378333d48d58d  deploy/03-setup-C.sh
@@ -580,9 +580,9 @@ eef72389112a10727dce638e8e6c7d6386a6029ec4c47f8c25a3c816a8c44bae  deploy/tools/t
 a12a4f9995130041bec52135c87a33b06e1e145165851dead13c3b07b19e625c  deploy/tools/tests/test_verify_all_sim.py
 ffdc74af226a68505cf81bc3980c9a4a5b5a481f065bd4dcc9413eda6d46aa1f  deploy/tools/verify_all.py
 d21832e7de713000eed04c26df99258b9a84246a10415d96668f2a4013426fd5  prometheus/prometheus.yml
-a98b2b56395a6abd0c193239f5d946db41f751c8bf8c2954490ff6ae54f5edcb  实验五三轮重复实验验收报告.md
+931b31f5d9d28061ea4504812dad5c4e44a77ccaf302bfe064c75a5ca8857cd5  实验五三轮重复实验验收报告.md
 e082ab6330736626fbc4212c26d6abf59beaeed466e5091f66242d21bdf126a4  实验五最后一轮整改验收报告.md
 14862eee6b0a86202b3228984065b71f86ca0ae12a9e8d3f6d76af5d84662fbd  实验五最终整改验收报告.md
-739bc88f60f0de14a486e1b904dc3af18e08cb6f24e0c50622a6d6cf169d4104  最终修改记录.md
+f8b841e88f3649bde9675159699904eb52dbebb414a8d7a473156e07bc92ff60  最终修改记录.md
 76114659fe2b818d42b6446eb11d373394aa1792fed83a8450de2a0b3a6fbc1e  最终证据清单.md
 2d03437577add8304a3f8095d1260df663b7c3f6c2580a381563b61827fe939d  最终验收对照.md
